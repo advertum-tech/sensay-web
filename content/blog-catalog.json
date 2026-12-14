@@ -9,6 +9,15 @@
     ]
   },
   {
+    "id": "A002",
+    "slug": "system-wide-dictation",
+    "title": "System-Wide Dictation: Use Your Voice Across Desktop Apps",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A003",
     "slug": "push-to-talk-dictation",
     "title": "Push-to-Talk Dictation: Hold a Key, Speak, and Insert Text",
@@ -28,6 +37,15 @@
     ]
   },
   {
+    "id": "A005",
+    "slug": "dictation-intel-mac",
+    "title": "Dictation Apps for Intel Macs: What to Check Before Installing",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A006",
     "slug": "voice-typing-windows-11",
     "title": "Voice Typing in Windows 11: Getting Started and Choosing an App",
@@ -35,6 +53,15 @@
     "figures": [
       "flowchart",
       "comparison"
+    ]
+  },
+  {
+    "id": "A007",
+    "slug": "dictation-windows-10",
+    "title": "Dictation Software for Windows 10: Setup and Options",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -56,11 +83,49 @@
     ]
   },
   {
+    "id": "A010",
+    "slug": "speech-to-text-fedora",
+    "title": "How to Set Up Speech-to-Text on Fedora",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A011",
+    "slug": "dictation-wayland",
+    "title": "Dictation on Wayland: GNOME, KDE, and Text Input",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A012",
+    "slug": "voice-typing-linux-x11",
+    "title": "Voice Typing on Linux X11: Setup and Troubleshooting",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A013",
     "slug": "dictation-gmail-desktop",
     "title": "How to Dictate Emails in Gmail on Desktop",
     "edition": "balanced",
     "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A014",
+    "slug": "dictation-outlook",
+    "title": "How to Dictate Emails in Outlook",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
       "flowchart"
     ]
   },
@@ -74,12 +139,75 @@
     ]
   },
   {
+    "id": "A016",
+    "slug": "speech-to-text-whatsapp-desktop",
+    "title": "How to Use Speech-to-Text in WhatsApp Desktop",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A017",
+    "slug": "dictation-telegram-desktop",
+    "title": "How to Dictate Text in Telegram Desktop",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A018",
+    "slug": "dictation-microsoft-teams",
+    "title": "How to Dictate Chat Messages in Microsoft Teams",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A019",
     "slug": "voice-typing-google-docs",
     "title": "Voice Typing in Google Docs: Built-In Tools and Alternatives",
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A020",
+    "slug": "dictation-notion",
+    "title": "How to Dictate Text in Notion",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A021",
+    "slug": "voice-typing-obsidian",
+    "title": "How to Use Voice Typing in Obsidian",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A022",
+    "slug": "dictation-microsoft-word",
+    "title": "How to Dictate in Microsoft Word",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A023",
+    "slug": "dictation-apple-notes-mac",
+    "title": "How to Dictate Into Apple Notes on Mac",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -122,6 +250,15 @@
     ]
   },
   {
+    "id": "A030",
+    "slug": "dictate-notes-computer",
+    "title": "How to Dictate Notes on Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A032",
     "slug": "dictate-bug-reports",
     "title": "How to Write Bug Reports With Voice Dictation",
@@ -138,6 +275,24 @@
     "figures": [
       "comparison",
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A035",
+    "slug": "wispr-flow-alternatives-linux",
+    "title": "Wispr Flow Alternatives for Linux",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A036",
+    "slug": "superwhisper-alternatives",
+    "title": "Superwhisper Alternatives for Desktop Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -159,9 +314,55 @@
     ]
   },
   {
+    "id": "A039",
+    "slug": "mac-dictation-alternatives",
+    "title": "Alternatives to Built-In Mac Dictation",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A040",
+    "slug": "windows-voice-typing-alternatives",
+    "title": "Windows Voice Typing Alternatives: Choosing a Desktop App",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A041",
+    "slug": "mac-dictation-not-working",
+    "title": "Mac Dictation Not Working: What to Check First",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A042",
+    "slug": "windows-voice-typing-not-working",
+    "title": "Windows Voice Typing Not Working: A Troubleshooting Guide",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree",
+      "flowchart"
+    ]
+  },
+  {
     "id": "A043",
     "slug": "dictation-microphone-settings",
     "title": "Dictation Cannot Hear You? Check Microphone Selection and Permissions",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A045",
+    "slug": "dictation-missing-first-words",
+    "title": "Dictation Keeps Missing the First Words: Possible Causes and Fixes",
     "edition": "balanced",
     "figures": [
       "decision-tree"
@@ -186,9 +387,36 @@
     ]
   },
   {
+    "id": "A059",
+    "slug": "choose-a-dictation-shortcut-on-a-mac-keyboard",
+    "title": "Choose a Dictation Shortcut on a Mac Keyboard",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A062",
+    "slug": "apple-silicon-vs-intel-dictation-apps-choosing-the-right-download",
+    "title": "Apple Silicon vs. Intel Dictation Apps: Choosing the Right Download",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A063",
     "slug": "install-a-mac-dictation-app-from-a-dmg",
     "title": "Install a Mac Dictation App From a DMG",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A065",
+    "slug": "use-dictation-while-switching-between-mac-apps",
+    "title": "Use Dictation While Switching Between Mac Apps",
     "edition": "balanced",
     "figures": [
       "flowchart"
@@ -204,12 +432,39 @@
     ]
   },
   {
+    "id": "A079",
+    "slug": "choose-a-push-to-talk-shortcut-on-windows",
+    "title": "Choose a Push-to-Talk Shortcut on Windows",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A080",
     "slug": "set-microphone-permissions-for-dictation-in-windows",
     "title": "Set Microphone Permissions for Dictation in Windows",
     "edition": "balanced",
     "figures": [
       "mind-map"
+    ]
+  },
+  {
+    "id": "A088",
+    "slug": "dictation-on-windows-arm-compatibility-questions-to-ask",
+    "title": "Dictation on Windows ARM: Compatibility Questions to Ask",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A091",
+    "slug": "stop-a-dictation-shortcut-from-interfering-with-other-windows-apps",
+    "title": "Stop a Dictation Shortcut From Interfering With Other Windows Apps",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -222,12 +477,49 @@
     ]
   },
   {
+    "id": "A099",
+    "slug": "install-and-run-a-dictation-appimage-on-linux",
+    "title": "Install and Run a Dictation AppImage on Linux",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A100",
     "slug": "check-whether-your-linux-session-uses-wayland-or-x11",
     "title": "Check Whether Your Linux Session Uses Wayland or X11",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A101",
+    "slug": "why-global-dictation-shortcuts-work-differently-on-wayland",
+    "title": "Why Global Dictation Shortcuts Work Differently on Wayland",
+    "edition": "editorial",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A110",
+    "slug": "choose-the-correct-arm64-or-x86-64-linux-build",
+    "title": "Choose the Correct ARM64 or x86_64 Linux Build",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A138",
+    "slug": "dictation-records-audio-but-produces-no-text",
+    "title": "Dictation Records Audio but Produces No Text",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree",
+      "mind-map"
     ]
   },
   {
@@ -238,6 +530,42 @@
     "figures": [
       "decision-tree",
       "flowchart"
+    ]
+  },
+  {
+    "id": "A140",
+    "slug": "why-dictated-text-appears-in-the-wrong-window",
+    "title": "Why Dictated Text Appears in the Wrong Window",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A146",
+    "slug": "find-and-copy-an-earlier-dictation",
+    "title": "Find and Copy an Earlier Dictation",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A152",
+    "slug": "dictation-fails-only-in-one-app-how-to-isolate-the-problem",
+    "title": "Dictation Fails Only in One App: How to Isolate the Problem",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A155",
+    "slug": "why-dictation-works-in-a-browser-but-not-a-desktop-app",
+    "title": "Why Dictation Works in a Browser but Not a Desktop App",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -305,6 +633,24 @@
     ]
   },
   {
+    "id": "A313",
+    "slug": "dictate-long-replies-in-discord-on-desktop",
+    "title": "Dictate Long Replies in Discord on Desktop",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A316",
+    "slug": "use-voice-input-in-a-browser-without-installing-an-extension",
+    "title": "Use Voice Input in a Browser Without Installing an Extension",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A317",
     "slug": "why-dictation-cannot-replace-every-keyboard-action",
     "title": "Why Dictation Cannot Replace Every Keyboard Action",
@@ -348,6 +694,24 @@
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A364",
+    "slug": "desktop-dictation-vs-browser-dictation-extensions",
+    "title": "Desktop Dictation vs. Browser Dictation Extensions",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A366",
+    "slug": "built-in-dictation-vs-a-dedicated-app-when-is-installation-worth-it",
+    "title": "Built-In Dictation vs. a Dedicated App: When Is Installation Worth It?",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {

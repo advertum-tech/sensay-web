@@ -1,0 +1,99 @@
+import type { StorySource } from "./types";
+
+export const story040: StorySource = {
+  id: "A040",
+  status: "published",
+  publishedAt: "2026-12-14T19:32:59Z",
+  topic: "Windows alternatives",
+  headline: [
+    "Alternatives to",
+    "Windows voice typing"
+  ],
+  summary: "On Windows 11, try Win + H in your usual text box before choosing another app. Consider push to talk for frequent short entries or a tool with a downloaded speech model if online recognition is off limits. Check installation rules separately.",
+  cover: {
+    type: "comparison",
+    title: "Which control suits short entries?",
+    criterion: "Check",
+    options: [
+      {
+        label: "Windows 11 voice typing"
+      },
+      {
+        label: "Sensay on Windows x64"
+      }
+    ],
+    rows: [
+      {
+        label: "Record",
+        values: [
+          "Press Win + H and wait for Listening.",
+          "Hold the configured recording shortcut and wait for recording."
+        ]
+      },
+      {
+        label: "Finish",
+        values: [
+          "Say “Stop listening” in English or click the panel mic.",
+          "Release after the last word."
+        ]
+      },
+      {
+        label: "Connection",
+        values: [
+          "Online recognition requires internet access.",
+          "Hosted speech recognition needs a connection too."
+        ]
+      }
+    ]
+  },
+  lead: "You’re tagging fabric samples with one hand and turning over the swatches with the other. The labels are short. Finding the microphone button between labels takes most of your attention.",
+  chapters: [
+    {
+      label: "The control",
+      title: "Make three labels",
+      body: [
+        {
+          intro: "In a spare document, use a working mic and English input. If online speech is allowed, start",
+          link: "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
+          label: "Windows voice typing",
+          outro: " separately for “blue stripe,” “plain cotton” and “green check.” Stop after each label. Move to the next line by hand."
+        },
+        {
+          intro: "Could you keep one hand on the swatches? If reaching for the microphone button got in the way, repeat the test and say “Stop listening” after each English label. Check that the panel stopped and the command stayed out of the text. If that works, keep it. Otherwise try a hold shortcut on an approved workstation. With",
+          link: "https://www.sensay.app/facts",
+          label: "Sensay",
+          outro: ", hold while saying one label and release to finish. Check each label before starting the next."
+        }
+      ]
+    },
+    {
+      label: "The constraint",
+      title: "Which hand is free?",
+      body: [
+        "If you need both hands to stretch a fabric sample, holding a key may be worse. Put the sample down before you start or stick with a start-and-stop control. Count the times you have to put the fabric down, alongside the corrections you make."
+      ]
+    },
+    {
+      label: "The shortlist",
+      title: "Check the conditions before switching",
+      body: [
+        "Sensay’s Windows download targets x64. Have IT verify any installer first. The version 0.3.1 EXE checked on December 14, 2026 lacked an embedded digital signature. Stop if the publisher cannot be verified.",
+        {
+          intro: "If speech has to stay on the PC, look into",
+          link: "https://handy.computer/docs",
+          label: "Handy’s local recognition",
+          outro: ". Check model size, language, company policy and the PC’s ability to run it. An online hold shortcut alone won’t meet an offline requirement."
+        }
+      ]
+    }
+  ],
+  cta: [
+    "Try one",
+    "two-handed sample.",
+    "Stretch the fabric and describe it. Which control lets you finish the label without letting go at the wrong moment?"
+  ],
+  related: [
+    "A078",
+    "A079"
+  ]
+};
