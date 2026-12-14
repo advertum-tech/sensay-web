@@ -134,7 +134,11 @@ if (preview) {
   for (const pattern of ["/blog/[slug]", "/blog/page/[number]"]) {
     assert.equal(dynamicRoutes[pattern]?.fallback, false, "Unexpected on-demand rendering for " + pattern);
   }
-  for (const path of ["/journal-preview", "/journal-preview/pilot", "/blog/how-to-type-with-your-voice"]) {
+  const published = JSON.parse(await readFile(
+    new URL("../content/blog-catalog.json", import.meta.url), "utf8"));
+  assert.deepEqual([...articles].sort(), published.map(({ slug }) => "/blog/" + slug).sort(),
+    "Public catalog and release list differ");
+  for (const path of ["/journal-preview", "/journal-preview/pilot"]) {
     await get(path, 404);
   }
 }

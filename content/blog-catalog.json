@@ -1,5 +1,99 @@
 [
   {
+    "id": "A001",
+    "slug": "how-to-type-with-your-voice",
+    "title": "How to Type With Your Voice on a Computer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A003",
+    "slug": "push-to-talk-dictation",
+    "title": "Push-to-Talk Dictation: Hold a Key, Speak, and Insert Text",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A004",
+    "slug": "voice-typing-mac",
+    "title": "Voice Typing on Mac: Built-In Dictation and Desktop Apps",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A006",
+    "slug": "voice-typing-windows-11",
+    "title": "Voice Typing in Windows 11: Getting Started and Choosing an App",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
+      "comparison"
+    ]
+  },
+  {
+    "id": "A008",
+    "slug": "voice-typing-linux",
+    "title": "Voice Typing on Linux: Desktop Dictation Options",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A009",
+    "slug": "dictation-ubuntu",
+    "title": "How to Set Up Voice Dictation on Ubuntu",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A013",
+    "slug": "dictation-gmail-desktop",
+    "title": "How to Dictate Emails in Gmail on Desktop",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A015",
+    "slug": "voice-typing-slack",
+    "title": "How to Type Slack Messages With Your Voice",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A019",
+    "slug": "voice-typing-google-docs",
+    "title": "Voice Typing in Google Docs: Built-In Tools and Alternatives",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A024",
+    "slug": "dictate-ai-prompts",
+    "title": "How to Dictate AI Prompts Instead of Typing",
+    "edition": "balanced",
+    "figures": [
+      "anatomy",
+      "before-after",
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A027",
     "slug": "vibe-coding-with-voice",
     "title": "Vibe Coding With Voice: A Practical Dictation Workflow",
@@ -37,9 +131,100 @@
     ]
   },
   {
+    "id": "A034",
+    "slug": "wispr-flow-alternatives",
+    "title": "Wispr Flow Alternatives: How to Choose a Dictation App",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A037",
+    "slug": "free-dictation-software",
+    "title": "Free Dictation Software: Free Plans, Trials, and Betas",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A038",
+    "slug": "cross-platform-dictation-apps",
+    "title": "Cross-Platform Dictation Apps for Mac, Windows, and Linux",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A043",
+    "slug": "dictation-microphone-settings",
+    "title": "Dictation Cannot Hear You? Check Microphone Selection and Permissions",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A056",
     "slug": "voice-messages-vs-dictated-text",
     "title": "Voice Messages vs. Dictated Text: Choosing How to Reply",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A058",
+    "slug": "set-up-microphone-and-accessibility-permissions-for-desktop-dictation",
+    "title": "Set Up Microphone and Accessibility Permissions for Desktop Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A063",
+    "slug": "install-a-mac-dictation-app-from-a-dmg",
+    "title": "Install a Mac Dictation App From a DMG",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A078",
+    "slug": "install-a-desktop-dictation-app-on-windows",
+    "title": "Install a Desktop Dictation App on Windows",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A080",
+    "slug": "set-microphone-permissions-for-dictation-in-windows",
+    "title": "Set Microphone Permissions for Dictation in Windows",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A098",
+    "slug": "deb-rpm-or-appimage-which-dictation-package-should-you-download",
+    "title": "DEB, RPM, or AppImage: Which Dictation Package Should You Download?",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A100",
+    "slug": "check-whether-your-linux-session-uses-wayland-or-x11",
+    "title": "Check Whether Your Linux Session Uses Wayland or X11",
     "edition": "balanced",
     "figures": [
       "decision-tree"
