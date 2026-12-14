@@ -4,6 +4,7 @@ export const numbers: StorySource = {
   id: "A160",
   status: "published",
   publishedAt: "2026-12-14T17:16:10Z",
+  updatedAt: "2026-12-14T17:23:36Z",
   topic: "Proofreading",
   headline: ["Dictating dates,", "prices and quantities"],
   summary: "Say the month by name, give each number a unit and spell out whether a price is per item or for the whole order. Check the written figures against the original before sending.",
@@ -36,7 +37,7 @@ export const numbers: StorySource = {
       label: "The message",
       title: "Leave the pickup time open",
       body: [
-        { label: "A checked message", template: "Please collect 15 chairs for the June 5 concert. The rate is $12.50 per chair, or $187.50 for all 15. I’m still waiting for the pickup time." },
+        { label: "A checked message", template: "Please collect 15 chairs for the June 5 concert. The rate is USD 12.50 per chair, or USD 187.50 for all 15. I’m still waiting for the pickup time." },
         "The volunteer now has a quantity to count and a price to check. Nobody has to be at the rental desk at 12:50.",
       ],
     },
