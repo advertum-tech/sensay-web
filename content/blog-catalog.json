@@ -1,0 +1,187 @@
+[
+  {
+    "id": "A027",
+    "slug": "vibe-coding-with-voice",
+    "title": "Vibe Coding With Voice: A Practical Dictation Workflow",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A028",
+    "slug": "dictate-emails",
+    "title": "How to Dictate Emails Instead of Typing Them",
+    "edition": "balanced",
+    "figures": [
+      "anatomy",
+      "before-after"
+    ]
+  },
+  {
+    "id": "A029",
+    "slug": "first-draft-with-dictation",
+    "title": "How to Write a First Draft With Dictation",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A032",
+    "slug": "dictate-bug-reports",
+    "title": "How to Write Bug Reports With Voice Dictation",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A056",
+    "slug": "voice-messages-vs-dictated-text",
+    "title": "Voice Messages vs. Dictated Text: Choosing How to Reply",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A139",
+    "slug": "dictation-recognizes-speech-but-does-not-insert-it",
+    "title": "Dictation Recognizes Speech but Does Not Insert It",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree",
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A160",
+    "slug": "dictating-numbers-dates-and-amounts-accurately",
+    "title": "Dictating Numbers, Dates, and Amounts Accurately",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A168",
+    "slug": "how-long-should-a-dictation-segment-be",
+    "title": "How Long Should a Dictation Segment Be?",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A176",
+    "slug": "why-spoken-sentences-need-different-editing-from-typed-sentences",
+    "title": "Why Spoken Sentences Need Different Editing From Typed Sentences",
+    "edition": "editorial",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A197",
+    "slug": "use-dictation-for-knowledge-transfer-before-time-off",
+    "title": "Use Dictation for Knowledge Transfer Before Time Off",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A203",
+    "slug": "dictate-fiction-dialogue-without-losing-speaker-changes",
+    "title": "Dictate Fiction Dialogue Without Losing Speaker Changes",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A227",
+    "slug": "dictate-a-refactoring-request-with-clear-constraints",
+    "title": "Dictate a Refactoring Request With Clear Constraints",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A262",
+    "slug": "meeting-notes-vs-meeting-transcripts-what-should-you-keep",
+    "title": "Meeting Notes vs. Meeting Transcripts: What Should You Keep?",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A317",
+    "slug": "why-dictation-cannot-replace-every-keyboard-action",
+    "title": "Why Dictation Cannot Replace Every Keyboard Action",
+    "edition": "editorial",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A354",
+    "slug": "why-desktop-dictation-may-still-need-an-internet-connection",
+    "title": "Why Desktop Dictation May Still Need an Internet Connection",
+    "edition": "editorial",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A360",
+    "slug": "accuracy-vs-editing-time-which-dictation-result-is-more-useful",
+    "title": "Accuracy vs. Editing Time: Which Dictation Result Is More Useful?",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A361",
+    "slug": "how-to-compare-dictation-latency-fairly",
+    "title": "How to Compare Dictation Latency Fairly",
+    "edition": "editorial",
+    "figures": [
+      "flowchart",
+      "comparison"
+    ]
+  },
+  {
+    "id": "A363",
+    "slug": "push-to-talk-vs-toggle-dictation",
+    "title": "Push-to-Talk vs. Toggle Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A420",
+    "slug": "sensay-backend-latency",
+    "title": "Where Dictation Latency Comes From: Inside the Sensay Backend",
+    "edition": "editorial",
+    "figures": [
+      "data-chart",
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A421",
+    "slug": "when-everyone-in-the-office-dictates",
+    "title": "What Happens When Everyone in an Open Office Starts Dictating?",
+    "edition": "editorial",
+    "figures": [
+      "mind-map"
+    ]
+  }
+]

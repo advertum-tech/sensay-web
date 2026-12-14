@@ -6,9 +6,9 @@ export const en = {
     description:
       "Speak. Get clean, ready-to-send text in your email, Slack, WhatsApp, or anywhere else. No typing. No switching apps.",
     ogLocale: "en_US",
-    url: "https://sensay.app",
+    url: "https://www.sensay.app",
     siteName: "Sensay",
-    ogImage: "https://sensay.app/sensay/og.png",
+    ogImage: "https://www.sensay.app/sensay/og.png",
   },
 
   header: {

@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seo:check": "node scripts/check-blog-seo.mjs",
+    "agents:check": "node scripts/check-blog-agents.mjs"
   },
   "dependencies": {
     "next": "16.2.2",

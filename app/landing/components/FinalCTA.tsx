@@ -1,5 +1,7 @@
+import Link from "next/link";
 import SensayDot from "./SensayDot";
 import AnimatedSensayLogoHover from "./AnimatedSensayLogoHover";
+import { showBlogLink } from "@/app/blog/stories";
 
 export default function FinalCTA() {
   return (
@@ -86,6 +88,10 @@ export default function FinalCTA() {
 
           {/* Divider — full wrapper width via negative margin */}
           <div className="border-t border-white/20 mb-6 md:mb-8 -mx-5 md:-mx-12 xl:-mx-[100px]" />
+
+          {showBlogLink && <div className="text-center mb-6">
+            <Link href="/blog" className="text-[#e3dad0] underline underline-offset-4">Guides &amp; Stories</Link>
+          </div>}
 
           {/* Tagline */}
           <p className="text-center font-['Inter',sans-serif] text-[13px] leading-[28px] uppercase text-[#bfb9ac] mb-6 md:mb-8">
