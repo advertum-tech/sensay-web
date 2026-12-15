@@ -3,12 +3,15 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import s from "./journal.module.css";
 
-export function BalancedCatalog({ children }: { children: ReactNode }) {
+export function BalancedCatalog({ children, search }: { children: ReactNode; search?: ReactNode }) {
   return <main id="content" className={s.balancedCatalog}>
     <header className={s.balancedIntro}>
       <p className={s.balancedOverline}>THE SENSAY JOURNAL</p>
       <h1>Guides <span>&amp; Stories</span></h1>
-      <p>Practical guides to voice typing and stories from the Sensay team.</p>
+      <div className={s.balancedDescription}>
+        <p>Practical guides to voice typing and stories from the Sensay team.</p>
+        {search}
+      </div>
     </header>
     <section aria-label="Articles" className={s.balancedStories}>{children}</section>
   </main>;

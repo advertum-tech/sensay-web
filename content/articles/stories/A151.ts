@@ -54,6 +54,6 @@ export const story151: StorySource = {
   ],
   related: [
     "A145",
-    "A141"
+    "A295"
   ]
 };

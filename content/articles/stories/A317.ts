@@ -50,5 +50,5 @@ export const keyboard: StorySource = {
     },
   ],
   cta: ["Try the edit", "both ways.", "Dictate the directions in a blank note. Change one word by hand, then try speaking the whole line again."],
-  related: ["A168", "A056"],
+  related: ["A174", "A056"],
 };

@@ -48,12 +48,9 @@ export function storyLink(story: Story, url: LinkFor) {
   return "- " + link(story.title, url(story.href + "/index.md"));
 }
 
-export function storyMarkdown(story: Story, stories: Story[], url: LinkFor) {
-  const sections = [
-    "# " + story.headline.join(" "), story.summary,
-    ["Sensay team", story.topic, story.publishedAt, story.updatedAt && "Updated " + story.updatedAt].filter(Boolean).join(" · "),
-    link("Read on Sensay", url(story.href)),
-  ];
+// Share the readable body, including diagrams, without navigation or recommendations.
+export function storyBody(story: Story, stories: Story[], url: LinkFor) {
+  const sections: string[] = [];
   if (story.openingFigure) sections.push(figure(story.openingFigure, "##"));
   sections.push(story.lead);
   for (const chapter of story.chapters) {
@@ -76,8 +73,18 @@ export function storyMarkdown(story: Story, stories: Story[], url: LinkFor) {
     sections.push("## " + story.dataset.title, story.dataset.scope,
       link("Download the readings (CSV)", url(story.href + "/measurements.csv")));
   }
-  sections.push("## " + story.cta[0] + " " + story.cta[1], story.cta[2],
-    link("Download Sensay", url("/download")), "## Keep reading");
+  return sections;
+}
+
+export function storyMarkdown(story: Story, stories: Story[], url: LinkFor) {
+  const sections = [
+    "# " + story.headline.join(" "), story.summary,
+    ["Sensay team", story.topic, story.publishedAt, story.updatedAt && "Updated " + story.updatedAt].filter(Boolean).join(" · "),
+    link("Read on Sensay", url(story.href)),
+    ...storyBody(story, stories, url),
+    "## " + story.cta[0] + " " + story.cta[1], story.cta[2],
+    link("Download Sensay", url("/download")), "## Keep reading",
+  ];
   const related = story.related.flatMap(id => {
     const item = stories.find(candidate => candidate.id === id && id !== story.id);
     return item ? [storyLink(item, url)] : [];

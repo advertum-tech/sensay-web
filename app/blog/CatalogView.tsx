@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { BalancedCatalog, GuidePair, WorkshopFeature } from "./BalancedCatalog";
+import { GuidePair, WorkshopFeature } from "./BalancedCatalog";
+import { SearchableCatalog } from "./SearchableCatalog";
 import { CoverArt } from "./CoverArt";
 import { catalogPath } from "./content";
 import type { Catalog } from "./catalog";
@@ -52,17 +53,19 @@ function FrontPage({ feature, pair, rest }: Catalog) {
 
 export function CatalogView({ catalog }: { catalog: Catalog }) {
   const { page, pages, ordered } = catalog;
-  return <BalancedCatalog>
+  return <>
     {ordered.length > 0 && <link rel="alternate" type="text/markdown" href="/blog/index.md" />}
     <CatalogSchema catalog={catalog} />
-    {!ordered.length ? <p>New guides and stories are on their way.</p>
-      : page === 1 ? <FrontPage {...catalog} /> : <ReadingList stories={ordered} />}
-    {pages > 1 && <nav className={c.pagination} aria-label="Article pages">
-      {page > 1 && <Link href={catalogPath(page - 1)}>‹ Previous</Link>}
-      {Array.from({ length: pages }, (_, i) => i + 1)
-        .filter(n => n === 1 || n === pages || Math.abs(n - page) <= 1)
-        .map(n => <Link key={n} aria-current={page === n ? "page" : undefined} href={catalogPath(n)}>{n}</Link>)}
-      {page < pages && <Link href={catalogPath(page + 1)}>Next ›</Link>}
-    </nav>}
-  </BalancedCatalog>;
+    <SearchableCatalog>
+      {!ordered.length ? <p>New guides and stories are on their way.</p>
+        : page === 1 ? <FrontPage {...catalog} /> : <ReadingList stories={ordered} />}
+      {pages > 1 && <nav className={c.pagination} aria-label="Article pages">
+        {page > 1 && <Link href={catalogPath(page - 1)}>‹ Previous</Link>}
+        {Array.from({ length: pages }, (_, i) => i + 1)
+          .filter(n => n === 1 || n === pages || Math.abs(n - page) <= 1)
+          .map(n => <Link key={n} aria-current={page === n ? "page" : undefined} href={catalogPath(n)}>{n}</Link>)}
+        {page < pages && <Link href={catalogPath(page + 1)}>Next ›</Link>}
+      </nav>}
+    </SearchableCatalog>
+  </>;
 }

@@ -46,5 +46,5 @@ export const desktop: StorySource = {
     },
   ],
   cta: ["Before your", "next trip.", "Start with a short sentence online. Check which speech service you’re using before you disconnect."],
-  related: ["A420", "A139"],
+  related: ["A355", "A143"],
 };

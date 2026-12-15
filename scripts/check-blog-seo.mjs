@@ -74,7 +74,10 @@ async function checkPage(path, doc, article) {
     assert.equal(post.dateModified, meta("article:modified_time"));
     assert(doc.querySelectorAll("article section p").length > 0);
     assert(doc.querySelector('main a[href="/blog"]'));
-    links.set(path, hrefs(doc, 'nav[aria-label="Related reading"] li a'));
+    const inline = new Set(hrefs(doc, "article section a"));
+    const related = hrefs(doc, 'nav[aria-label="Related reading"] li a');
+    for (const href of related) assert(!inline.has(href), path + " repeats an inline link in Keep reading: " + href);
+    links.set(path, related);
   } else {
     assert.equal(schema["@type"], "CollectionPage");
     assert.deepEqual(schema.mainEntity.itemListElement.map(item => item.url),
@@ -99,6 +102,12 @@ for (const path of pages) {
     break;
   }
   await checkPage(path, doc, false);
+  assert(doc.querySelector('main input[type="search"]'), "Missing catalog search on " + path);
+  if (path === "/blog") {
+    for (const slug of ["voice-typing-mac", "voice-typing-windows-11", "voice-typing-linux"]) {
+      assert(entries.includes("/blog/" + slug), "Missing first-page guide: " + slug);
+    }
+  }
   for (const href of entries) {
     assert.match(href, /^\/blog\/[a-z0-9-]+$/);
     assert(!articles.has(href), "Duplicate " + href);
@@ -107,6 +116,11 @@ for (const path of pages) {
   for (const href of hrefs(doc, 'nav[aria-label="Article pages"] a')) pages.add(href);
 }
 assert.equal(Boolean(home.querySelector('a[href="/blog"]')), articles.size > 0);
+const search = await get("/blog/search.json");
+assert.match(search.headers.get("x-robots-tag") ?? "", /noindex/);
+const index = await search.json();
+assert.deepEqual(index.map(item => item.href).sort(), [...articles].sort(), "Search and catalog differ");
+assert(index.every(item => item.headline && item.words), "Incomplete search index");
 const expected = [origin + "/"];
 if (!preview && articles.size) expected.push(...["/facts", "/download", ...pages, ...articles].map(path => origin + path));
 assert.deepEqual(urls.sort(), expected.sort(), "Sitemap and visible catalog differ");

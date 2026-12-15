@@ -430,9 +430,9 @@ import { story274 } from "@/content/articles/stories/A274";
 import { story294 } from "@/content/articles/stories/A294";
 
 export const secondBatch = [bugReport, editingTime, voiceMessage, numbers, codingLoop, keyboard, handover, dialogue, timingTest, segment];
+const platformGuides = [macDictation, windowsDictation, linuxOptions];
 const nextBatch = [
-  macDictation, windowsDictation, ubuntuDictation, gmailReply, flowAlternatives, microphoneCheck,
-  firstLine, linuxOptions, holdToDictate, spokenPrompts,
+  ubuntuDictation, gmailReply, flowAlternatives, microphoneCheck, firstLine, holdToDictate, spokenPrompts,
 ];
 const nextTen = [
   macDiskImage, windowsInstaller, linuxPackages, macAccess, windowsAccess,
@@ -535,7 +535,12 @@ const releaseEleven = [
   story289, story290, story296, story295, story274,
   story294,
 ];
-const sources = [email, latency, firstDraft, ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen, ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix, ...releaseSeven, ...releaseEight, ...releaseNine, ...releaseTen, ...releaseEleven];
+const sources = [
+  latency, email, firstDraft, ...platformGuides,
+  ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen,
+  ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix, ...releaseSeven,
+  ...releaseEight, ...releaseNine, ...releaseTen, ...releaseEleven,
+];
 const planById = new Map((getLocalPlan() ?? catalog).map(row => [row.id, row]));
 export const showBlogLink = preview || sources.some(item => item.status === "published");
 
