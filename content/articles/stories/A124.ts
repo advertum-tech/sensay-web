@@ -4,6 +4,7 @@ export const story124: StorySource = {
   id: "A124",
   status: "published",
   publishedAt: "2026-12-15T08:52:20Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Shared spaces",
   headline: [
     "Can you dictate in a busy office",
@@ -64,6 +65,6 @@ export const story124: StorySource = {
   ],
   related: [
     "A249",
-    "A122"
+    "A123"
   ]
 };

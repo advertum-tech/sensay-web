@@ -4,9 +4,10 @@ export const flowAlternatives: StorySource = {
   id: "A034",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Choosing an app",
   headline: ["Wispr Flow alternatives", "for Windows and Linux"],
-  summary: "Sensay offers builds for Windows 10 and 11 on x64 and Linux on x86_64 or ARM64. If you need on-device recognition on both computers, look at Handy. Check each installer against your processor before testing the shortcut in your usual editor.",
+  summary: "For a Wispr Flow alternative on both Windows x64 and Linux ARM64, consider Sensay if hosted recognition fits your work. For on-device recognition, check Handy’s builds and model requirements on both computers.",
   cover: {
     type: "comparison", title: "Can one app cover both desks?",
     criterion: "Checked December 14, 2026",
@@ -24,6 +25,12 @@ export const flowAlternatives: StorySource = {
       label: "Two machines",
       title: "Start with the computer that rules an app out",
       body: [
+        {
+          intro: "If you only need a replacement on one Linux machine, start with the",
+          storyId: "A035",
+          label: "Linux desktop comparison",
+          outro: ". Here the same app has to work at both desks."
+        },
         "Take a Windows 11 laptop with an x64 processor and an Ubuntu desktop running ARM64. On Windows, look for System type under Settings → System → About. On Ubuntu, run dpkg --print-architecture in a terminal to see which Debian packages fit. In this example the answer is arm64. An amd64 package is for x86_64.",
         { intro: "As of December 14, 2026,", link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements", label: "Wispr Flow’s system requirements", outro: " list Windows 10 and 11 on x64 and limit Linux to x86_64. That rules out our ARM64 desktop." },
         { intro: "What if Ubuntu reports amd64? The", link: "https://wisprflow.ai/downloads", label: "public Flow downloads page", outro: " still offers a vote for Linux support. The requirements page alone doesn’t tell you whether you can get the app. Check for an official Linux installer you can access before counting Flow as an option for both desks." },
@@ -57,5 +64,5 @@ export const flowAlternatives: StorySource = {
     },
   ],
   cta: ["Try the", "harder machine first.", "If both installers fit and hosted audio works for you, try Sensay in your Linux editor. Check the line below Packing list before setting up Windows."],
-  related: ["A009", "A360"],
+  related: ["A009", "A036"],
 };

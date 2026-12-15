@@ -4,12 +4,13 @@ export const story158: StorySource = {
   id: "A158",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Punctuation",
   headline: [
     "Do you have to say",
     "punctuation out loud?"
   ],
-  summary: "Try a sentence without naming the marks. If the result needs a comma, check whether your tool supports spoken punctuation in the active language. Test that command in a fresh line before relying on it. Type any marks the tool leaves out.",
+  summary: "Try voice typing commands on a short sentence first. Say “Wait comma Sam period” in English and check for a single comma and period. If the commands appear as words, check the active tool and language before trying again.",
   cover: {
     type: "comparison",
     title: "Can you get “Wait, Sam.”?",
@@ -59,6 +60,19 @@ export const story158: StorySource = {
           label: "Windows voice typing",
           outro: ", check the automatic punctuation setting and the list of commands for your language. With US English selected, start a separate line and try the command example above. Stop and count the marks. If you get “Wait comma Sam,” correct the line manually."
         }
+      ]
+    },
+    {
+      label: "Line breaks",
+      title: "Test a second command on the same sentence",
+      body: [
+        {
+          intro: "With English selected in",
+          link: "https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web",
+          label: "Word Dictate",
+          outro: ", try “Wait comma Sam period new line Call May period.” You want “Wait, Sam.” above “Call May.” Stop recording and count the lines. A literal “new line” tells you the command did not take effect."
+        },
+        "With Apple Dictation, “new line” gives one Return and “new paragraph” gives two. For a two-line message, try the first command. If the recipient’s name lands on a line of its own, repair the break by hand before sending."
       ]
     },
     {

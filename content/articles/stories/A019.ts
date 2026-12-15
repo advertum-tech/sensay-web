@@ -4,6 +4,7 @@ export const docsVoice: StorySource = {
   id: "A019",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Google Docs",
   headline: ["Voice typing", "in Google Docs"],
   summary: "In an editable Google Doc, choose Tools → Voice typing, pick your language and click the microphone. Click it again to stop. If you also write in other apps, try your computer’s built-in dictation in both places before installing another tool.",
@@ -50,5 +51,5 @@ export const docsVoice: StorySource = {
     },
   ],
   cta: ["Change the", "opening time.", "In each draft, replace eight with nine. Keep the simplest tool that gives you editable text everywhere you need it."],
-  related: ["A015", "A006"],
+  related: ["A015", "A022"],
 };

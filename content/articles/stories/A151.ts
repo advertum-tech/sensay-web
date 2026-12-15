@@ -4,6 +4,7 @@ export const story151: StorySource = {
   id: "A151",
   status: "published",
   publishedAt: "2026-12-15T08:52:20Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Repeated phrases",
   headline: [
     "Why speech recognition",
@@ -53,6 +54,6 @@ export const story151: StorySource = {
   ],
   related: [
     "A145",
-    "A168"
+    "A141"
   ]
 };

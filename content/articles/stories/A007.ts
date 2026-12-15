@@ -4,12 +4,13 @@ export const story007: StorySource = {
   id: "A007",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Windows 10",
   headline: [
     "Set up dictation",
     "on Windows 10"
   ],
-  summary: "On Windows 10, check online speech recognition under Settings → Privacy → Speech. Connect to the internet, select a text field and press Win + H. With US English input, say “Stop dictation” to finish. Check that the words are editable.",
+  summary: "Windows 10 includes free online dictation. Click in Notepad, press Win + H and speak. With US English input, say “Stop dictation” to finish. On an x64 PC, Wispr Flow Free offers a hold shortcut with a weekly allowance.",
   cover: {
     type: "flowchart",
     title: "A Windows 10 test with US English input",
@@ -62,6 +63,31 @@ export const story007: StorySource = {
       ]
     },
     {
+      label: "Free options",
+      title: "Which free option fits this PC?",
+      body: [
+        "Win + H comes with Windows 10 and needs an internet connection. You can try it without signing up for a dictation plan. Microsoft lists several input languages, including French and Spanish. The Windows 10 voice commands in its guide require US English.",
+        {
+          intro: "For a hold shortcut, check System type under Settings → System → About.",
+          link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements",
+          label: "Wispr Flow for Windows",
+          outro: " lists Windows 10 on x64. If that matches your PC, use the same Notepad file. Hold your Flow shortcut, repeat “Pack the folding table” and release. Check the last word before you edit the shape."
+        },
+        {
+          intro: "Flow also needs",
+          link: "https://docs.wisprflow.ai/articles/4048537120",
+          label: "an internet connection",
+          outro: " and supports dictation in over 100 languages. Check that yours is listed and try a real item name before switching."
+        },
+        {
+          intro: "After any trial, check the",
+          link: "https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment",
+          label: "Flow Free weekly allowance",
+          outro: " in your account. For occasional lists, either route may cover the job. For a week of long reports, count the drafts too. If you need to work offline, look for a tool with a downloaded model and test it after disconnecting."
+        }
+      ]
+    },
+    {
       label: "Another program",
       title: "Take the list with you",
       body: [
@@ -76,6 +102,6 @@ export const story007: StorySource = {
   ],
   related: [
     "A006",
-    "A043"
+    "A088"
   ]
 };

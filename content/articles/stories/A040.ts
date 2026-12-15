@@ -4,12 +4,13 @@ export const story040: StorySource = {
   id: "A040",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Windows alternatives",
   headline: [
     "Alternatives to",
     "Windows voice typing"
   ],
-  summary: "On Windows 11, try Win + H in your usual text box before choosing another app. Consider push to talk for frequent short entries or a tool with a downloaded speech model if online recognition is off limits. Check installation rules separately.",
+  summary: "Windows 11 voice typing starts with Win + H. Wispr Flow can capture a label while you hold Ctrl + Windows. Try three labels with each tool and check the text, the number of corrections and which hand stays free.",
   cover: {
     type: "comparison",
     title: "Which control suits short entries?",
@@ -64,6 +65,20 @@ export const story040: StorySource = {
           label: "Sensay",
           outro: ", hold while saying one label and release to finish. Check each label before starting the next."
         }
+      ]
+    },
+    {
+      label: "Wispr Flow",
+      title: "Try the same three labels in Wispr Flow",
+      body: [
+        {
+          intro: "On a supported Windows x64 PC, check",
+          link: "https://docs.wisprflow.ai/articles/6409258247-starting-your-first-dictation",
+          label: "Flow’s push-to-talk binding",
+          outro: ". The default is Ctrl + Windows. Stop the Windows microphone first. If another recorder uses those keys, close it for this test."
+        },
+        "On a blank line, hold the Flow shortcut, say “blue stripe” and release. Wait for the text before pressing Enter. Record “plain cotton” and “green check” on separate lines the same way.",
+        "Compare this set with the Win + H lines. Count a misplaced word, an extra stop command or a label that landed on the previous line as a correction. With three clean lines in both sets, choose the gesture you can repeat without dropping a swatch."
       ]
     },
     {

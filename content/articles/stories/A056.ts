@@ -4,6 +4,7 @@ export const voiceMessage: StorySource = {
   id: "A056",
   status: "published",
   publishedAt: "2026-12-14T17:16:10Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Everyday messages",
   headline: ["Send your voice", "or send the words?"],
   summary: "Send a voice message when the sound matters and the other person can listen. Dictate a text reply when they need to read quietly, copy a detail or find it again later.",
@@ -37,5 +38,5 @@ export const voiceMessage: StorySource = {
     },
   ],
   cta: ["Make the directions", "easy to find.", "Dictate a one-line answer in a blank note. Read it as if you were showing it to a driver."],
-  related: ["A160", "A317"],
+  related: ["A016", "A017"],
 };

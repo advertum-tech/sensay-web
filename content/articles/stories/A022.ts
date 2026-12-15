@@ -4,12 +4,13 @@ export const story022: StorySource = {
   id: "A022",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Word documents",
   headline: [
     "Dictate a paragraph",
     "in Microsoft Word"
   ],
-  summary: "Click in an editable Word document and choose Home → Dictate when available. Wait for the microphone to listen, speak and stop it. If you use an external dictation app, leave Word’s microphone off and start the app with its own shortcut.",
+  summary: "In Word for Microsoft 365, click in the paragraph and choose Home → Dictate. On a Mac, Option + F1 can start Word Dictate. If the button is missing, use Mac Dictation or press Win + H on Windows 10 or 11.",
   cover: {
     type: "comparison",
     title: "Two ways to fill the paragraph",
@@ -56,6 +57,37 @@ export const story022: StorySource = {
       ]
     },
     {
+      label: "Your edition",
+      title: "Find the right control for your edition of Word",
+      body: [
+        {
+          intro: "Check",
+          link: "https://support.microsoft.com/en-gb/office/lifecycle/lc-account/about-office-what-version-of-office-am-i-using",
+          label: "the product name",
+          outro: " under File → Account → Product Information on Windows or Word → About Word on Mac. A Windows version and a Word edition answer different questions."
+        },
+        {
+          intro: "Word for Microsoft 365 on Mac. Choose Home → Dictate or press Option + F1. Stop with Word’s microphone control. To try",
+          link: "https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac",
+          label: "Mac Dictation",
+          outro: " instead, leave Word’s microphone off. Use the shortcut shown in System Settings → Keyboard → Dictation and press Escape to finish."
+        },
+        {
+          intro: "Word for Microsoft 365 on Windows. Choose Home → Dictate. On a US keyboard, Microsoft also lists",
+          link: "https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-dictate-a-document-in-word",
+          label: "Alt + the backquote key",
+          outro: " for Word on Windows. Stop with the toolbar microphone. On Windows 10 or 11, Win + H starts Windows dictation separately in the same paragraph."
+        },
+        {
+          intro: "Word 2016. Check Home for Dictate. If your standalone copy lacks it, click below Visitors. On",
+          storyId: "A007",
+          label: "Windows 10",
+          outro: ", press Win + H with an internet connection. Say the first sentence below and, in US English, say “Stop dictation.” On Mac use the system shortcut above."
+        },
+        "Word 2019. Look on Home for Dictate. If it’s missing, click under Visitors and use Win + H on Windows 10 or 11, or the Mac shortcut in Keyboard settings. Stop the microphone and make sure you can edit the sentence under Visitors."
+      ]
+    },
+    {
       label: "The recording",
       title: "Choose one microphone",
       body: [
@@ -65,12 +97,26 @@ export const story022: StorySource = {
           label: "Microsoft’s Dictate feature",
           outro: ", use a supported version of Word with a working mic and internet access. Check your Microsoft 365 sign-in and subscription if the button is missing. In Word for the web, check browser microphone permission too."
         },
-        "Start Dictate on Home, wait for the listening indicator and say “The west gallery reopened in May. Weekend tours resumed in June.” Stop with the mic control. Fix punctuation by hand as needed.",
+        "Start the tool you picked above and wait for its listening indicator. Say “The west gallery reopened in May. Weekend tours resumed in June.” Stop with that tool’s control and fix punctuation by hand as needed.",
         {
           intro: "If you already use",
           link: "https://www.sensay.app/facts",
           label: "Sensay",
           outro: " across several editors, try its hold shortcut in a second practice copy. With recording and insertion access and the speech service available, hold, say the same two lines and release. Keep focus in Word until the result appears."
+        }
+      ]
+    },
+    {
+      label: "English commands",
+      title: "Try a comma, a correction and a paragraph break",
+      body: [
+        "With Word Dictate set to English, try “In May comma the west gallery reopened period” in a spare paragraph. Look for one comma after May. To fix the month in a separate practice sentence, say “delete last word” just after saying “April,” then say “May.” Check what disappeared before continuing.",
+        "For a paragraph break, check the commands available in the active tool. Word lists “new line” in its English guide. If “new paragraph” comes out as text, stop recording, remove those words and press Enter in Word. Apple Dictation treats “new paragraph” as two presses of Return, so check for an extra blank paragraph.",
+        {
+          intro: "Already have a recording of the gallery notes?",
+          storyId: "A365",
+          label: "Compare Dictate with Transcribe",
+          outro: " before playing the file into a microphone."
         }
       ]
     },
@@ -88,7 +134,7 @@ export const story022: StorySource = {
     "May belongs to reopening and June to tours. Confirm both dates in the body paragraph before saving your working copy."
   ],
   related: [
-    "A002",
+    "A019",
     "A160"
   ]
 };

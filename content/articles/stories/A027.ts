@@ -4,6 +4,7 @@ export const codingLoop: StorySource = {
   id: "A027",
   status: "published",
   publishedAt: "2026-12-14T17:16:10Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Developer workflows",
   headline: ["Vibe coding", "by voice"],
   summary: "Dictate one visible change and a way to check it. Read the prompt before sending, try the resulting behavior yourself and tell the coding assistant exactly where it differs from what you asked for.",
@@ -48,5 +49,5 @@ export const codingLoop: StorySource = {
     },
   ],
   cta: ["Talk through", "one click.", "Dictate what the screen should show right after a click and what should still be true a moment later."],
-  related: ["A032", "A168"],
+  related: ["A226", "A168"],
 };

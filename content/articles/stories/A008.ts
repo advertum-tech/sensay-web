@@ -4,9 +4,10 @@ export const linuxOptions: StorySource = {
   id: "A008",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Linux",
   headline: ["Voice typing on Linux", "for your desktop"],
-  summary: "Match the app to your distribution and package architecture. Then check whether your desktop uses Wayland or X11. Test the recording shortcut with your editor in front and see whether the words appear automatically or need a manual paste.",
+  summary: "For Linux speech to text, match the package to your distribution and processor, then check your desktop session. On Linux Mint Cinnamon, test the shortcut and insertion separately. A transcript in History can help recover a missing line.",
   cover: {
     type: "mind-map", title: "Four checks before choosing a Linux dictation setup",
     topic: "Will it work in my editor?",
@@ -42,6 +43,26 @@ export const linuxOptions: StorySource = {
       ],
     },
     {
+      label: "Mint Cinnamon",
+      title: "Speech to text on Linux Mint Cinnamon",
+      body: [
+        {
+          intro: "Take",
+          link: "https://www.linuxmint.com/download_all.php",
+          label: "Linux Mint 22 Cinnamon",
+          outro: " on a PC where dpkg --print-architecture prints amd64. For Sensay 0.2.1 the matching package is sensay_0.2.1_amd64.deb. Review the device access above and the dependencies in the package installer before accepting the installation."
+        },
+        "In Cinnamon’s sound settings, select your microphone under Input and speak. Look for activity on the meter. In Sensay Settings, select the same microphone and read Activation key. A fresh 0.2.1 configuration uses Ctrl + Super. Use the binding you actually see.",
+        "Suppose the session check returned x11. With the hosted service connected, open a blank text document, hold the key combination, say “Footbridge in morning fog” and release. Keep the editor focused. Cinnamon on X11 uses the clipboard route here. You can skip the GNOME extension instructions.",
+        {
+          intro: "If the page stays blank, check Sensay History. A matching caption means you can",
+          storyId: "A139",
+          label: "copy the text and check insertion",
+          outro: ". If no recording started, look for a Cinnamon shortcut using the same keys. If a recording started but there is no transcript, recheck the selected input and the speech service."
+        }
+      ]
+    },
+    {
       label: "Session",
       title: "Should the words appear on their own?",
       body: [
@@ -62,5 +83,5 @@ export const linuxOptions: StorySource = {
     },
   ],
   cta: ["Label", "the next photo.", "Try the caption in a second field. Count it as automatic insertion only if the words appear before you press paste."],
-  related: ["A009", "A034"],
+  related: ["A009", "A035"],
 };

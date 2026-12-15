@@ -4,12 +4,13 @@ export const story039: StorySource = {
   id: "A039",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Mac alternatives",
   headline: [
     "When to replace",
     "Mac Dictation"
   ],
-  summary: "Keep Apple Dictation if it gives you editable text where you need it and the controls suit you. If the sticking point is stopping precisely, try a hold-to-talk tool. If one field stays empty, check that field before changing apps.",
+  summary: "Apple Dictation starts with your Mac’s Dictation shortcut and stops with Escape. Wispr Flow’s push-to-talk mode records while you hold a key. Try the same description in both and check where it ends.",
   cover: {
     type: "decision-tree",
     title: "Is Apple Dictation enough on this Mac?",
@@ -39,6 +40,20 @@ export const story039: StorySource = {
       ]
     },
     {
+      label: "Wispr Flow",
+      title: "Wispr Flow vs. Apple Dictation in the same record",
+      body: [
+        {
+          intro: "Start with an empty copy of the description field. Check",
+          link: "https://docs.wisprflow.ai/articles/6409258247-starting-your-first-dictation",
+          label: "Wispr Flow’s push-to-talk shortcut",
+          outro: " in Settings → General → Shortcuts. The usual Mac binding is Fn, or Control + Option on a keyboard without an Apple Fn key. If that gesture also starts Apple Dictation, change one binding first."
+        },
+        "Hold the Flow shortcut, say “Red ink on cream paper” and release on “paper.” Keep the cursor in the description box until you can read the words. Ask “Which year?” after recording ends.",
+        "Compare the two records. Did each capture “cream” and stop before the question? If the text is equally good, try the gesture while holding a clipboard. A free hand may settle the choice."
+      ]
+    },
+    {
       label: "The field",
       title: "What if the description never appeared?",
       body: [
@@ -62,7 +77,7 @@ export const story039: StorySource = {
   cta: [
     "Look for",
     "the question.",
-    "Compare both test descriptions. Keep a comfortable control that captures the whole description and leaves out “Which year?” in the app you use."
+    "Compare the descriptions you tried. Keep a comfortable control that captures the whole description and leaves out “Which year?” in the app you use."
   ],
   related: [
     "A059",

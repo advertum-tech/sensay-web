@@ -4,6 +4,7 @@ export const story146: StorySource = {
   id: "A146",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Dictation history",
   headline: [
     "Find and copy",
@@ -65,6 +66,6 @@ export const story146: StorySource = {
   ],
   related: [
     "A139",
-    "A030"
+    "A144"
   ]
 };

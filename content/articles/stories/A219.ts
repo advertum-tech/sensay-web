@@ -4,6 +4,7 @@ export const story219: StorySource = {
   id: "A219",
   status: "published",
   publishedAt: "2026-12-15T08:52:20Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Review comments",
   headline: [
     "Dictate a code review comment",
@@ -52,7 +53,7 @@ export const story219: StorySource = {
     "Check the comment against a row with exactly zero. The proposed lower bound should keep that row and hide −2."
   ],
   related: [
-    "A229",
+    "A218",
     "A227"
   ]
 };

@@ -4,12 +4,13 @@ export const story256: StorySource = {
   id: "A256",
   status: "published",
   publishedAt: "2026-12-15T08:52:20Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "AI conversations",
   headline: [
-    "Dictate a prompt",
+    "Dictate a ChatGPT prompt",
     "or talk it through?"
   ],
-  summary: "Choose dictation when you need to edit a message before submitting it. Choose a voice conversation when a spoken exchange is useful and you’re comfortable sharing each turn as you speak. In ChatGPT, Dictate and Voice start different interactions.",
+  summary: "For voice to text in ChatGPT, use the Dictate microphone and finish the recording. Edit the transcription in the message box before sending. Use Voice when you want to hear a reply and continue speaking.",
   cover: {
     type: "comparison",
     title: "Two ways to ask ChatGPT",
@@ -71,7 +72,13 @@ export const story256: StorySource = {
           label: "Dictate",
           outro: ". Record “Write one listing for The Last Run about the final night bus. Use at most twelve words including the title.” Finish recording and inspect the transcription before sending."
         },
-        "If “including” came back as “excluding,” change it. Sending audio for transcription happens before this edit. For material that cannot leave your computer, use an approved local workflow instead."
+        "If “including” came back as “excluding,” change it. Sending audio for transcription happens before this edit. For material that cannot leave your computer, use an approved local workflow instead.",
+        {
+          intro: "If the box stays empty,",
+          storyId: "A152",
+          label: "check the ChatGPT microphone and draft",
+          outro: " before repeating the prompt."
+        }
       ]
     }
   ],
@@ -81,7 +88,7 @@ export const story256: StorySource = {
     "“The Last Run” uses three of the twelve words. Count the remaining words in the answer and check that a listener would expect a bus."
   ],
   related: [
-    "A239",
-    "A249"
+    "A024",
+    "A255"
   ]
 };

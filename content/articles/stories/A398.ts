@@ -4,6 +4,7 @@ export const story398: StorySource = {
   id: "A398",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Getting started",
   headline: [
     "A first week of dictation",
@@ -62,7 +63,7 @@ export const story398: StorySource = {
     "List only tasks that saved effort without losing reliability and any corrections you still need to make. An empty list is a valid result."
   ],
   related: [
-    "A030",
+    "A177",
     "A399"
   ]
 };

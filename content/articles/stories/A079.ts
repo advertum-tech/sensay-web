@@ -4,12 +4,13 @@ export const story079: StorySource = {
   id: "A079",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Windows shortcuts",
   headline: [
     "Pick a push-to-talk key",
     "on Windows"
   ],
-  summary: "Use a shortcut your dictation app supports and you can hold comfortably. Treat Ctrl + Windows as a candidate only if the app offers it. Check what those keys already do, then test one hold and release in Notepad before adopting the shortcut.",
+  summary: "Win + H starts built-in Windows voice typing. For push to talk, check your app’s own shortcut. Test it in Notepad before using it with your slides, especially if you also press arrow keys while speaking.",
   cover: {
     type: "decision-tree",
     title: "Is this combination available?",
@@ -29,7 +30,7 @@ export const story079: StorySource = {
       label: "Before assigning",
       title: "Look for a longer shortcut",
       body: [
-        "Write down your current binding. Look at the push-to-talk choices in your app and the shortcuts in your presentation software. If the recording key is fixed, you can still decide whether the tool fits this job.",
+        "On a connected Windows 11 PC, put the cursor in Notepad and press Win + H once. Say “Next slide” and stop with the microphone button. That gives you a sample of the built-in control. To record only while you hold a key, write down your app’s current binding first. Look at the push-to-talk choices in your app and the shortcuts in your presentation software. If the recording key is fixed, you can still decide whether the tool fits this job.",
         {
           intro: "A conflict can involve a third key. On Windows,",
           link: "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
@@ -55,6 +56,6 @@ export const story079: StorySource = {
   ],
   related: [
     "A091",
-    "A363"
+    "A007"
   ]
 };

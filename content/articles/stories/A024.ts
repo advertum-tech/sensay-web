@@ -11,6 +11,7 @@ export const spokenPrompts: StorySource = {
   id: "A024",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "AI prompts",
   headline: ["How to dictate", "an AI prompt"],
   summary: "Dictate the task, the context and one constraint into an unsent draft. Stop recording, remove any instruction you changed your mind about and check exact details against the source before submitting the prompt.",
@@ -79,5 +80,5 @@ export const spokenPrompts: StorySource = {
     },
   ],
   cta: ["Find the", "abandoned instruction.", "Read through your draft for changes of mind. For each one, keep the request you meant, delete the version you dropped and leave unrelated constraints in place."],
-  related: ["A176", "A027"],
+  related: ["A256", "A027"],
 };

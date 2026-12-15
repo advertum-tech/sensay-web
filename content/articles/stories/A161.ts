@@ -4,6 +4,7 @@ export const story161: StorySource = {
   id: "A161",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Names",
   headline: [
     "Get an unfamiliar name right",
@@ -48,7 +49,7 @@ export const story161: StorySource = {
     "Open the badge preview and compare the name with the confirmation again. A corrected introduction doesn’t update a separate badge file."
   ],
   related: [
-    "A174",
+    "A162",
     "A175"
   ]
 };

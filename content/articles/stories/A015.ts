@@ -6,6 +6,7 @@ export const slackText: StorySource = {
   id: "A015",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Slack replies",
   headline: ["How to dictate a text reply", "in a Slack thread"],
   summary: "In Slack on desktop or in a browser, choose Reply in thread and put the cursor in the reply box. Start your computer’s dictation tool, speak and stop. Check the editable words and leave the option to also send to the channel unchecked. Anyone with access to the thread can still read a posted reply.",
@@ -46,5 +47,5 @@ export const slackText: StorySource = {
     },
   ],
   cta: ["One job", "each.", "Look at the unsent reply. Could your colleague pack the right item without listening to a clip or reading a correction?"],
-  related: ["A056", "A176"],
+  related: ["A018", "A313"],
 };

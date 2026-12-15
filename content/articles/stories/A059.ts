@@ -4,12 +4,13 @@ export const story059: StorySource = {
   id: "A059",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:22:09Z",
   topic: "Mac keyboards",
   headline: [
     "Which key should you hold",
     "for dictation on a Mac?"
   ],
-  summary: "In Sensay for Mac, try Globe (fn) if the key reaches macOS and you rarely use it for another action. Choose Right Option if Globe is busy or missing and your keyboard has a spare right Option key. Check your usual layout and symbols after a test sentence.",
+  summary: "Find your Mac dictation shortcut in System Settings → Keyboard → Dictation. Try it in TextEdit and press Escape to stop. Sensay has a separate hold key. Choose one that leaves your usual layout switch and symbols available.",
   cover: {
     type: "comparison",
     title: "Which key can you spare?",
@@ -57,7 +58,7 @@ export const story059: StorySource = {
           intro: "In System Settings → Keyboard, check what a press of Globe or Fn does. Check the",
           link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",
           label: "Apple Dictation shortcut",
-          outro: " separately. Apple’s setting controls the built-in feature. Sensay has its own selector."
+          outro: " separately. Run the shortcut shown there and dictate the product name. Press Escape and check that the name is editable. If you only needed Apple Dictation, you can stop here. Sensay has its own key selector."
         }
       ]
     },

@@ -58,7 +58,7 @@
   {
     "id": "A007",
     "slug": "dictation-windows-10",
-    "title": "Dictation Software for Windows 10: Setup and Options",
+    "title": "Free Dictation on Windows 10 With Win + H or Wispr Flow",
     "edition": "balanced",
     "figures": [
       "flowchart"
@@ -195,7 +195,7 @@
   {
     "id": "A022",
     "slug": "dictation-microsoft-word",
-    "title": "How to Dictate in Microsoft Word",
+    "title": "How to Dictate in Word on Mac and Windows",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -343,7 +343,7 @@
   {
     "id": "A039",
     "slug": "mac-dictation-alternatives",
-    "title": "Alternatives to Built-In Mac Dictation",
+    "title": "Wispr Flow vs. Mac Dictation and Other Alternatives",
     "edition": "balanced",
     "figures": [
       "decision-tree"
@@ -352,7 +352,7 @@
   {
     "id": "A040",
     "slug": "windows-voice-typing-alternatives",
-    "title": "Windows Voice Typing Alternatives: Choosing a Desktop App",
+    "title": "Windows Voice Typing vs. Wispr Flow and Other Alternatives",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -790,7 +790,7 @@
   {
     "id": "A152",
     "slug": "dictation-fails-only-in-one-app-how-to-isolate-the-problem",
-    "title": "Dictation Fails Only in One App: How to Isolate the Problem",
+    "title": "Dictation Not Working in ChatGPT, Claude or One Other App",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -1051,7 +1051,7 @@
   {
     "id": "A224",
     "slug": "use-voice-input-for-terminal-based-ai-chats",
-    "title": "Use Voice Input for Terminal-Based AI Chats",
+    "title": "Voice Input for Claude Code on Mac and Other Terminal Chats",
     "edition": "balanced",
     "figures": [
       "flowchart"
@@ -1150,7 +1150,7 @@
   {
     "id": "A256",
     "slug": "dictation-vs-conversational-voice-mode-for-ai-tasks",
-    "title": "Dictation vs. Conversational Voice Mode for AI Tasks",
+    "title": "ChatGPT Voice to Text vs. Voice Mode",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -1315,7 +1315,7 @@
   {
     "id": "A365",
     "slug": "dictation-apps-vs-audio-transcription-services",
-    "title": "Dictation Apps vs. Audio Transcription Services",
+    "title": "Dictation vs. Transcription in Word and Other Apps",
     "edition": "balanced",
     "figures": [
       "comparison"

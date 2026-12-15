@@ -4,6 +4,7 @@ export const story045: StorySource = {
   id: "A045",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-15T16:23:33Z",
   topic: "Missing words",
   headline: [
     "Why dictation misses",
@@ -65,7 +66,7 @@ export const story045: StorySource = {
     "Repeat a harmless practice line with a different opening. Keep any instruction that changes meaning out of the packing list until you’ve checked it."
   ],
   related: [
-    "A138",
-    "A042"
+    "A148",
+    "A081"
   ]
 };
