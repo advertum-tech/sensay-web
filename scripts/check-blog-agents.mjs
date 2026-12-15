@@ -10,6 +10,19 @@ const preview = !process.argv.includes("--production");
 const base = preview ? local : origin;
 const agents = ["Claude-SearchBot", "Claude-User", "OAI-SearchBot", "ChatGPT-User"];
 
+// Two guides describe the Mac speech service in plain text. Keep checking
+// every link, other local address and preview URL in the same documents.
+const speechExamples = new Map([
+  ["/blog/self-hosted-dictation/index.md", "the base could be http://127.0.0.1:9410."],
+  ["/blog/where-does-a-dictation-app-send-your-audio/index.md", "A server at 127.0.0.1 receives the request"],
+]);
+
+function checkProductionText(path, body) {
+  const example = speechExamples.get(path);
+  const checked = example ? body.replace(example, "") : body;
+  assert(!/localhost|127\.0\.0\.1|unpublished drafts/.test(checked), "Preview content in " + path);
+}
+
 async function get(path, agent = agents[0], status = 200) {
   const url = new URL(path, local);
   assert.equal(url.origin, local);
@@ -24,7 +37,7 @@ async function text(path, type, canonical, agent) {
   if (canonical) assert.equal(response.headers.get("link"), '<' + origin + canonical + '>; rel="canonical"');
   const body = await response.text();
   assert(!body.includes("/journal-preview"));
-  if (!preview) assert(!/localhost|127\.0\.0\.1|unpublished drafts/.test(body));
+  if (!preview) checkProductionText(path, body);
   return body.trim();
 }
 const html = async (path, agent) => parse(await (await get(path, agent)).text());

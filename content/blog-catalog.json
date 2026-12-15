@@ -405,6 +405,44 @@
     ]
   },
   {
+    "id": "A046",
+    "slug": "whisper-dictation-apps",
+    "title": "Whisper Dictation Apps: From Speech Recognition to Desktop Input",
+    "edition": "editorial",
+    "figures": [
+      "architecture",
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A047",
+    "slug": "parakeet-dictation-apps",
+    "title": "Parakeet Dictation Apps: What to Know Before Choosing One",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A048",
+    "slug": "whisper-vs-parakeet-dictation",
+    "title": "Whisper vs. Parakeet for Dictation: What to Compare",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A049",
+    "slug": "self-hosted-dictation",
+    "title": "Self-Hosted Dictation: Connect a Desktop App to Your Speech Server",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
+      "architecture"
+    ]
+  },
+  {
     "id": "A056",
     "slug": "voice-messages-vs-dictated-text",
     "title": "Voice Messages vs. Dictated Text: Choosing How to Reply",
@@ -777,6 +815,24 @@
     ]
   },
   {
+    "id": "A158",
+    "slug": "dictation-punctuation-what-to-say-and-what-to-check",
+    "title": "Dictation Punctuation: What to Say and What to Check",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A159",
+    "slug": "how-to-dictate-paragraphs-without-creating-a-wall-of-text",
+    "title": "How to Dictate Paragraphs Without Creating a Wall of Text",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
     "id": "A160",
     "slug": "dictating-numbers-dates-and-amounts-accurately",
     "title": "Dictating Numbers, Dates, and Amounts Accurately",
@@ -786,12 +842,138 @@
     ]
   },
   {
+    "id": "A161",
+    "slug": "dictating-names-and-unusual-spellings",
+    "title": "Dictating Names and Unusual Spellings",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A162",
+    "slug": "how-to-dictate-acronyms-and-abbreviations",
+    "title": "How to Dictate Acronyms and Abbreviations",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A163",
+    "slug": "dictating-email-addresses-and-urls",
+    "title": "Dictating Email Addresses and URLs",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A164",
+    "slug": "how-to-dictate-lists-and-action-items",
+    "title": "How to Dictate Lists and Action Items",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A165",
+    "slug": "dictation-for-tables-what-to-speak-and-what-to-enter-manually",
+    "title": "Dictation for Tables: What to Speak and What to Enter Manually",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A166",
+    "slug": "how-to-correct-a-dictation-mistake-without-starting-over",
+    "title": "How to Correct a Dictation Mistake Without Starting Over",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A167",
+    "slug": "speak-naturally-or-read-carefully-two-dictation-styles",
+    "title": "Speak Naturally or Read Carefully: Two Dictation Styles",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A168",
     "slug": "how-long-should-a-dictation-segment-be",
     "title": "How Long Should a Dictation Segment Be?",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A169",
+    "slug": "dictating-quotes-without-changing-their-meaning",
+    "title": "Dictating Quotes Without Changing Their Meaning",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A170",
+    "slug": "how-to-dictate-technical-terms-more-reliably",
+    "title": "How to Dictate Technical Terms More Reliably",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A171",
+    "slug": "editing-spoken-filler-words-after-dictation",
+    "title": "Editing Spoken Filler Words After Dictation",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A172",
+    "slug": "turn-a-rough-dictation-into-a-clear-message",
+    "title": "Turn a Rough Dictation Into a Clear Message",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A173",
+    "slug": "dictation-vs-typing-for-short-text-when-switching-is-not-worth-it",
+    "title": "Dictation vs. Typing for Short Text: When Switching Is Not Worth It",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A174",
+    "slug": "combine-keyboard-editing-with-voice-dictation",
+    "title": "Combine Keyboard Editing With Voice Dictation",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A175",
+    "slug": "how-to-proofread-dictated-text-before-sending-it",
+    "title": "How to Proofread Dictated Text Before Sending It",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
     ]
   },
   {
@@ -1021,12 +1203,67 @@
     ]
   },
   {
+    "id": "A338",
+    "slug": "where-does-a-dictation-app-send-your-audio",
+    "title": "Where Does a Dictation App Send Your Audio?",
+    "edition": "editorial",
+    "figures": [
+      "architecture",
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A339",
+    "slug": "local-vs-cloud-dictation-what-changes-for-your-data",
+    "title": "Local vs. Cloud Dictation: What Changes for Your Data?",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A340",
+    "slug": "dictation-history-vs-audio-retention-two-different-settings",
+    "title": "Dictation History vs. Audio Retention: Two Different Settings",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A353",
+    "slug": "what-self-hosted-does-and-does-not-guarantee-for-speech-recognition",
+    "title": "What “Self-Hosted” Does and Does Not Guarantee for Speech Recognition",
+    "edition": "editorial",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A354",
     "slug": "why-desktop-dictation-may-still-need-an-internet-connection",
     "title": "Why Desktop Dictation May Still Need an Internet Connection",
     "edition": "editorial",
     "figures": [
       "architecture"
+    ]
+  },
+  {
+    "id": "A358",
+    "slug": "how-to-test-dictation-accuracy-with-your-own-writing",
+    "title": "How to Test Dictation Accuracy With Your Own Writing",
+    "edition": "editorial",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A359",
+    "slug": "word-error-rate-explained-for-dictation-users",
+    "title": "Word Error Rate Explained for Dictation Users",
+    "edition": "editorial",
+    "figures": [
+      "anatomy"
     ]
   },
   {
@@ -1049,6 +1286,15 @@
     ]
   },
   {
+    "id": "A362",
+    "slug": "streaming-vs-record-then-transcribe-dictation",
+    "title": "Streaming vs. Record-Then-Transcribe Dictation",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A363",
     "slug": "push-to-talk-vs-toggle-dictation",
     "title": "Push-to-Talk vs. Toggle Dictation",
@@ -1067,12 +1313,130 @@
     ]
   },
   {
+    "id": "A365",
+    "slug": "dictation-apps-vs-audio-transcription-services",
+    "title": "Dictation Apps vs. Audio Transcription Services",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A366",
     "slug": "built-in-dictation-vs-a-dedicated-app-when-is-installation-worth-it",
     "title": "Built-In Dictation vs. a Dedicated App: When Is Installation Worth It?",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A368",
+    "slug": "how-to-compare-dictation-apps-across-three-operating-systems",
+    "title": "How to Compare Dictation Apps Across Three Operating Systems",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A369",
+    "slug": "check-dictation-compatibility-with-your-five-most-used-apps",
+    "title": "Check Dictation Compatibility With Your Five Most-Used Apps",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A370",
+    "slug": "what-makes-a-good-dictation-history-interface",
+    "title": "What Makes a Good Dictation History Interface?",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A371",
+    "slug": "dictation-app-pricing-minutes-words-credits-and-subscriptions",
+    "title": "Dictation App Pricing: Minutes, Words, Credits, and Subscriptions",
+    "edition": "editorial",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A372",
+    "slug": "what-to-check-in-a-free-dictation-beta",
+    "title": "What to Check in a Free Dictation Beta",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A373",
+    "slug": "are-more-speech-models-always-better-in-a-dictation-app",
+    "title": "Are More Speech Models Always Better in a Dictation App?",
+    "edition": "editorial",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A374",
+    "slug": "how-to-compare-dictation-apps-without-trusting-marketing-speed-claims",
+    "title": "How to Compare Dictation Apps Without Trusting Marketing Speed Claims",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A375",
+    "slug": "why-a-dictation-app-s-small-download-does-not-mean-local-recognition",
+    "title": "Why a Dictation App's Small Download Does Not Mean Local Recognition",
+    "edition": "editorial",
+    "figures": [
+      "architecture",
+      "comparison"
+    ]
+  },
+  {
+    "id": "A378",
+    "slug": "how-to-choose-a-speech-recognition-model-for-your-language",
+    "title": "How to Choose a Speech Recognition Model for Your Language",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A398",
+    "slug": "build-your-first-week-of-desktop-dictation-around-real-tasks",
+    "title": "Build Your First Week of Desktop Dictation Around Real Tasks",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A399",
+    "slug": "choose-which-writing-tasks-to-dictate-and-which-to-type",
+    "title": "Choose Which Writing Tasks to Dictate and Which to Type",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A416",
+    "slug": "prepare-a-reusable-personal-dictation-reference-sheet",
+    "title": "Prepare a Reusable Personal Dictation Reference Sheet",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
     ]
   },
   {
