@@ -277,6 +277,15 @@
     ]
   },
   {
+    "id": "A031",
+    "slug": "voice-to-text-journal",
+    "title": "How to Keep a Voice-to-Text Journal on Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
     "id": "A032",
     "slug": "dictate-bug-reports",
     "title": "How to Write Bug Reports With Voice Dictation",
@@ -443,6 +452,42 @@
     ]
   },
   {
+    "id": "A050",
+    "slug": "transcribe-audio-file-to-text",
+    "title": "How to Transcribe an Audio File to Text on Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A052",
+    "slug": "meeting-transcription-software",
+    "title": "How to Choose Meeting Transcription Software for Live Calls",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A053",
+    "slug": "dictate-meeting-notes",
+    "title": "How to Dictate Meeting Notes Right After a Call",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A054",
+    "slug": "dragon-naturally-speaking-alternative",
+    "title": "Dragon NaturallySpeaking Alternatives for Dictation, Vocabulary and Voice Control",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A056",
     "slug": "voice-messages-vs-dictated-text",
     "title": "Voice Messages vs. Dictated Text: Choosing How to Reply",
@@ -470,6 +515,24 @@
     ]
   },
   {
+    "id": "A060",
+    "slug": "mac-dictation-shortcut-on-external-keyboard",
+    "title": "How to Start Mac Dictation on a Keyboard Without a Globe Key",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A061",
+    "slug": "macbook-dictation-not-working-with-lid-closed",
+    "title": "How to Dictate With a MacBook Lid Closed and an External Mic",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A062",
     "slug": "apple-silicon-vs-intel-dictation-apps-choosing-the-right-download",
     "title": "Apple Silicon vs. Intel Dictation Apps: Choosing the Right Download",
@@ -494,6 +557,60 @@
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A066",
+    "slug": "dictation-in-pages",
+    "title": "How to Dictate in Apple Pages on a Mac",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A069",
+    "slug": "mac-dictation-commands",
+    "title": "Mac Dictation Commands for Punctuation, Lines and Symbols",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A071",
+    "slug": "use-dictation-in-a-remote-desktop-session-from-a-mac",
+    "title": "Use Dictation in a Remote Desktop Session From a Mac",
+    "edition": "balanced",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A073",
+    "slug": "best-dictation-software-for-mac",
+    "title": "Best Dictation Software for Mac for Long Writing Sessions",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A075",
+    "slug": "use-voice-input-in-safari-forms-on-mac",
+    "title": "Use Voice Input in Safari Forms on Mac",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A077",
+    "slug": "free-speech-to-text-software-for-mac",
+    "title": "Free Speech-to-Text Software for Mac That Fits a Daily Writing Routine",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -533,9 +650,55 @@
     ]
   },
   {
+    "id": "A083",
+    "slug": "windows-voice-access",
+    "title": "How to Set Up Windows Voice Access and Switch Between Commands and Text",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A085",
+    "slug": "windows-dictation-commands",
+    "title": "Windows Voice Typing Commands for Punctuation and New Lines",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A086",
+    "slug": "dictate-in-windows-remote-desktop-local-or-remote-recognition",
+    "title": "Dictate in Windows Remote Desktop: Local or Remote Recognition?",
+    "edition": "balanced",
+    "figures": [
+      "architecture",
+      "comparison"
+    ]
+  },
+  {
+    "id": "A087",
+    "slug": "use-voice-input-in-a-windows-virtual-machine",
+    "title": "Use Voice Input in a Windows Virtual Machine",
+    "edition": "balanced",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
     "id": "A088",
     "slug": "dictation-on-windows-arm-compatibility-questions-to-ask",
     "title": "Dictation on Windows ARM: Compatibility Questions to Ask",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A089",
+    "slug": "edge-speech-to-text",
+    "title": "How to Use Speech to Text in Microsoft Edge",
     "edition": "balanced",
     "figures": [
       "decision-tree"
@@ -548,6 +711,33 @@
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A094",
+    "slug": "best-dictation-software-for-windows",
+    "title": "Best Dictation Software for Windows for Work Across Apps",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A095",
+    "slug": "free-dictation-software-for-windows",
+    "title": "Free Dictation Software for Windows Beyond the Trial Period",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A097",
+    "slug": "windows-voice-typing-without-microsoft-account",
+    "title": "Can You Use Windows Voice Typing With a Local Account?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -587,12 +777,66 @@
     ]
   },
   {
+    "id": "A102",
+    "slug": "gnome-speech-to-text",
+    "title": "How to Set Up Speech to Text on GNOME",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A103",
+    "slug": "dictation-on-sway-shortcuts-overlays-and-text-input",
+    "title": "Dictation on Sway: Shortcuts, Overlays, and Text Input",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A104",
+    "slug": "dictation-on-hyprland-what-to-check-before-setup",
+    "title": "Dictation on Hyprland: What to Check Before Setup",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A107",
+    "slug": "linux-speech-to-text-command-line",
+    "title": "Linux Speech to Text From the Command Line Without Running the Result",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A110",
     "slug": "choose-the-correct-arm64-or-x86-64-linux-build",
     "title": "Choose the Correct ARM64 or x86_64 Linux Build",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A111",
+    "slug": "use-dictation-on-a-linux-laptop-with-external-audio-devices",
+    "title": "Use Dictation on a Linux Laptop With External Audio Devices",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A112",
+    "slug": "open-source-dictation-software",
+    "title": "Open Source Dictation Software You Can Use on a Desktop",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -686,6 +930,15 @@
     ]
   },
   {
+    "id": "A137",
+    "slug": "dictation-microphone",
+    "title": "How to Choose a Dictation Microphone for Your Desk",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A138",
     "slug": "dictation-records-audio-but-produces-no-text",
     "title": "Dictation Records Audio but Produces No Text",
@@ -760,6 +1013,15 @@
     ]
   },
   {
+    "id": "A147",
+    "slug": "delete-siri-and-dictation-history",
+    "title": "How to Delete Siri and Dictation History on a Mac",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A148",
     "slug": "why-a-dictation-recording-is-too-short-to-transcribe",
     "title": "Why a Dictation Recording Is Too Short to Transcribe",
@@ -776,6 +1038,15 @@
     "figures": [
       "anatomy",
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A150",
+    "slug": "whisper-hallucination",
+    "title": "Why Whisper Can Add Words You Never Said",
+    "edition": "editorial",
+    "figures": [
+      "before-after"
     ]
   },
   {
@@ -800,6 +1071,15 @@
     "id": "A155",
     "slug": "why-dictation-works-in-a-browser-but-not-a-desktop-app",
     "title": "Why Dictation Works in a Browser but Not a Desktop App",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A156",
+    "slug": "word-dictate-not-working",
+    "title": "Word Dictate Not Working or Missing? Fix It in a Test Document",
     "edition": "balanced",
     "figures": [
       "decision-tree"
@@ -995,6 +1275,70 @@
     ]
   },
   {
+    "id": "A178",
+    "slug": "dictate-a-clear-project-status-update",
+    "title": "Dictate a Clear Project Status Update",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A179",
+    "slug": "use-dictation-for-customer-support-replies",
+    "title": "Use Dictation for Customer Support Replies",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A180",
+    "slug": "how-to-dictate-a-follow-up-email-after-a-sales-call",
+    "title": "How to Dictate a Sales Follow-Up Email With One Clear Next Step",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A182",
+    "slug": "dictate-performance-feedback-for-a-colleague",
+    "title": "Dictate Performance Feedback for a Colleague",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A183",
+    "slug": "how-to-dictate-a-difficult-email",
+    "title": "How to Dictate a Difficult Email and Check the Tone Before Sending",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
+      "before-after"
+    ]
+  },
+  {
+    "id": "A186",
+    "slug": "outlook-dictate-not-working",
+    "title": "Outlook Dictate Not Working? Test a New Message and a Reply",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A192",
+    "slug": "voice-recognition-software-for-word",
+    "title": "Which Voice Recognition Software Works Best in Microsoft Word?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A197",
     "slug": "use-dictation-for-knowledge-transfer-before-time-off",
     "title": "Use Dictation for Knowledge Transfer Before Time Off",
@@ -1004,12 +1348,30 @@
     ]
   },
   {
+    "id": "A202",
+    "slug": "best-dictation-software-for-writers",
+    "title": "Best Dictation Software for Writers Drafting Long Chapters",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A203",
     "slug": "dictate-fiction-dialogue-without-losing-speaker-changes",
     "title": "Dictate Fiction Dialogue Without Losing Speaker Changes",
     "edition": "balanced",
     "figures": [
       "before-after"
+    ]
+  },
+  {
+    "id": "A207",
+    "slug": "speech-to-text-software-for-students",
+    "title": "Speech-to-Text Software for Students Taking Notes and Drafting Essays",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -1094,12 +1456,48 @@
     ]
   },
   {
+    "id": "A237",
+    "slug": "voice-coding-software",
+    "title": "Voice Coding Software for Dictating Prompts, Symbols and Code Edits",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A238",
+    "slug": "ai-dictation",
+    "title": "What Does AI Dictation Change in Your Writing?",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
     "id": "A239",
     "slug": "use-voice-to-explain-constraints-to-an-ai-assistant",
     "title": "Use Voice to Explain Constraints to an AI Assistant",
     "edition": "balanced",
     "figures": [
       "anatomy"
+    ]
+  },
+  {
+    "id": "A240",
+    "slug": "claude-dictation-vs-wispr-flow",
+    "title": "Claude Dictation vs. Wispr Flow Inside and Outside the Chat",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A242",
+    "slug": "claude-dictation-desktop",
+    "title": "How to Dictate and Edit a Prompt in Claude Desktop",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -1124,6 +1522,15 @@
     "id": "A249",
     "slug": "give-an-ai-assistant-context-without-dictating-sensitive-data",
     "title": "Give an AI Assistant Context Without Dictating Sensitive Data",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A253",
+    "slug": "dictate-a-prompt-for-reviewing-a-contract-s-wording",
+    "title": "Dictate a Prompt for Reviewing a Contract's Wording",
     "edition": "balanced",
     "figures": [
       "before-after"
@@ -1176,6 +1583,132 @@
     ]
   },
   {
+    "id": "A264",
+    "slug": "how-to-transcribe-overlapping-speech",
+    "title": "How to Transcribe Overlapping Speech in an Interview",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A279",
+    "slug": "how-to-transcribe-a-wav-recording",
+    "title": "How to Transcribe a WAV Recording",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A280",
+    "slug": "how-to-transcribe-an-m4a-voice-recording",
+    "title": "How to Transcribe an M4A Voice Recording",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A281",
+    "slug": "how-to-extract-speech-from-an-mp4-video",
+    "title": "How to Extract Speech From an MP4 Video",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A282",
+    "slug": "voice-note-to-text",
+    "title": "How to Turn a Voice Note Into Text on Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A284",
+    "slug": "srt-vs-vtt-which-subtitle-format-do-you-need",
+    "title": "SRT vs. VTT: Which Subtitle Format Do You Need?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A286",
+    "slug": "captions-vs-subtitles",
+    "title": "Captions vs. Subtitles vs. Transcripts for the Same Video",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A305",
+    "slug": "voice-to-text-google-sheets",
+    "title": "How to Use Voice to Text in Google Sheets Across Multiple Rows",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A306",
+    "slug": "dictate-in-excel",
+    "title": "Dictating in Excel Using a Cell or the Formula Bar",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A307",
+    "slug": "how-to-voice-type-on-google-slides",
+    "title": "How to Voice Type in Google Slides and Move Text Onto a Slide",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A308",
+    "slug": "dictate-in-powerpoint",
+    "title": "How to Dictate in PowerPoint Slides and Speaker Notes",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A310",
+    "slug": "chrome-speech-to-text",
+    "title": "How to Use Speech to Text in Chrome Across Websites",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A311",
+    "slug": "libreoffice-speech-to-text",
+    "title": "How to Dictate in LibreOffice Writer on Linux",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A312",
+    "slug": "google-docs-voice-typing-not-working",
+    "title": "Google Docs Voice Typing Not Working? Check the Menu, Mic and Cursor",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A313",
     "slug": "dictate-long-replies-in-discord-on-desktop",
     "title": "Dictate Long Replies in Discord on Desktop",
@@ -1200,6 +1733,42 @@
     "edition": "editorial",
     "figures": [
       "mind-map"
+    ]
+  },
+  {
+    "id": "A319",
+    "slug": "hands-free-typing",
+    "title": "Hands-Free Typing on a Computer Without Holding a Key",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A321",
+    "slug": "dictation-with-a-foot-pedal-what-must-your-software-support",
+    "title": "Dictation With a Foot Pedal: What Must Your Software Support?",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A325",
+    "slug": "speech-to-text-software-for-dyslexia",
+    "title": "Choosing Speech-to-Text Software for Dyslexia With a Read-Back Test",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A333",
+    "slug": "voice-to-text-not-working",
+    "title": "Voice to Text Not Working? Find the Failing Step in Two Tests",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -1231,6 +1800,33 @@
     ]
   },
   {
+    "id": "A342",
+    "slug": "check-a-dictation-app-s-privacy-claims-before-installing",
+    "title": "Check a Dictation App's Privacy Claims Before Installing",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A344",
+    "slug": "can-you-dictate-confidential-work-on-a-company-computer",
+    "title": "Can You Dictate Confidential Work on a Company Computer?",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A351",
+    "slug": "chrome-extension-speech-to-text",
+    "title": "How to Choose a Speech-to-Text Chrome Extension and Check Its Permissions",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A353",
     "slug": "what-self-hosted-does-and-does-not-guarantee-for-speech-recognition",
     "title": "What “Self-Hosted” Does and Does Not Guarantee for Speech Recognition",
@@ -1246,6 +1842,24 @@
     "edition": "editorial",
     "figures": [
       "architecture"
+    ]
+  },
+  {
+    "id": "A355",
+    "slug": "offline-speech-to-text",
+    "title": "Which Speech-to-Text Tools Work Offline After Setup?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A357",
+    "slug": "legal-dictation-software",
+    "title": "How to Choose Legal Dictation Software for Drafting Case Notes",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -1331,6 +1945,15 @@
     ]
   },
   {
+    "id": "A367",
+    "slug": "speech-to-text-online",
+    "title": "How to Use Speech to Text Online Without Installing an App",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A368",
     "slug": "how-to-compare-dictation-apps-across-three-operating-systems",
     "title": "How to Compare Dictation Apps Across Three Operating Systems",
@@ -1404,12 +2027,57 @@
     ]
   },
   {
+    "id": "A376",
+    "slug": "wispr-flow-vs-dragon",
+    "title": "Wispr Flow vs. Dragon for Repeated Text and Voice Commands",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A377",
+    "slug": "best-speech-to-text-software",
+    "title": "Best Speech-to-Text Software for Desktop Writing",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A378",
     "slug": "how-to-choose-a-speech-recognition-model-for-your-language",
     "title": "How to Choose a Speech Recognition Model for Your Language",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A390",
+    "slug": "russian-speech-to-text",
+    "title": "How to Type in Russian by Voice on Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A392",
+    "slug": "arabic-speech-to-text",
+    "title": "How to Type Arabic by Voice on a Computer",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A393",
+    "slug": "japanese-speech-to-text",
+    "title": "How to Use Japanese Speech to Text and Correct Kanji",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
     ]
   },
   {
@@ -1428,6 +2096,60 @@
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A400",
+    "slug": "microsoft-365-dictation",
+    "title": "Where Can You Use Dictation in Microsoft 365?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A403",
+    "slug": "word-online-dictation",
+    "title": "How to Dictate in Word Online and Keep Your Edits",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A404",
+    "slug": "voice-to-text-to-do-list",
+    "title": "How to Turn a Spoken To-Do List Into Separate Tasks",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A407",
+    "slug": "google-docs-voice-typing-commands",
+    "title": "Google Docs Voice Typing Commands for Editing a Paragraph",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A412",
+    "slug": "handwritten-notes-to-text",
+    "title": "How to Convert Handwritten Notes to Text With OCR or Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A414",
+    "slug": "superwhisper-vs-wispr-flow",
+    "title": "Superwhisper vs. Wispr Flow for Everyday Email",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
