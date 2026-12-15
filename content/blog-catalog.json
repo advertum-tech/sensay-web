@@ -605,6 +605,15 @@
     ]
   },
   {
+    "id": "A076",
+    "slug": "dictate-into-preview-text-annotations-on-mac",
+    "title": "Dictate Into Preview Text Annotations on Mac",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A077",
     "slug": "free-speech-to-text-software-for-mac",
     "title": "Free Speech-to-Text Software for Mac That Fits a Daily Writing Routine",
@@ -1302,6 +1311,15 @@
     ]
   },
   {
+    "id": "A181",
+    "slug": "write-interview-feedback-with-voice-dictation",
+    "title": "Write Interview Feedback With Voice Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A182",
     "slug": "dictate-performance-feedback-for-a-colleague",
     "title": "Dictate Performance Feedback for a Colleague",
@@ -1321,6 +1339,24 @@
     ]
   },
   {
+    "id": "A184",
+    "slug": "dictate-a-client-brief-from-your-own-notes",
+    "title": "Dictate a Client Brief From Your Own Notes",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A185",
+    "slug": "how-to-dictate-shift-handover-notes",
+    "title": "How to Dictate Shift Handover Notes Someone Can Act On",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
     "id": "A186",
     "slug": "outlook-dictate-not-working",
     "title": "Outlook Dictate Not Working? Test a New Message and a Reply",
@@ -1330,12 +1366,93 @@
     ]
   },
   {
+    "id": "A187",
+    "slug": "write-useful-feedback-on-a-design-with-dictation",
+    "title": "Write Useful Feedback on a Design With Dictation",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A188",
+    "slug": "dictate-a-proposal-outline-before-formatting-it",
+    "title": "Dictate a Proposal Outline Before Formatting It",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A189",
+    "slug": "use-dictation-to-prepare-talking-points-for-a-presentation",
+    "title": "Use Dictation to Prepare Talking Points for a Presentation",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A190",
+    "slug": "dictate-a-weekly-review-for-yourself",
+    "title": "Dictate a Weekly Review for Yourself",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A191",
+    "slug": "capture-decisions-in-an-async-team-discussion",
+    "title": "Capture Decisions in an Async Team Discussion",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
     "id": "A192",
     "slug": "voice-recognition-software-for-word",
     "title": "Which Voice Recognition Software Works Best in Microsoft Word?",
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A193",
+    "slug": "use-voice-input-to-fill-out-long-application-forms",
+    "title": "Use Voice Input to Fill Out Long Application Forms",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A194",
+    "slug": "dictate-a-job-application-cover-letter-draft",
+    "title": "Dictate a Job Application Cover Letter Draft",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A195",
+    "slug": "write-an-incident-update-with-voice-dictation",
+    "title": "Write an Incident Update With Voice Dictation",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A196",
+    "slug": "dictate-a-product-feedback-report",
+    "title": "Dictate a Product Feedback Report",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
     ]
   },
   {
@@ -1411,12 +1528,48 @@
     ]
   },
   {
+    "id": "A221",
+    "slug": "dictate-acceptance-criteria-for-a-feature",
+    "title": "Dictate Acceptance Criteria for a Feature",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A222",
+    "slug": "write-an-architecture-decision-record-with-dictation",
+    "title": "Write an Architecture Decision Record With Dictation",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A223",
+    "slug": "dictate-a-technical-design-outline",
+    "title": "Dictate a Technical Design Outline",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A224",
     "slug": "use-voice-input-for-terminal-based-ai-chats",
     "title": "Voice Input for Claude Code on Mac and Other Terminal Chats",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A225",
+    "slug": "dictate-sql-requirements-without-dictating-sql-syntax",
+    "title": "Dictate SQL Requirements Without Dictating SQL Syntax",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -1456,6 +1609,60 @@
     ]
   },
   {
+    "id": "A230",
+    "slug": "use-dictation-to-draft-release-notes",
+    "title": "Use Dictation to Draft Release Notes",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A231",
+    "slug": "dictate-api-documentation-examples-in-plain-english",
+    "title": "Dictate API Documentation Examples in Plain English",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A232",
+    "slug": "write-a-runbook-draft-with-voice-input",
+    "title": "Write a Runbook Draft With Voice Input",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A233",
+    "slug": "dictate-an-incident-postmortem-from-a-verified-timeline",
+    "title": "Dictate an Incident Postmortem From a Verified Timeline",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A234",
+    "slug": "explain-a-data-migration-plan-with-dictation",
+    "title": "Explain a Data Migration Plan With Dictation",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A235",
+    "slug": "dictate-ux-copy-variants-for-a-product-screen",
+    "title": "Dictate UX Copy Variants for a Product Screen",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A237",
     "slug": "voice-coding-software",
     "title": "Voice Coding Software for Dictating Prompts, Symbols and Code Edits",
@@ -1492,6 +1699,15 @@
     ]
   },
   {
+    "id": "A241",
+    "slug": "how-to-dictate-a-spreadsheet-formula-prompt",
+    "title": "How to Dictate a Spreadsheet Prompt With a Checkable Example",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
     "id": "A242",
     "slug": "claude-dictation-desktop",
     "title": "How to Dictate and Edit a Prompt in Claude Desktop",
@@ -1510,6 +1726,15 @@
     ]
   },
   {
+    "id": "A244",
+    "slug": "dictate-a-research-brief-for-an-ai-assistant",
+    "title": "Dictate a Research Brief for an AI Assistant",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A245",
     "slug": "turn-a-spoken-brainstorm-into-an-ai-task-list",
     "title": "Turn a Spoken Brainstorm Into an AI Task List",
@@ -1519,12 +1744,48 @@
     ]
   },
   {
+    "id": "A246",
+    "slug": "dictate-image-generation-prompts-from-a-visual-idea",
+    "title": "Dictate Image Generation Prompts From a Visual Idea",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A247",
+    "slug": "use-voice-input-to-specify-a-presentation-outline-to-ai",
+    "title": "Use Voice Input to Specify a Presentation Outline to AI",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A248",
+    "slug": "dictate-a-prompt-for-explaining-an-unfamiliar-concept",
+    "title": "Dictate a Prompt for Explaining an Unfamiliar Concept",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
     "id": "A249",
     "slug": "give-an-ai-assistant-context-without-dictating-sensitive-data",
     "title": "Give an AI Assistant Context Without Dictating Sensitive Data",
     "edition": "balanced",
     "figures": [
       "before-after"
+    ]
+  },
+  {
+    "id": "A252",
+    "slug": "use-voice-to-describe-a-document-formatting-task",
+    "title": "Use Voice to Describe a Document Formatting Task",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -1646,6 +1907,69 @@
     ]
   },
   {
+    "id": "A298",
+    "slug": "use-dictation-to-write-comments-in-figma",
+    "title": "Use Dictation to Write Comments in Figma",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A299",
+    "slug": "dictate-task-descriptions-in-linear",
+    "title": "Dictate Task Descriptions in Linear",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A300",
+    "slug": "use-voice-input-for-jira-tickets",
+    "title": "Use Voice Input for Jira Tickets",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A301",
+    "slug": "dictate-updates-in-trello-cards",
+    "title": "Dictate Updates in Trello Cards",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A302",
+    "slug": "use-dictation-for-asana-task-updates",
+    "title": "Use Dictation for Asana Task Updates",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A303",
+    "slug": "dictate-crm-notes-after-a-customer-conversation",
+    "title": "Dictate CRM Notes After a Customer Conversation",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A304",
+    "slug": "use-voice-input-in-airtable-long-text-fields",
+    "title": "Use Voice Input in Airtable Long-Text Fields",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A305",
     "slug": "voice-to-text-google-sheets",
     "title": "How to Use Voice to Text in Google Sheets Across Multiple Rows",
@@ -1682,6 +2006,15 @@
     ]
   },
   {
+    "id": "A309",
+    "slug": "dictate-comments-in-a-pdf-reader",
+    "title": "Dictate Comments in a PDF Reader",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A310",
     "slug": "chrome-speech-to-text",
     "title": "How to Use Speech to Text in Chrome Across Websites",
@@ -1715,6 +2048,24 @@
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A314",
+    "slug": "use-dictation-to-draft-linkedin-posts-on-desktop",
+    "title": "Use Dictation to Draft LinkedIn Posts on Desktop",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A315",
+    "slug": "how-to-dictate-a-forum-reply-with-quotes",
+    "title": "How to Dictate a Forum Reply Without Mixing Up Quoted Text",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
     ]
   },
   {
@@ -2141,6 +2492,15 @@
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A413",
+    "slug": "use-dictation-to-write-alt-text-for-images-you-can-inspect",
+    "title": "Use Dictation to Write Alt Text for Images You Can Inspect",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
     ]
   },
   {

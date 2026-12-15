@@ -246,6 +246,47 @@ import { story180 } from "@/content/articles/stories/A180";
 import { story182 } from "@/content/articles/stories/A182";
 import { story183 } from "@/content/articles/stories/A183";
 
+import { story184 } from "@/content/articles/stories/A184";
+import { story185 } from "@/content/articles/stories/A185";
+import { story187 } from "@/content/articles/stories/A187";
+import { story190 } from "@/content/articles/stories/A190";
+import { story191 } from "@/content/articles/stories/A191";
+import { story193 } from "@/content/articles/stories/A193";
+import { story194 } from "@/content/articles/stories/A194";
+import { story195 } from "@/content/articles/stories/A195";
+import { story196 } from "@/content/articles/stories/A196";
+import { story181 } from "@/content/articles/stories/A181";
+import { story188 } from "@/content/articles/stories/A188";
+import { story189 } from "@/content/articles/stories/A189";
+import { story298 } from "@/content/articles/stories/A298";
+import { story299 } from "@/content/articles/stories/A299";
+import { story300 } from "@/content/articles/stories/A300";
+import { story301 } from "@/content/articles/stories/A301";
+import { story302 } from "@/content/articles/stories/A302";
+import { story303 } from "@/content/articles/stories/A303";
+import { story304 } from "@/content/articles/stories/A304";
+import { story309 } from "@/content/articles/stories/A309";
+import { story314 } from "@/content/articles/stories/A314";
+import { story315 } from "@/content/articles/stories/A315";
+import { story076 } from "@/content/articles/stories/A076";
+import { story235 } from "@/content/articles/stories/A235";
+import { story413 } from "@/content/articles/stories/A413";
+import { story221 } from "@/content/articles/stories/A221";
+import { story222 } from "@/content/articles/stories/A222";
+import { story223 } from "@/content/articles/stories/A223";
+import { story225 } from "@/content/articles/stories/A225";
+import { story230 } from "@/content/articles/stories/A230";
+import { story231 } from "@/content/articles/stories/A231";
+import { story232 } from "@/content/articles/stories/A232";
+import { story233 } from "@/content/articles/stories/A233";
+import { story234 } from "@/content/articles/stories/A234";
+import { story241 } from "@/content/articles/stories/A241";
+import { story244 } from "@/content/articles/stories/A244";
+import { story246 } from "@/content/articles/stories/A246";
+import { story247 } from "@/content/articles/stories/A247";
+import { story248 } from "@/content/articles/stories/A248";
+import { story252 } from "@/content/articles/stories/A252";
+
 export const secondBatch = [bugReport, editingTime, voiceMessage, numbers, codingLoop, keyboard, handover, dialogue, timingTest, segment];
 const nextBatch = [
   macDictation, windowsDictation, ubuntuDictation, gmailReply, flowAlternatives, microphoneCheck,
@@ -305,7 +346,17 @@ const releaseSix = [
   story104, story111, story086, story087, story071,
   story178, story179, story180, story182, story183,
 ];
-const sources = [email, latency, firstDraft, ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen, ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix];
+const releaseSeven = [
+  story184, story185, story187, story190, story191,
+  story193, story194, story195, story196, story181,
+  story188, story189, story298, story299, story300,
+  story301, story302, story303, story304, story309,
+  story314, story315, story076, story235, story413,
+  story221, story222, story223, story225, story230,
+  story231, story232, story233, story234, story241,
+  story244, story246, story247, story248, story252,
+];
+const sources = [email, latency, firstDraft, ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen, ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix, ...releaseSeven];
 const planById = new Map((getLocalPlan() ?? catalog).map(row => [row.id, row]));
 export const showBlogLink = preview || sources.some(item => item.status === "published");
 
