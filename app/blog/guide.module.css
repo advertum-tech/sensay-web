@@ -124,7 +124,7 @@
 .templateTop { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .copy { display: inline-flex; align-items: center; gap: 8px; padding-block: 6px; cursor: pointer; font-size: var(--type-ui); }
 .copy:hover { text-decoration: underline; text-underline-offset: 4px; }
-.template blockquote { user-select: all; }
+.template blockquote { user-select: all; overflow-wrap: anywhere; }
 
 @media (max-width: 1279px) {
   .reading { grid-template-columns: 160px minmax(0, 640px); gap: 40px; }

@@ -287,6 +287,148 @@ import { story247 } from "@/content/articles/stories/A247";
 import { story248 } from "@/content/articles/stories/A248";
 import { story252 } from "@/content/articles/stories/A252";
 
+import { story250 } from "@/content/articles/stories/A250";
+import { story401 } from "@/content/articles/stories/A401";
+import { story402 } from "@/content/articles/stories/A402";
+import { story318 } from "@/content/articles/stories/A318";
+import { story320 } from "@/content/articles/stories/A320";
+import { story327 } from "@/content/articles/stories/A327";
+import { story328 } from "@/content/articles/stories/A328";
+import { story329 } from "@/content/articles/stories/A329";
+import { story330 } from "@/content/articles/stories/A330";
+import { story322 } from "@/content/articles/stories/A322";
+import { story323 } from "@/content/articles/stories/A323";
+import { story324 } from "@/content/articles/stories/A324";
+import { story335 } from "@/content/articles/stories/A335";
+import { story384 } from "@/content/articles/stories/A384";
+import { story385 } from "@/content/articles/stories/A385";
+import { story382 } from "@/content/articles/stories/A382";
+import { story381 } from "@/content/articles/stories/A381";
+import { story379 } from "@/content/articles/stories/A379";
+import { story380 } from "@/content/articles/stories/A380";
+import { story386 } from "@/content/articles/stories/A386";
+import { story395 } from "@/content/articles/stories/A395";
+import { story397 } from "@/content/articles/stories/A397";
+import { story387 } from "@/content/articles/stories/A387";
+import { story388 } from "@/content/articles/stories/A388";
+import { story389 } from "@/content/articles/stories/A389";
+import { story391 } from "@/content/articles/stories/A391";
+import { story394 } from "@/content/articles/stories/A394";
+import { story396 } from "@/content/articles/stories/A396";
+import { story326 } from "@/content/articles/stories/A326";
+import { story057 } from "@/content/articles/stories/A057";
+import { story198 } from "@/content/articles/stories/A198";
+import { story199 } from "@/content/articles/stories/A199";
+import { story200 } from "@/content/articles/stories/A200";
+import { story201 } from "@/content/articles/stories/A201";
+import { story208 } from "@/content/articles/stories/A208";
+import { story209 } from "@/content/articles/stories/A209";
+import { story212 } from "@/content/articles/stories/A212";
+import { story204 } from "@/content/articles/stories/A204";
+import { story205 } from "@/content/articles/stories/A205";
+import { story206 } from "@/content/articles/stories/A206";
+import { story214 } from "@/content/articles/stories/A214";
+import { story215 } from "@/content/articles/stories/A215";
+import { story216 } from "@/content/articles/stories/A216";
+import { story217 } from "@/content/articles/stories/A217";
+import { story236 } from "@/content/articles/stories/A236";
+import { story415 } from "@/content/articles/stories/A415";
+import { story331 } from "@/content/articles/stories/A331";
+import { story332 } from "@/content/articles/stories/A332";
+import { story337 } from "@/content/articles/stories/A337";
+import { story408 } from "@/content/articles/stories/A408";
+import { story409 } from "@/content/articles/stories/A409";
+import { story405 } from "@/content/articles/stories/A405";
+import { story406 } from "@/content/articles/stories/A406";
+import { story410 } from "@/content/articles/stories/A410";
+import { story210 } from "@/content/articles/stories/A210";
+import { story211 } from "@/content/articles/stories/A211";
+import { story411 } from "@/content/articles/stories/A411";
+import { story251 } from "@/content/articles/stories/A251";
+import { story055 } from "@/content/articles/stories/A055";
+import { story259 } from "@/content/articles/stories/A259";
+import { story260 } from "@/content/articles/stories/A260";
+import { story287 } from "@/content/articles/stories/A287";
+import { story263 } from "@/content/articles/stories/A263";
+import { story293 } from "@/content/articles/stories/A293";
+import { story292 } from "@/content/articles/stories/A292";
+import { story283 } from "@/content/articles/stories/A283";
+import { story051 } from "@/content/articles/stories/A051";
+import { story269 } from "@/content/articles/stories/A269";
+import { story288 } from "@/content/articles/stories/A288";
+import { story267 } from "@/content/articles/stories/A267";
+import { story285 } from "@/content/articles/stories/A285";
+import { story341 } from "@/content/articles/stories/A341";
+import { story346 } from "@/content/articles/stories/A346";
+import { story347 } from "@/content/articles/stories/A347";
+import { story352 } from "@/content/articles/stories/A352";
+import { story345 } from "@/content/articles/stories/A345";
+import { story070 } from "@/content/articles/stories/A070";
+import { story090 } from "@/content/articles/stories/A090";
+import { story349 } from "@/content/articles/stories/A349";
+import { story348 } from "@/content/articles/stories/A348";
+import { story356 } from "@/content/articles/stories/A356";
+import { story067 } from "@/content/articles/stories/A067";
+import { story064 } from "@/content/articles/stories/A064";
+import { story072 } from "@/content/articles/stories/A072";
+import { story074 } from "@/content/articles/stories/A074";
+import { story082 } from "@/content/articles/stories/A082";
+import { story093 } from "@/content/articles/stories/A093";
+import { story096 } from "@/content/articles/stories/A096";
+import { story084 } from "@/content/articles/stories/A084";
+import { story092 } from "@/content/articles/stories/A092";
+import { story105 } from "@/content/articles/stories/A105";
+import { story106 } from "@/content/articles/stories/A106";
+import { story108 } from "@/content/articles/stories/A108";
+import { story109 } from "@/content/articles/stories/A109";
+import { story113 } from "@/content/articles/stories/A113";
+import { story114 } from "@/content/articles/stories/A114";
+import { story115 } from "@/content/articles/stories/A115";
+import { story116 } from "@/content/articles/stories/A116";
+import { story117 } from "@/content/articles/stories/A117";
+import { story153 } from "@/content/articles/stories/A153";
+import { story134 } from "@/content/articles/stories/A134";
+import { story132 } from "@/content/articles/stories/A132";
+import { story129 } from "@/content/articles/stories/A129";
+import { story130 } from "@/content/articles/stories/A130";
+import { story133 } from "@/content/articles/stories/A133";
+import { story127 } from "@/content/articles/stories/A127";
+import { story128 } from "@/content/articles/stories/A128";
+import { story135 } from "@/content/articles/stories/A135";
+import { story136 } from "@/content/articles/stories/A136";
+import { story143 } from "@/content/articles/stories/A143";
+import { story154 } from "@/content/articles/stories/A154";
+import { story343 } from "@/content/articles/stories/A343";
+import { story350 } from "@/content/articles/stories/A350";
+import { story068 } from "@/content/articles/stories/A068";
+import { story334 } from "@/content/articles/stories/A334";
+import { story336 } from "@/content/articles/stories/A336";
+import { story383 } from "@/content/articles/stories/A383";
+import { story273 } from "@/content/articles/stories/A273";
+import { story276 } from "@/content/articles/stories/A276";
+import { story272 } from "@/content/articles/stories/A272";
+import { story417 } from "@/content/articles/stories/A417";
+import { story418 } from "@/content/articles/stories/A418";
+import { story419 } from "@/content/articles/stories/A419";
+import { story297 } from "@/content/articles/stories/A297";
+import { story258 } from "@/content/articles/stories/A258";
+import { story266 } from "@/content/articles/stories/A266";
+import { story261 } from "@/content/articles/stories/A261";
+import { story271 } from "@/content/articles/stories/A271";
+import { story277 } from "@/content/articles/stories/A277";
+import { story275 } from "@/content/articles/stories/A275";
+import { story268 } from "@/content/articles/stories/A268";
+import { story265 } from "@/content/articles/stories/A265";
+import { story270 } from "@/content/articles/stories/A270";
+import { story278 } from "@/content/articles/stories/A278";
+import { story291 } from "@/content/articles/stories/A291";
+import { story289 } from "@/content/articles/stories/A289";
+import { story290 } from "@/content/articles/stories/A290";
+import { story296 } from "@/content/articles/stories/A296";
+import { story295 } from "@/content/articles/stories/A295";
+import { story274 } from "@/content/articles/stories/A274";
+import { story294 } from "@/content/articles/stories/A294";
+
 export const secondBatch = [bugReport, editingTime, voiceMessage, numbers, codingLoop, keyboard, handover, dialogue, timingTest, segment];
 const nextBatch = [
   macDictation, windowsDictation, ubuntuDictation, gmailReply, flowAlternatives, microphoneCheck,
@@ -356,7 +498,44 @@ const releaseSeven = [
   story231, story232, story233, story234, story241,
   story244, story246, story247, story248, story252,
 ];
-const sources = [email, latency, firstDraft, ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen, ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix, ...releaseSeven];
+const releaseEight = [
+  story250, story401, story402, story318, story320,
+  story327, story328, story329, story330, story322,
+  story323, story324, story335, story384, story385,
+  story382, story381, story379, story380, story386,
+  story395, story397, story387, story388, story389,
+  story391, story394, story396, story326, story057,
+  story198, story199, story200, story201, story208,
+  story209, story212, story204, story205, story206,
+];
+const releaseNine = [
+  story214, story215, story216, story217, story236,
+  story415, story331, story332, story337, story408,
+  story409, story405, story406, story410, story210,
+  story211, story411, story251, story055, story259,
+  story260, story287, story263, story293, story292,
+  story283, story051, story269, story288, story267,
+  story285, story341, story346, story347, story352,
+  story345, story070, story090, story349, story348,
+];
+const releaseTen = [
+  story356, story067, story064, story072, story074,
+  story082, story093, story096, story084, story092,
+  story105, story106, story108, story109, story113,
+  story114, story115, story116, story117, story153,
+  story134, story132, story129, story130, story133,
+  story127, story128, story135, story136, story143,
+  story154, story343, story350, story068, story334,
+  story336, story383, story273, story276, story272,
+];
+const releaseEleven = [
+  story417, story418, story419, story297, story258,
+  story266, story261, story271, story277, story275,
+  story268, story265, story270, story278, story291,
+  story289, story290, story296, story295, story274,
+  story294,
+];
+const sources = [email, latency, firstDraft, ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen, ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix, ...releaseSeven, ...releaseEight, ...releaseNine, ...releaseTen, ...releaseEleven];
 const planById = new Map((getLocalPlan() ?? catalog).map(row => [row.id, row]));
 export const showBlogLink = preview || sources.some(item => item.status === "published");
 

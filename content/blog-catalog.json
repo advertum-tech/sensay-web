@@ -461,6 +461,15 @@
     ]
   },
   {
+    "id": "A051",
+    "slug": "how-to-transcribe-a-recorded-meeting",
+    "title": "How to Transcribe a Recorded Meeting and Verify Who Said What",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A052",
     "slug": "meeting-transcription-software",
     "title": "How to Choose Meeting Transcription Software for Live Calls",
@@ -488,12 +497,30 @@
     ]
   },
   {
+    "id": "A055",
+    "slug": "speech-to-text-vs-text-to-speech",
+    "title": "Speech to Text vs. Text to Speech With One Sentence",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A056",
     "slug": "voice-messages-vs-dictated-text",
     "title": "Voice Messages vs. Dictated Text: Choosing How to Reply",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A057",
+    "slug": "how-to-outline-an-idea-by-voice",
+    "title": "How to Turn a Voice Draft Into a Three-Part Outline",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
     ]
   },
   {
@@ -551,6 +578,15 @@
     ]
   },
   {
+    "id": "A064",
+    "slug": "start-a-dictation-app-automatically-when-you-log-in-to-mac",
+    "title": "Start a Dictation App Automatically When You Log In to Mac",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A065",
     "slug": "use-dictation-while-switching-between-mac-apps",
     "title": "Use Dictation While Switching Between Mac Apps",
@@ -569,12 +605,39 @@
     ]
   },
   {
+    "id": "A067",
+    "slug": "dictate-across-multiple-mac-displays",
+    "title": "Dictate Across Multiple Mac Displays",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A068",
+    "slug": "mac-dictation-vs-voice-control-which-permissions-and-features-differ",
+    "title": "Mac Dictation vs. Voice Control: Which Permissions and Features Differ?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A069",
     "slug": "mac-dictation-commands",
     "title": "Mac Dictation Commands for Punctuation, Lines and Symbols",
     "edition": "balanced",
     "figures": [
       "before-after"
+    ]
+  },
+  {
+    "id": "A070",
+    "slug": "can-you-dictate-into-a-mac-password-field",
+    "title": "Can You Dictate Into a Mac Password Field?",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -587,12 +650,30 @@
     ]
   },
   {
+    "id": "A072",
+    "slug": "mac-dictation-stopped-working-after-update",
+    "title": "Mac Dictation Stopped Working After an Update? Check What Changed",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A073",
     "slug": "best-dictation-software-for-mac",
     "title": "Best Dictation Software for Mac for Long Writing Sessions",
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A074",
+    "slug": "uninstall-a-mac-dictation-app-and-review-its-local-data",
+    "title": "Uninstall a Mac Dictation App and Review Its Local Data",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -659,10 +740,28 @@
     ]
   },
   {
+    "id": "A082",
+    "slug": "start-your-dictation-app-with-windows",
+    "title": "Start Your Dictation App With Windows",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A083",
     "slug": "windows-voice-access",
     "title": "How to Set Up Windows Voice Access and Switch Between Commands and Text",
     "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A084",
+    "slug": "can-dictation-type-into-administrator-windows",
+    "title": "Can Dictation Type Into Administrator Windows?",
+    "edition": "editorial",
     "figures": [
       "comparison"
     ]
@@ -714,12 +813,39 @@
     ]
   },
   {
+    "id": "A090",
+    "slug": "dictation-and-windows-clipboard-history-what-gets-saved",
+    "title": "Dictation and Windows Clipboard History: What Gets Saved?",
+    "edition": "editorial",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A091",
     "slug": "stop-a-dictation-shortcut-from-interfering-with-other-windows-apps",
     "title": "Stop a Dictation Shortcut From Interfering With Other Windows Apps",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A092",
+    "slug": "why-windows-shows-a-microphone-icon-after-dictation",
+    "title": "Why Windows Shows a Microphone Icon After Dictation",
+    "edition": "editorial",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A093",
+    "slug": "use-dictation-with-a-windows-laptop-dock",
+    "title": "Use Dictation With a Windows Laptop Dock",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -738,6 +864,15 @@
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A096",
+    "slug": "uninstall-a-windows-dictation-app-and-check-startup-entries",
+    "title": "Uninstall a Windows Dictation App and Check Startup Entries",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -813,12 +948,48 @@
     ]
   },
   {
+    "id": "A105",
+    "slug": "why-a-dictation-app-needs-linux-input-permissions",
+    "title": "Why a Dictation App Needs Linux Input Permissions",
+    "edition": "editorial",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A106",
+    "slug": "start-a-dictation-app-automatically-on-linux",
+    "title": "Start a Dictation App Automatically on Linux",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A107",
     "slug": "linux-speech-to-text-command-line",
     "title": "Linux Speech to Text From the Command Line Without Running the Result",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A108",
+    "slug": "pipewire-pulseaudio-and-linux-dictation",
+    "title": "PipeWire, PulseAudio, and Linux Dictation",
+    "edition": "editorial",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A109",
+    "slug": "fix-a-missing-dictation-tray-icon-on-linux",
+    "title": "Fix a Missing Dictation Tray Icon on Linux",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -846,6 +1017,51 @@
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A113",
+    "slug": "remove-a-linux-dictation-app-and-its-local-settings",
+    "title": "Remove a Linux Dictation App and Its Local Settings",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A114",
+    "slug": "understand-clipboard-based-dictation-on-linux",
+    "title": "Understand Clipboard-Based Dictation on Linux",
+    "edition": "editorial",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A115",
+    "slug": "why-dictation-overlays-look-different-across-linux-desktops",
+    "title": "Why Dictation Overlays Look Different Across Linux Desktops",
+    "edition": "editorial",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A116",
+    "slug": "diagnose-dictation-problems-with-linux-logs",
+    "title": "Diagnose Dictation Problems With Linux Logs",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A117",
+    "slug": "dictation-inside-linux-containers-and-sandboxed-apps",
+    "title": "Dictation Inside Linux Containers and Sandboxed Apps",
+    "edition": "editorial",
+    "figures": [
+      "architecture"
     ]
   },
   {
@@ -930,12 +1146,94 @@
     ]
   },
   {
+    "id": "A127",
+    "slug": "echo-and-room-acoustics-in-speech-recognition",
+    "title": "Echo and Room Acoustics in Speech Recognition",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A128",
+    "slug": "can-noise-suppression-help-or-hurt-dictation",
+    "title": "Can Noise Suppression Help or Hurt Dictation?",
+    "edition": "editorial",
+    "figures": [
+      "comparison",
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A129",
+    "slug": "use-an-audio-interface-for-desktop-dictation",
+    "title": "Use an Audio Interface for Desktop Dictation",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A130",
+    "slug": "why-dictation-picks-up-computer-playback",
+    "title": "Why Dictation Picks Up Computer Playback",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A131",
     "slug": "check-your-microphone-before-a-long-dictation-session",
     "title": "Check Your Microphone Before a Long Dictation Session",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A132",
+    "slug": "dictation-with-a-webcam-microphone",
+    "title": "Dictation With a Webcam Microphone",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A133",
+    "slug": "what-happens-when-you-unplug-a-microphone-during-dictation",
+    "title": "What Happens When You Unplug a Microphone During Dictation?",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A134",
+    "slug": "dictation-uses-wrong-microphone-after-reconnecting",
+    "title": "How to Restore the Right Dictation Microphone After Reconnecting",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A135",
+    "slug": "sample-rate-and-audio-format-do-they-matter-for-dictation",
+    "title": "Sample Rate and Audio Format: Do They Matter for Dictation?",
+    "edition": "editorial",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A136",
+    "slug": "background-music-and-dictation-how-to-avoid-unwanted-words",
+    "title": "Background Music and Dictation: How to Avoid Unwanted Words",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -992,6 +1290,15 @@
     "edition": "balanced",
     "figures": [
       "mind-map"
+    ]
+  },
+  {
+    "id": "A143",
+    "slug": "dictation-request-timed-out-how-to-recover-text",
+    "title": "How to Recover a Dictation After a Request Times Out",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -1074,6 +1381,24 @@
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A153",
+    "slug": "dictation-stops-working-after-sleep",
+    "title": "Dictation Stops Working After Sleep? Test the Shortcut, Mic and Connection",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A154",
+    "slug": "what-happens-if-you-start-a-new-dictation-before-the-previous-one-finishes",
+    "title": "What Happens If You Start a New Dictation Before the Previous One Finishes?",
+    "edition": "editorial",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -1465,6 +1790,42 @@
     ]
   },
   {
+    "id": "A198",
+    "slug": "dictate-reading-notes-without-losing-the-source",
+    "title": "Dictate Reading Notes Without Losing the Source",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A199",
+    "slug": "turn-a-book-chapter-into-your-own-spoken-summary",
+    "title": "Turn a Book Chapter Into Your Own Spoken Summary",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A200",
+    "slug": "use-dictation-to-capture-research-questions",
+    "title": "Use Dictation to Capture Research Questions",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A201",
+    "slug": "dictate-an-essay-plan-before-writing",
+    "title": "Dictate an Essay Plan Before Writing",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A202",
     "slug": "best-dictation-software-for-writers",
     "title": "Best Dictation Software for Writers Drafting Long Chapters",
@@ -1483,6 +1844,33 @@
     ]
   },
   {
+    "id": "A204",
+    "slug": "capture-character-and-scene-notes-with-dictation",
+    "title": "Capture Character and Scene Notes With Dictation",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A205",
+    "slug": "dictate-a-podcast-script-before-recording",
+    "title": "Dictate a Podcast Script Before Recording",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A206",
+    "slug": "use-dictation-to-draft-video-narration",
+    "title": "Use Dictation to Draft Video Narration",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A207",
     "slug": "speech-to-text-software-for-students",
     "title": "Speech-to-Text Software for Students Taking Notes and Drafting Essays",
@@ -1492,12 +1880,93 @@
     ]
   },
   {
+    "id": "A208",
+    "slug": "use-dictation-to-prepare-flashcard-content",
+    "title": "Use Dictation to Prepare Flashcard Content",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A209",
+    "slug": "dictate-reflections-after-a-language-lesson",
+    "title": "Dictate Reflections After a Language Lesson",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A210",
+    "slug": "capture-ideas-while-reviewing-photos-on-your-computer",
+    "title": "Capture Ideas While Reviewing Photos on Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A211",
+    "slug": "dictate-recipe-notes-and-cooking-adjustments-at-your-desk",
+    "title": "Dictate Recipe Notes and Cooking Adjustments at Your Desk",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A212",
+    "slug": "organize-dictated-notes-into-a-personal-knowledge-base",
+    "title": "Organize Dictated Notes Into a Personal Knowledge Base",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A213",
     "slug": "dictation-in-markdown-text-first-formatting-second",
     "title": "Dictation in Markdown: Text First, Formatting Second",
     "edition": "balanced",
     "figures": [
       "before-after"
+    ]
+  },
+  {
+    "id": "A214",
+    "slug": "how-to-dictate-a-personal-biography-draft",
+    "title": "How to Dictate a Personal Biography Draft",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A215",
+    "slug": "dictate-an-abstract-from-your-completed-draft",
+    "title": "Dictate an Abstract From Your Completed Draft",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A216",
+    "slug": "use-dictation-to-explain-a-diagram-in-words",
+    "title": "Use Dictation to Explain a Diagram in Words",
+    "edition": "balanced",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A217",
+    "slug": "capture-questions-while-watching-a-tutorial",
+    "title": "Capture Questions While Watching a Tutorial",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -1663,6 +2132,15 @@
     ]
   },
   {
+    "id": "A236",
+    "slug": "use-dictation-to-prepare-a-technical-demo-script",
+    "title": "Use Dictation to Prepare a Technical Demo Script",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A237",
     "slug": "voice-coding-software",
     "title": "Voice Coding Software for Dictating Prompts, Symbols and Code Edits",
@@ -1780,6 +2258,24 @@
     ]
   },
   {
+    "id": "A250",
+    "slug": "dictate-a-translation-request-with-tone-and-audience",
+    "title": "Dictate a Translation Request With Tone and Audience",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A251",
+    "slug": "how-to-dictate-a-travel-itinerary-prompt",
+    "title": "How to Dictate a Travel Prompt With Fixed Dates and Flexible Stops",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A252",
     "slug": "use-voice-to-describe-a-document-formatting-task",
     "title": "Use Voice to Describe a Document Formatting Task",
@@ -1834,6 +2330,42 @@
     ]
   },
   {
+    "id": "A258",
+    "slug": "live-meeting-transcription-vs-recording-based-transcription",
+    "title": "Live Meeting Transcription vs. Recording-Based Transcription",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A259",
+    "slug": "download-teams-transcript",
+    "title": "How to Download a Teams Transcript and Save an Editable Copy",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A260",
+    "slug": "how-to-edit-a-transcript",
+    "title": "How to Edit a Transcript Without Losing the Original Wording",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A261",
+    "slug": "how-to-identify-action-items-in-a-meeting-transcript",
+    "title": "How to Identify Action Items in a Meeting Transcript",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
     "id": "A262",
     "slug": "meeting-notes-vs-meeting-transcripts-what-should-you-keep",
     "title": "Meeting Notes vs. Meeting Transcripts: What Should You Keep?",
@@ -1844,12 +2376,147 @@
     ]
   },
   {
+    "id": "A263",
+    "slug": "transcription-with-speaker-identification",
+    "title": "Transcription With Speaker Identification for Interviews",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A264",
     "slug": "how-to-transcribe-overlapping-speech",
     "title": "How to Transcribe Overlapping Speech in an Interview",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A265",
+    "slug": "create-an-interview-summary-from-a-checked-transcript",
+    "title": "Create an Interview Summary From a Checked Transcript",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A266",
+    "slug": "how-to-prepare-audio-for-more-accurate-meeting-transcription",
+    "title": "How to Prepare Audio for More Accurate Meeting Transcription",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A267",
+    "slug": "how-to-transcribe-a-webinar-recording",
+    "title": "How to Transcribe a Webinar Recording",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A268",
+    "slug": "how-to-transcribe-a-research-interview",
+    "title": "How to Transcribe a Research Interview",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A269",
+    "slug": "how-to-create-minutes-from-a-meeting-transcript",
+    "title": "How to Create Minutes From a Meeting Transcript",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A270",
+    "slug": "how-to-verify-quotes-from-a-recorded-interview",
+    "title": "How to Verify Quotes From a Recorded Interview",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A271",
+    "slug": "separate-meeting-decisions-from-suggestions-in-a-transcript",
+    "title": "Separate Meeting Decisions From Suggestions in a Transcript",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A272",
+    "slug": "how-to-combine-personal-notes-with-a-meeting-transcript",
+    "title": "How to Combine Personal Notes With a Meeting Transcript",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A273",
+    "slug": "how-to-summarize-a-meeting-you-did-not-record",
+    "title": "How to Summarize a Meeting You Did Not Record",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A274",
+    "slug": "how-to-transcribe-a-two-person-podcast-interview",
+    "title": "How to Transcribe a Two-Person Podcast Interview",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A275",
+    "slug": "how-to-handle-confidential-details-in-a-meeting-transcript",
+    "title": "How to Handle Confidential Details in a Meeting Transcript",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A276",
+    "slug": "do-i-need-a-meeting-bot-for-personal-notes",
+    "title": "Do You Need a Meeting Bot If You Only Want Personal Notes?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A277",
+    "slug": "how-to-build-a-searchable-archive-of-meeting-notes",
+    "title": "How to Build a Searchable Archive of Meeting Notes",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A278",
+    "slug": "how-to-transcribe-an-mp3-file",
+    "title": "How to Transcribe an MP3 File and Check Muffled Words",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -1889,6 +2556,16 @@
     ]
   },
   {
+    "id": "A283",
+    "slug": "how-to-convert-a-transcript-into-srt-subtitles",
+    "title": "How to Convert a Transcript Into SRT Subtitles",
+    "edition": "balanced",
+    "figures": [
+      "anatomy",
+      "flowchart"
+    ]
+  },
+  {
     "id": "A284",
     "slug": "srt-vs-vtt-which-subtitle-format-do-you-need",
     "title": "SRT vs. VTT: Which Subtitle Format Do You Need?",
@@ -1898,9 +2575,117 @@
     ]
   },
   {
+    "id": "A285",
+    "slug": "how-to-fix-subtitle-timing-after-transcription",
+    "title": "How to Fix Subtitle Timing After Transcription",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
     "id": "A286",
     "slug": "captions-vs-subtitles",
     "title": "Captions vs. Subtitles vs. Transcripts for the Same Video",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A287",
+    "slug": "transcribe-long-video",
+    "title": "How to Transcribe a Long Video Into Searchable Chapters",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A288",
+    "slug": "transcribe-screen-recording",
+    "title": "How to Transcribe a Screen Recording With Narration and App Audio",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A289",
+    "slug": "how-to-split-a-long-recording-before-transcription",
+    "title": "How to Split a Long Recording Before Transcription",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A290",
+    "slug": "how-to-transcribe-audio-with-long-silent-sections",
+    "title": "How to Transcribe Audio With Long Silent Sections",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A291",
+    "slug": "mono-vs-stereo-audio-for-transcription",
+    "title": "Mono vs. Stereo Audio for Transcription",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A292",
+    "slug": "batch-transcription",
+    "title": "How to Batch Transcribe Audio Files and Find Missing Results",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A293",
+    "slug": "podcast-show-notes-generator",
+    "title": "How to Check a Podcast Show Notes Generator Against a Transcript",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A294",
+    "slug": "how-to-translate-a-transcript-without-losing-its-timestamps",
+    "title": "How to Translate a Transcript Without Losing Its Timestamps",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A295",
+    "slug": "how-to-check-an-automatic-transcript-against-the-original-audio",
+    "title": "How to Check an Automatic Transcript Against the Original Audio",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A296",
+    "slug": "how-to-transcribe-poor-quality-audio-without-inventing-missing-words",
+    "title": "How to Transcribe Poor-Quality Audio Without Inventing Missing Words",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A297",
+    "slug": "transcription-vs-ocr-extracting-words-from-audio-and-images",
+    "title": "Transcription vs. OCR: Extracting Words From Audio and Images",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -2087,12 +2872,30 @@
     ]
   },
   {
+    "id": "A318",
+    "slug": "dictation-when-typing-is-uncomfortable-setting-up-an-alternative-input-method",
+    "title": "Dictation When Typing Is Uncomfortable: Setting Up an Alternative Input Method",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A319",
     "slug": "hands-free-typing",
     "title": "Hands-Free Typing on a Computer Without Holding a Key",
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A320",
+    "slug": "use-dictation-with-one-handed-keyboard-workflows",
+    "title": "Use Dictation With One-Handed Keyboard Workflows",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
     ]
   },
   {
@@ -2105,6 +2908,33 @@
     ]
   },
   {
+    "id": "A322",
+    "slug": "use-dictation-alongside-a-screen-reader",
+    "title": "Use Dictation Alongside a Screen Reader",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A323",
+    "slug": "read-back-dictated-text-with-text-to-speech",
+    "title": "Read Back Dictated Text With Text-to-Speech",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A324",
+    "slug": "choose-a-dictation-workflow-for-low-vision-users",
+    "title": "Choose a Dictation Workflow for Low-Vision Users",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A325",
     "slug": "speech-to-text-software-for-dyslexia",
     "title": "Choosing Speech-to-Text Software for Dyslexia With a Read-Back Test",
@@ -2114,12 +2944,111 @@
     ]
   },
   {
+    "id": "A326",
+    "slug": "use-dictation-when-learning-to-type-in-a-new-language",
+    "title": "Use Dictation When Learning to Type in a New Language",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A327",
+    "slug": "make-dictation-shortcuts-easier-to-reach",
+    "title": "Make Dictation Shortcuts Easier to Reach",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A328",
+    "slug": "dictation-with-sticky-keys-and-other-keyboard-accessibility-settings",
+    "title": "Dictation With Sticky Keys and Other Keyboard Accessibility Settings",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A329",
+    "slug": "use-voice-input-without-relying-on-a-tiny-microphone-button",
+    "title": "Use Voice Input Without Relying on a Tiny Microphone Button",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A330",
+    "slug": "dictation-with-switch-access-separate-speech-input-from-navigation",
+    "title": "Dictation With Switch Access: Separate Speech Input From Navigation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A331",
+    "slug": "how-to-teach-someone-to-type-with-their-voice",
+    "title": "How to Teach Someone to Type by Voice in Two Sentences",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A332",
+    "slug": "set-up-dictation-for-a-family-member-remotely",
+    "title": "Set Up Dictation for a Family Member Remotely",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A333",
     "slug": "voice-to-text-not-working",
     "title": "Voice to Text Not Working? Find the Failing Step in Two Tests",
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A334",
+    "slug": "use-dictation-with-large-text-and-display-scaling",
+    "title": "Use Dictation With Large Text and Display Scaling",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A335",
+    "slug": "what-to-check-before-depending-on-dictation-for-daily-work",
+    "title": "What to Check Before Depending on Dictation for Daily Work",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A336",
+    "slug": "dictation-in-a-quiet-space-alternatives-when-speaking-is-not-practical",
+    "title": "Dictation in a Quiet Space: Alternatives When Speaking Is Not Practical",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A337",
+    "slug": "voice-dictation-and-shared-computers-setting-up-separate-user-spaces",
+    "title": "Voice Dictation and Shared Computers: Setting Up Separate User Spaces",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -2151,12 +3080,30 @@
     ]
   },
   {
+    "id": "A341",
+    "slug": "what-does-no-audio-stored-mean-in-a-dictation-app",
+    "title": "What Does “No Audio Stored” Mean in a Dictation App?",
+    "edition": "editorial",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A342",
     "slug": "check-a-dictation-app-s-privacy-claims-before-installing",
     "title": "Check a Dictation App's Privacy Claims Before Installing",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A343",
+    "slug": "what-information-can-a-speech-to-text-error-report-contain",
+    "title": "What Information Can a Speech-to-Text Error Report Contain?",
+    "edition": "editorial",
+    "figures": [
+      "anatomy"
     ]
   },
   {
@@ -2169,12 +3116,76 @@
     ]
   },
   {
+    "id": "A345",
+    "slug": "use-dictation-without-putting-passwords-or-api-keys-into-speech",
+    "title": "Use Dictation Without Putting Passwords or API Keys Into Speech",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A346",
+    "slug": "understand-microphone-access-vs-screen-access-in-dictation-apps",
+    "title": "Understand Microphone Access vs. Screen Access in Dictation Apps",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A347",
+    "slug": "do-dictation-apps-read-the-text-around-your-cursor",
+    "title": "Do Dictation Apps Read the Text Around Your Cursor?",
+    "edition": "editorial",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A348",
+    "slug": "what-happens-to-dictation-data-when-you-switch-speech-services",
+    "title": "What Happens to Dictation Data When You Switch Speech Services?",
+    "edition": "editorial",
+    "figures": [
+      "architecture",
+      "comparison"
+    ]
+  },
+  {
+    "id": "A349",
+    "slug": "back-up-dictation-history-without-sharing-it-publicly",
+    "title": "Back Up Dictation History Without Sharing It Publicly",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A350",
+    "slug": "delete-a-dictation-recording-before-sending-a-support-request",
+    "title": "Delete a Dictation Recording Before Sending a Support Request",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A351",
     "slug": "chrome-extension-speech-to-text",
     "title": "How to Choose a Speech-to-Text Chrome Extension and Check Its Permissions",
     "edition": "balanced",
     "figures": [
       "comparison"
+    ]
+  },
+  {
+    "id": "A352",
+    "slug": "use-dictation-on-a-work-vpn-connectivity-and-data-questions",
+    "title": "Use Dictation on a Work VPN: Connectivity and Data Questions",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -2199,6 +3210,15 @@
     "id": "A355",
     "slug": "offline-speech-to-text",
     "title": "Which Speech-to-Text Tools Work Offline After Setup?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A356",
+    "slug": "separate-personal-and-work-dictation-on-one-computer",
+    "title": "Separate Personal and Work Dictation on One Computer",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -2405,12 +3425,120 @@
     ]
   },
   {
+    "id": "A379",
+    "slug": "dictation-with-mixed-english-and-russian-speech",
+    "title": "Dictation With Mixed English and Russian Speech",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A380",
+    "slug": "dictation-with-mixed-english-and-spanish-speech",
+    "title": "Dictation With Mixed English and Spanish Speech",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A381",
+    "slug": "dictating-english-technical-terms-in-another-language",
+    "title": "Dictating English Technical Terms in Another Language",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A382",
+    "slug": "does-dictation-understand-accents",
+    "title": "Does Dictation Understand Accents?",
+    "edition": "editorial",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A383",
+    "slug": "speech-recognition-vs-translation-why-the-output-language-matters",
+    "title": "Speech Recognition vs. Translation: Why the Output Language Matters",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A384",
+    "slug": "dictating-in-a-language-different-from-your-computer-s-interface",
+    "title": "Dictating in a Language Different From Your Computer's Interface",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A385",
+    "slug": "automatic-language-detection-in-dictation-benefits-and-limits",
+    "title": "Automatic Language Detection in Dictation: Benefits and Limits",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A386",
+    "slug": "dictating-non-english-names-in-english-sentences",
+    "title": "Dictating Non-English Names in English Sentences",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A387",
+    "slug": "how-to-dictate-german-compound-words-and-technical-text",
+    "title": "How to Dictate German Compound Words and Technical Text",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A388",
+    "slug": "french-dictation-accents-apostrophes-and-proofreading",
+    "title": "French Dictation: Accents, Apostrophes, and Proofreading",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A389",
+    "slug": "how-to-dictate-spanish-punctuation",
+    "title": "How to Dictate Questions in Spanish and Check Both Question Marks",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
     "id": "A390",
     "slug": "russian-speech-to-text",
     "title": "How to Type in Russian by Voice on Your Computer",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A391",
+    "slug": "portuguese-dictation-choosing-and-checking-language-variants",
+    "title": "Portuguese Dictation: Choosing and Checking Language Variants",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -2429,6 +3557,42 @@
     "edition": "balanced",
     "figures": [
       "before-after"
+    ]
+  },
+  {
+    "id": "A394",
+    "slug": "dictating-chinese-text-with-english-product-names",
+    "title": "Dictating Chinese Text With English Product Names",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A395",
+    "slug": "how-to-proofread-multilingual-dictation",
+    "title": "How to Proofread Multilingual Dictation",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A396",
+    "slug": "can-dictation-help-you-write-in-a-second-language",
+    "title": "Can Dictation Help You Write in a Second Language?",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A397",
+    "slug": "dictating-decimal-numbers-across-language-and-regional-settings",
+    "title": "Dictating Decimal Numbers Across Language and Regional Settings",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -2459,6 +3623,24 @@
     ]
   },
   {
+    "id": "A401",
+    "slug": "introduce-dictation-to-coworkers-without-changing-their-apps",
+    "title": "Introduce Dictation to Coworkers Without Changing Their Apps",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A402",
+    "slug": "document-a-repeatable-dictation-setup-for-your-team",
+    "title": "Document a Repeatable Dictation Setup for Your Team",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
     "id": "A403",
     "slug": "word-online-dictation",
     "title": "How to Dictate in Word Online and Keep Your Edits",
@@ -2477,12 +3659,66 @@
     ]
   },
   {
+    "id": "A405",
+    "slug": "dictate-product-descriptions-from-your-own-product-facts",
+    "title": "Dictate Product Descriptions From Your Own Product Facts",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A406",
+    "slug": "use-dictation-to-draft-faq-answers-from-customer-questions",
+    "title": "Use Dictation to Draft FAQ Answers From Customer Questions",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
     "id": "A407",
     "slug": "google-docs-voice-typing-commands",
     "title": "Google Docs Voice Typing Commands for Editing a Paragraph",
     "edition": "balanced",
     "figures": [
       "before-after"
+    ]
+  },
+  {
+    "id": "A408",
+    "slug": "write-a-checklist-by-talking-through-a-routine",
+    "title": "Write a Checklist by Talking Through a Routine",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A409",
+    "slug": "dictate-a-personal-budget-commentary-without-reading-sensitive-numbers-aloud",
+    "title": "Dictate a Personal Budget Commentary Without Reading Sensitive Numbers Aloud",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A410",
+    "slug": "use-voice-input-for-inventory-descriptions",
+    "title": "Use Voice Input for Inventory Descriptions",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A411",
+    "slug": "how-to-dictate-a-travel-journal-from-photos",
+    "title": "How to Dictate a Travel Journal From Dated Photos",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
     ]
   },
   {
@@ -2513,12 +3749,50 @@
     ]
   },
   {
+    "id": "A415",
+    "slug": "capture-spoken-explanations-while-teaching-someone-at-your-computer",
+    "title": "Capture Spoken Explanations While Teaching Someone at Your Computer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A416",
     "slug": "prepare-a-reusable-personal-dictation-reference-sheet",
     "title": "Prepare a Reusable Personal Dictation Reference Sheet",
     "edition": "balanced",
     "figures": [
       "mind-map"
+    ]
+  },
+  {
+    "id": "A417",
+    "slug": "the-hardware-behind-sensay",
+    "title": "The Hardware Behind Sensay: Building Our Own Speech Recognition Infrastructure",
+    "edition": "editorial",
+    "figures": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "A418",
+    "slug": "parakeet-gtx-1070-setup",
+    "title": "Running Parakeet Speech Recognition on GTX 1070 GPUs: Our Setup",
+    "edition": "editorial",
+    "figures": [
+      "architecture",
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A419",
+    "slug": "sensay-speech-service-monitoring",
+    "title": "How We Monitor the Speech-to-Text Service Behind Sensay",
+    "edition": "editorial",
+    "figures": [
+      "mind-map",
+      "comparison"
     ]
   },
   {
