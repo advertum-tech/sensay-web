@@ -222,6 +222,24 @@
     ]
   },
   {
+    "id": "A025",
+    "slug": "voice-typing-cursor",
+    "title": "How to Use Voice Typing in Cursor",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A026",
+    "slug": "dictation-vs-code",
+    "title": "Dictation in VS Code: Built-In Voice Support and Desktop Tools",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A027",
     "slug": "vibe-coding-with-voice",
     "title": "Vibe Coding With Voice: A Practical Dictation Workflow",
@@ -265,6 +283,15 @@
     "edition": "balanced",
     "figures": [
       "anatomy"
+    ]
+  },
+  {
+    "id": "A033",
+    "slug": "documentation-with-dictation",
+    "title": "How to Write Documentation With Voice Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
     ]
   },
   {
@@ -354,6 +381,15 @@
     "id": "A043",
     "slug": "dictation-microphone-settings",
     "title": "Dictation Cannot Hear You? Check Microphone Selection and Permissions",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A044",
+    "slug": "voice-typing-wrong-language",
+    "title": "Why Voice Typing Uses the Wrong Language—and What to Check",
     "edition": "balanced",
     "figures": [
       "decision-tree"
@@ -450,6 +486,15 @@
     ]
   },
   {
+    "id": "A081",
+    "slug": "keep-your-microphone-ready-for-the-next-dictation-on-windows",
+    "title": "Keep Your Microphone Ready for the Next Dictation on Windows",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
     "id": "A088",
     "slug": "dictation-on-windows-arm-compatibility-questions-to-ask",
     "title": "Dictation on Windows ARM: Compatibility Questions to Ask",
@@ -513,6 +558,96 @@
     ]
   },
   {
+    "id": "A118",
+    "slug": "laptop-microphone-or-headset-which-is-better-for-dictation",
+    "title": "Laptop Microphone or Headset: Which Is Better for Dictation?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A119",
+    "slug": "usb-microphones-for-dictation-what-specifications-matter",
+    "title": "USB Microphones for Dictation: What Specifications Matter?",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A120",
+    "slug": "why-bluetooth-headphones-change-sound-quality-during-dictation",
+    "title": "Why Bluetooth Headphones Change Sound Quality During Dictation",
+    "edition": "editorial",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A121",
+    "slug": "use-headphones-for-listening-and-a-different-microphone-for-dictation",
+    "title": "Use Headphones for Listening and a Different Microphone for Dictation",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A122",
+    "slug": "how-far-should-your-microphone-be-from-your-mouth-for-dictation",
+    "title": "How Far Should Your Microphone Be From Your Mouth for Dictation?",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A123",
+    "slug": "reduce-keyboard-noise-in-dictated-text",
+    "title": "Reduce Keyboard Noise in Dictated Text",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A124",
+    "slug": "dictate-in-a-shared-office-without-picking-up-other-voices",
+    "title": "Dictate in a Shared Office Without Picking Up Other Voices",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A125",
+    "slug": "why-loud-speech-can-make-dictation-less-accurate",
+    "title": "Why Loud Speech Can Make Dictation Less Accurate",
+    "edition": "editorial",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A126",
+    "slug": "improve-dictation-when-your-voice-sounds-too-quiet",
+    "title": "Improve Dictation When Your Voice Sounds Too Quiet",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A131",
+    "slug": "check-your-microphone-before-a-long-dictation-session",
+    "title": "Check Your Microphone Before a Long Dictation Session",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A138",
     "slug": "dictation-records-audio-but-produces-no-text",
     "title": "Dictation Records Audio but Produces No Text",
@@ -542,12 +677,76 @@
     ]
   },
   {
+    "id": "A141",
+    "slug": "why-dictated-text-appears-twice",
+    "title": "Why Dictated Text Appears Twice",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A142",
+    "slug": "dictation-stops-after-a-pause-recording-modes-explained",
+    "title": "Dictation Stops After a Pause: Recording Modes Explained",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
+    ]
+  },
+  {
+    "id": "A144",
+    "slug": "recover-text-after-a-dictation-app-crashes",
+    "title": "Recover Text After a Dictation App Crashes",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A145",
+    "slug": "retry-a-failed-dictation-without-recording-it-again",
+    "title": "Retry a Failed Dictation Without Recording It Again",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A146",
     "slug": "find-and-copy-an-earlier-dictation",
     "title": "Find and Copy an Earlier Dictation",
     "edition": "balanced",
     "figures": [
       "flowchart"
+    ]
+  },
+  {
+    "id": "A148",
+    "slug": "why-a-dictation-recording-is-too-short-to-transcribe",
+    "title": "Why a Dictation Recording Is Too Short to Transcribe",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A149",
+    "slug": "dictation-feels-slow-separate-recording-recognition-and-insertion",
+    "title": "Dictation Feels Slow: Separate Recording, Recognition, and Insertion",
+    "edition": "balanced",
+    "figures": [
+      "anatomy",
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A151",
+    "slug": "why-dictation-repeats-the-same-phrase",
+    "title": "Why Dictation Repeats the Same Phrase",
+    "edition": "balanced",
+    "figures": [
+      "decision-tree"
     ]
   },
   {
@@ -566,6 +765,15 @@
     "edition": "balanced",
     "figures": [
       "decision-tree"
+    ]
+  },
+  {
+    "id": "A157",
+    "slug": "read-speech-to-text-error-messages-without-guessing",
+    "title": "Read Speech-to-Text Error Messages Without Guessing",
+    "edition": "balanced",
+    "figures": [
+      "mind-map"
     ]
   },
   {
@@ -596,6 +804,15 @@
     ]
   },
   {
+    "id": "A177",
+    "slug": "create-a-personal-dictation-practice-routine",
+    "title": "Create a Personal Dictation Practice Routine",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
     "id": "A197",
     "slug": "use-dictation-for-knowledge-transfer-before-time-off",
     "title": "Use Dictation for Knowledge Transfer Before Time Off",
@@ -614,12 +831,156 @@
     ]
   },
   {
+    "id": "A213",
+    "slug": "dictation-in-markdown-text-first-formatting-second",
+    "title": "Dictation in Markdown: Text First, Formatting Second",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A218",
+    "slug": "dictate-a-pull-request-description-from-a-finished-diff",
+    "title": "Dictate a Pull Request Description From a Finished Diff",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A219",
+    "slug": "use-dictation-for-code-review-comments",
+    "title": "Use Dictation for Code Review Comments",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A220",
+    "slug": "dictate-a-github-issue-with-reproduction-steps",
+    "title": "Dictate a GitHub Issue With Reproduction Steps",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A224",
+    "slug": "use-voice-input-for-terminal-based-ai-chats",
+    "title": "Use Voice Input for Terminal-Based AI Chats",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A226",
+    "slug": "describe-a-ui-bug-to-an-ai-coding-assistant",
+    "title": "Describe a UI Bug to an AI Coding Assistant",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
     "id": "A227",
     "slug": "dictate-a-refactoring-request-with-clear-constraints",
     "title": "Dictate a Refactoring Request With Clear Constraints",
     "edition": "balanced",
     "figures": [
       "anatomy"
+    ]
+  },
+  {
+    "id": "A228",
+    "slug": "explain-a-stack-trace-in-a-spoken-debugging-prompt",
+    "title": "Explain a Stack Trace in a Spoken Debugging Prompt",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A229",
+    "slug": "dictate-test-scenarios-before-writing-test-code",
+    "title": "Dictate Test Scenarios Before Writing Test Code",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A239",
+    "slug": "use-voice-to-explain-constraints-to-an-ai-assistant",
+    "title": "Use Voice to Explain Constraints to an AI Assistant",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A243",
+    "slug": "use-dictation-to-give-an-ai-assistant-corrective-feedback",
+    "title": "Use Dictation to Give an AI Assistant Corrective Feedback",
+    "edition": "balanced",
+    "figures": [
+      "anatomy"
+    ]
+  },
+  {
+    "id": "A245",
+    "slug": "turn-a-spoken-brainstorm-into-an-ai-task-list",
+    "title": "Turn a Spoken Brainstorm Into an AI Task List",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A249",
+    "slug": "give-an-ai-assistant-context-without-dictating-sensitive-data",
+    "title": "Give an AI Assistant Context Without Dictating Sensitive Data",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A254",
+    "slug": "dictate-follow-up-questions-in-an-ai-conversation",
+    "title": "Dictate Follow-Up Questions in an AI Conversation",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
+    ]
+  },
+  {
+    "id": "A255",
+    "slug": "prepare-a-long-ai-prompt-in-several-dictation-segments",
+    "title": "Prepare a Long AI Prompt in Several Dictation Segments",
+    "edition": "balanced",
+    "figures": [
+      "flowchart"
+    ]
+  },
+  {
+    "id": "A256",
+    "slug": "dictation-vs-conversational-voice-mode-for-ai-tasks",
+    "title": "Dictation vs. Conversational Voice Mode for AI Tasks",
+    "edition": "balanced",
+    "figures": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "A257",
+    "slug": "keep-spoken-instructions-separate-from-quoted-source-material",
+    "title": "Keep Spoken Instructions Separate From Quoted Source Material",
+    "edition": "balanced",
+    "figures": [
+      "before-after"
     ]
   },
   {
