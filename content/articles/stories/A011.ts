@@ -4,6 +4,7 @@ export const story011: StorySource = {
   id: "A011",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Linux desktops",
   headline: [
     "Dictation on Wayland",
@@ -52,8 +53,20 @@ export const story011: StorySource = {
       label: "A shared test",
       title: "Find a phrase you can identify",
       body: [
-        "Check the session on the affected desktop. If it’s X11, the routes below don’t apply. In a plain graphical editor type “Bench” and leave the cursor on the next line. With a working microphone and a reachable speech service, hold the configured key and dictate “Calipers returned to the red drawer.” Release and stay in the editor.",
-        "Check the editor first and then the newest entry in History. If there’s no matching text, check whether recording started and whether the service returned an error. Reconfiguring paste won’t recover words that were never recognized."
+        {
+          intro: "Start with the",
+          link: "https://www.sensay.app/download",
+          label: "Linux installer for your processor",
+          outro: ". The routes above describe Sensay 0.2.1. They say how the app attempts insertion. Your editor still needs its own test.",
+        },
+        {
+          intro: "In a terminal on that desktop, run echo $XDG_SESSION_TYPE and echo $XDG_CURRENT_DESKTOP. If either result is unclear,",
+          storyId: "A100",
+          label: "identify the graphical session",
+          outro: " before testing the shortcut.",
+        },
+        "If the first command prints x11, use the X11 paste route instead. For wayland, match the second result to GNOME or KDE. In a plain graphical editor type “Bench” and leave the cursor on the next line. With a working microphone and a reachable speech service, hold the configured key and dictate “Calipers returned to the red drawer.” Release and stay in the editor.",
+        "Check the editor first and then the newest entry in History. If there’s no matching text, check whether recording started and whether the service returned an error. Reconfiguring paste won’t recover words that were never recognized.",
       ]
     },
     {

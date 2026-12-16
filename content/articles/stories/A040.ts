@@ -4,45 +4,45 @@ export const story040: StorySource = {
   id: "A040",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-15T16:22:09Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Windows alternatives",
   headline: [
-    "Alternatives to",
-    "Windows voice typing"
+    "Windows voice typing",
+    "vs. Wispr Flow and Sensay"
   ],
-  summary: "Windows 11 voice typing starts with Win + H. Wispr Flow can capture a label while you hold Ctrl + Windows. Try three labels with each tool and check the text, the number of corrections and which hand stays free.",
+  summary: "Use Win + H if both hands need to hold the fabric. With Wispr Flow or Sensay on Windows x64, hold a shortcut while you speak and release after each label. Try all three colors before choosing.",
   cover: {
     type: "comparison",
     title: "Which control suits short entries?",
-    criterion: "Check",
+    criterion: "Tool",
     options: [
       {
-        label: "Windows 11 voice typing"
+        label: "At the swatch table"
       },
       {
-        label: "Sensay on Windows x64"
+        label: "Setup and network"
       }
     ],
     rows: [
       {
-        label: "Record",
+        label: "Windows 11",
         values: [
-          "Press Win + H and wait for Listening.",
-          "Hold the configured recording shortcut and wait for recording."
+          "Press Win + H. Click the mic or say “Stop listening” in English.",
+          "Built in. Requires internet."
         ]
       },
       {
-        label: "Finish",
+        label: "Wispr Flow",
         values: [
-          "Say “Stop listening” in English or click the panel mic.",
-          "Release after the last word."
+          "Hold Ctrl + Windows by default. Release after the color.",
+          "Install on a supported x64 PC. Use a connection for dictation."
         ]
       },
       {
-        label: "Connection",
+        label: "Sensay",
         values: [
-          "Online recognition requires internet access.",
-          "Hosted speech recognition needs a connection too."
+          "Hold your shortcut. Release after each label.",
+          "Install the x64 client. Hosted recognition needs internet."
         ]
       }
     ]
@@ -59,12 +59,7 @@ export const story040: StorySource = {
           label: "Windows voice typing",
           outro: " separately for “blue stripe,” “plain cotton” and “green check.” Stop after each label. Move to the next line by hand."
         },
-        {
-          intro: "Could you keep one hand on the swatches? If reaching for the microphone button got in the way, repeat the test and say “Stop listening” after each English label. Check that the panel stopped and the command stayed out of the text. If that works, keep it. Otherwise try a hold shortcut on an approved workstation. With",
-          link: "https://www.sensay.app/facts",
-          label: "Sensay",
-          outro: ", hold while saying one label and release to finish. Check each label before starting the next."
-        }
+        "Could you keep one hand on the swatches? If reaching for the microphone button got in the way, repeat the test and say “Stop listening” after each English label. Check that the panel stopped and the command stayed out of the text."
       ]
     },
     {
@@ -93,6 +88,12 @@ export const story040: StorySource = {
       title: "Check the conditions before switching",
       body: [
         "Sensay’s Windows download targets x64. Have IT verify any installer first. The version 0.3.1 EXE checked on December 14, 2026 lacked an embedded digital signature. Stop if the publisher cannot be verified.",
+        {
+          intro: "On an approved machine, start a blank list in the same editor. Hold the",
+          link: "https://www.sensay.app/facts",
+          label: "Sensay recording shortcut",
+          outro: ", say the first label and release it. Wait for insertion before pressing Return. Repeat with the other two labels and count any recovery steps.",
+        },
         {
           intro: "If speech has to stay on the PC, look into",
           link: "https://handy.computer/docs",

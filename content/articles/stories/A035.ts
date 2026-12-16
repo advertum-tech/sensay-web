@@ -4,30 +4,34 @@ export const story035: StorySource = {
   id: "A035",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Linux alternatives",
   headline: [
     "Wispr Flow alternatives",
     "for a Linux desktop"
   ],
-  summary: "Consider Sensay for a packaged Linux client with hosted recognition or Handy for speech recognition on your computer. Match your architecture, desktop session and editor before you commit. Wispr’s Linux requirements mention x86_64 only, so check the current installer for your account.",
+  summary: "On Ubuntu ARM64, try Sensay for hosted recognition or Handy for an on-device model. Wispr Flow lists x86_64 for Linux. Check the editor’s comment field before you commit to a replacement.",
   cover: {
-    type: "mind-map",
-    title: "Three checks for a Linux replacement",
-    topic: "Your workstation",
-    branches: [
+    type: "comparison",
+    title: "An Ubuntu ARM64 workstation running a drawing editor",
+    criterion: "App",
+    options: [{ label: "Install first" }, { label: "Check in the comment box" }],
+    rows: [
       {
-        label: "Package",
-        detail: "Match your distribution and installed architecture. A DEB for ARM64 and one for amd64 are different files."
+        label: "Sensay",
+        values: [
+          "Get the ARM64 DEB. Hosted recognition sends audio over the network.",
+          "On GNOME Wayland, check the Shell extension. Release the shortcut and wait for the comment.",
+        ],
       },
       {
-        label: "Desktop",
-        detail: "Identify X11 or Wayland and the desktop environment before following shortcut or paste instructions."
+        label: "Handy",
+        values: [
+          "Get the arm64 DEB and download a local speech model.",
+          "Check your desktop’s paste helper. With manual paste selected, press Ctrl + V yourself.",
+        ],
       },
-      {
-        label: "Editor",
-        detail: "Insert a test comment in your usual editor. Check whether automatic insertion or manual paste fits the job."
-      }
-    ]
+    ],
   },
   lead: "A reviewer moves from a laptop running Flow to an ARM64 workstation. She wants to keep dictating short comments beside a drawing. The comment editor is the one part of her setup she can’t change.",
   chapters: [
@@ -36,10 +40,10 @@ export const story035: StorySource = {
       title: "Does the existing tool fit?",
       body: [
         {
-          intro: "On December 14, 2026,",
+          intro: "As of December 16, 2026,",
           link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements",
           label: "Wispr’s device requirements",
-          outro: " listed x86_64 for Linux. Its download page also showed a Linux interest form in the version we checked. For x86_64, confirm that you can actually obtain an official installer. For ARM64, don’t count on that build."
+          outro: " list only x86_64 for Linux. If you have an x86_64 workstation, look for a Linux installer available to your account. An ARM64 workstation needs a different build."
         }
       ]
     },
@@ -65,8 +69,19 @@ export const story035: StorySource = {
       label: "The drawing",
       title: "Test the part you can’t replace",
       body: [
-        "Check the session and follow the matching setup for your desktop. For example, Sensay 0.2.1 uses a Shell extension for GNOME on Wayland. A working shortcut alone doesn’t demonstrate that paste works.",
-        "Open a sample drawing. Place the cursor inside a comment and dictate “Lift the legend above the scale.” Check whether you can change “above” to “below” there. If only a separate transcript appears, try pasting it into the comment by hand where allowed."
+        {
+          intro: "Find out whether the drawing app is running under X11 or",
+          storyId: "A011",
+          label: "Wayland on GNOME or KDE",
+          outro: ". Sensay 0.2.1 uses a Shell extension on GNOME Wayland. We haven’t verified automatic insertion in the KDE drawing editor. Test recording and paste separately.",
+        },
+        {
+          intro: "For Handy on GNOME or KDE Wayland, the",
+          link: "https://handy.computer/docs/linux",
+          label: "Linux guide",
+          outro: " lists ydotool and wl-clipboard. If helpers are unavailable, set Paste Method to None and paste the copied text yourself.",
+        },
+        "Open a sample drawing. Place the cursor inside a comment and dictate “Lift the legend above the scale.” Check whether you can change “above” to “below” there. If only a separate transcript appears, try pasting it into the comment by hand where allowed.",
       ]
     }
   ],
@@ -76,7 +91,7 @@ export const story035: StorySource = {
     "Decide whether one manual paste per comment is acceptable. If direct entry is essential, reject a tool that only produces a separate transcript."
   ],
   related: [
-    "A011",
+    "A038",
     "A110"
   ]
 };

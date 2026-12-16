@@ -4,12 +4,13 @@ export const story094: StorySource = {
   id: "A094",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Working across apps",
   headline: [
     "Windows dictation",
     "across three apps"
   ],
-  summary: "Start with Win + H on Windows 11 if you can work online and want built-in voice typing. Try Sensay on an x64 PC if you prefer a held key between short entries. Keep the method that puts all three entries in place with less recovery work.",
+  summary: "On Windows 11, try Win + H for built-in online voice typing or Sensay on x64 for a held shortcut. Compare both in a mail draft, a form and Notepad. Count wrong-window insertions separately from words that need fixing.",
   cover: {
     type: "comparison",
     title: "Three separate destinations",
@@ -71,13 +72,25 @@ export const story094: StorySource = {
           label: "Sensay for Windows",
           outro: ", hold your recording shortcut in each field, speak, release and wait for insertion. Hosted recognition needs internet access. Check that the first entry still exists after the final switch. Keep the form unsubmitted."
         },
-        "Count one shortcut or click per activation, one per explicit stop and one per corrective action. Count a continuous hold and release as one gesture. Count focus clicks and window switches in both runs. A missed field stays a failure until you recover it."
+        "Count one shortcut or click per activation, one per explicit stop and one per corrective action. Count a continuous hold and release as one gesture. Count focus clicks and window switches in both runs. A missed field stays a failure until you recover it.",
+        "Repeat the three windows three times with each method on one Windows 11 x64 PC. Alternate which tool goes first. Keep the same microphone, language, network, versions and focus order. Check that the two earlier entries are unchanged before you start the next round.",
+        {
+          label: "One sheet for each tool",
+          template: "Windows 11 build / tool version —\nMicrophone / language —\nMail app / browser / Notepad versions —\n\nRecord direct hits out of 3, wrong window, manual pastes and corrections for each field.\n\nMail draft —\nPractice form —\nNotepad —\n\nMark any field you didn’t run as untested.",
+        }
       ]
     },
     {
       label: "The trade",
       title: "What an extra click buys",
       body: [
+        "A direct hit means the words arrived in the intended field without a manual paste. A spelling repair still counts as a correction. If the gate instructions land in the email, mark the form as a miss and count one wrong-window event. We haven’t measured these desktop outcomes on a Windows PC.",
+        {
+          intro: "For a separate check of the script, we sent Samantha’s synthetic readings on a Mac to the",
+          storyId: "A361",
+          label: "two local recognizers",
+          outro: ". Both rendered the time as “between 2 and 4” and the job number as “Job 46”. Accept either number style if the field allows it. We tested the words independently of the Windows handoff.",
+        },
         "Suppose you save three stop clicks but have to find and paste a missing sentence twice. If each recovery takes two actions, you’ve spent one more action overall. If a form rejects both methods, try a separate note and paste only after checking the field.",
         {
           intro: "For a comparison with another hold shortcut, see",

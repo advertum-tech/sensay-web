@@ -4,13 +4,13 @@ export const story146: StorySource = {
   id: "A146",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-15T16:23:33Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Dictation history",
   headline: [
     "Find and copy",
     "an earlier dictation"
   ],
-  summary: "Open Sensay’s History on the computer where you dictated. Identify the earlier entry by its wording and time, then use Copy the text on that row. Paste into a blank note first and check the version before reusing it. The entry must still be available.",
+  summary: "Open History from Sensay’s menu bar icon on Mac 0.3.1 or its tray menu on Linux 0.2.1. Find the entry by its wording and time, choose “Copy the text” and check the version in a blank note.",
   cover: {
     type: "flowchart",
     title: "From an older row to a new draft",
@@ -55,7 +55,13 @@ export const story146: StorySource = {
       label: "A gap in the list",
       title: "What can you recover?",
       body: [
-        "A row with an error and no transcript gives you no words to copy yet. Check its status. For a missing row, check that you’re on the original computer and user account. Look in saved drafts or backups you control. Don’t assume a second device has the same history."
+        "A row with an error and no transcript gives you no words to copy yet. Check its status. For a missing row, check that you’re on the original computer and user account. Look in saved drafts or backups you control. Don’t assume a second device has the same history.",
+        {
+          intro: "Found the blue door in the text but can’t play it back? On Mac,",
+          storyId: "A340",
+          label: "the transcript can outlast the recording",
+          outro: ". Save the wording you need while it’s available.",
+        }
       ]
     }
   ],

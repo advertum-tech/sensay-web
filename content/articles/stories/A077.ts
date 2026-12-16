@@ -4,6 +4,7 @@ export const story077: StorySource = {
   id: "A077",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Mac budget",
   headline: [
     "Free dictation for",
@@ -12,38 +13,33 @@ export const story077: StorySource = {
   summary: "Start with Apple Dictation for short notes on a Mac. For local transcription with an included Whisper model, try Superwhisper Free on a supported Mac. If you like Wispr Flow, compare your full week of notes with the allowance shown after the trial.",
   cover: {
     type: "comparison",
-    title: "What survives the trial?",
-    criterion: "Check",
+    title: "A week of 42 notes on a Mac",
+    criterion: "Option",
     options: [
       {
-        label: "Apple Dictation"
+        label: "How to make a note"
       },
       {
-        label: "Superwhisper Free"
+        label: "Next week"
       }
     ],
     rows: [
+      { label: "Apple Dictation", values: ["Use your Mac shortcut in Notes.", "Restart after 30 seconds of silence."] },
       {
-        label: "Short note",
-        values: [
-          "Start in Notes with the Mac shortcut.",
-          "Use an included local Whisper model in Notes."
-        ]
+        label: "Superwhisper Free",
+        values: ["Select an included local Whisper model.", "Check which models remain after a trial."],
       },
       {
-        label: "Limit to check",
-        values: [
-          "Silence ends a take after 30 seconds.",
-          "Check model access after any Pro trial."
-        ]
+        label: "Wispr Flow Free",
+        values: ["Hold the recording shortcut, speak and release.", "Check your allowance against 2,100 words plus retries."],
       },
       {
-        label: "Keep a copy",
+        label: "Sensay beta",
         values: [
-          "Copy from Notes to a text file.",
-          "Check insertion in Notes, then copy from there."
-        ]
-      }
+          "Hold to record on macOS 13+.",
+          "Hosted mode needs internet. Free during beta.",
+        ],
+      },
     ]
   },
   lead: "An idea occurs to you at the kitchen table, between two calls and on the way out of the office. By Friday you’ve made dozens of notes, each too short to feel like much.",
@@ -57,13 +53,13 @@ export const story077: StorySource = {
           intro: "On December 15, 2026,",
           link: "https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment",
           label: "Wispr Flow Free",
-          outro: " applied an account-dependent weekly word limit. Check the meter after the trial ends. An allowance of exactly 2,100 would leave no room for an extra 50-word note. Don’t turn a word allowance into minutes without your own speaking sample."
+          outro: " had a weekly allowance. After the trial, sign in on your Mac and look for your plan and weekly usage in Settings. Exactly 2,100 available words would leave no room for an extra 50-word note. Your own speaking sample gives a better estimate than a fixed conversion from minutes."
         }
       ]
     },
     {
-      label: "Two routes",
-      title: "Keep the text in an app you control",
+      label: "In Notes",
+      title: "Try the same note in a second app",
       body: [
         {
           intro: "In Notes, put the cursor on a blank line. Use the shortcut shown under System Settings → Keyboard → Dictation. Say “Ask about the upstairs rehearsal room.” Press Escape.",
@@ -82,6 +78,12 @@ export const story077: StorySource = {
           link: "https://superwhisper.com/students",
           label: "The free plan",
           outro: " covers basic Whisper dictation. Don’t build your free routine around paid AI processing or importing recordings."
+        },
+        {
+          intro: "If you’d rather release a key to end each note, try",
+          link: "https://www.sensay.app/facts",
+          label: "Sensay on a compatible Mac",
+          outro: ". Use macOS 13 or later on Intel or Apple silicon and stay online for hosted recognition. The private beta requires no card. Recheck access after the beta before relying on it for regular notes.",
         }
       ]
     },

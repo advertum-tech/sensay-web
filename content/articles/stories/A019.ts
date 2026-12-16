@@ -4,7 +4,7 @@ export const docsVoice: StorySource = {
   id: "A019",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-15T16:23:33Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Google Docs",
   headline: ["Voice typing", "in Google Docs"],
   summary: "In an editable Google Doc, choose Tools → Voice typing, pick your language and click the microphone. Click it again to stop. If you also write in other apps, try your computer’s built-in dictation in both places before installing another tool.",
@@ -38,6 +38,12 @@ export const docsVoice: StorySource = {
         { intro: "On a Windows 11 PC with a working mic, internet access and permission to use online recognition, try", link: "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc", label: "Windows voice typing", outro: ". With the Docs microphone off, select English as your input language. Win + Space switches between installed input languages." },
         "Put the cursor on a fresh line in Docs. Press Win + H, wait for Listening, say the two sentences and click the Windows mic to stop. Repeat in an empty Slack draft to yourself. Check that you can edit “eight” in both places. Leave the message unsent.",
         { intro: "On another system, repeat the two-field test with an approved tool. On a Mac with", link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac", label: "Apple Dictation", outro: " enabled, use the shortcut shown in System Settings → Keyboard → Dictation. Press Escape to finish. If Voice Control is on, use its Dictation mode instead." },
+        {
+          intro: "On Linux, choose a",
+          storyId: "A008",
+          label: "dictation client for your desktop session",
+          outro: ". With the Docs mic off, try the opening time in Docs and the name tag instruction in an unsent Slack draft. A transcript you had to paste counts as manual transfer.",
+        },
       ],
     },
     {

@@ -70,7 +70,7 @@
     "title": "Voice Typing on Linux: Desktop Dictation Options",
     "edition": "balanced",
     "figures": [
-      "mind-map"
+      "comparison"
     ]
   },
   {
@@ -306,7 +306,7 @@
   {
     "id": "A034",
     "slug": "wispr-flow-alternatives",
-    "title": "Wispr Flow Alternatives: How to Choose a Dictation App",
+    "title": "Wispr Flow Alternatives for Windows x64 and Linux ARM64",
     "edition": "balanced",
     "figures": [
       "comparison",
@@ -319,13 +319,13 @@
     "title": "Wispr Flow Alternatives for Linux",
     "edition": "balanced",
     "figures": [
-      "mind-map"
+      "comparison"
     ]
   },
   {
     "id": "A036",
     "slug": "superwhisper-alternatives",
-    "title": "Superwhisper Alternatives for Desktop Dictation",
+    "title": "Superwhisper Alternatives for Windows 11 Dictation",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -337,7 +337,7 @@
     "title": "Free Dictation Software: Free Plans, Trials, and Betas",
     "edition": "balanced",
     "figures": [
-      "mind-map"
+      "comparison"
     ]
   },
   {
@@ -346,7 +346,7 @@
     "title": "Cross-Platform Dictation Apps for Mac, Windows, and Linux",
     "edition": "balanced",
     "figures": [
-      "mind-map"
+      "comparison"
     ]
   },
   {
@@ -435,7 +435,7 @@
   {
     "id": "A048",
     "slug": "whisper-vs-parakeet-dictation",
-    "title": "Whisper vs. Parakeet for Dictation: What to Compare",
+    "title": "Whisper vs. Parakeet for Spanish Dictation With Names and Cues",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -490,10 +490,10 @@
   {
     "id": "A054",
     "slug": "dragon-naturally-speaking-alternative",
-    "title": "Dragon NaturallySpeaking Alternatives for Dictation, Vocabulary and Voice Control",
+    "title": "Dragon Alternatives for Dictation and Voice Control on Mac and Windows",
     "edition": "balanced",
     "figures": [
-      "decision-tree"
+      "comparison"
     ]
   },
   {
@@ -661,7 +661,7 @@
   {
     "id": "A073",
     "slug": "best-dictation-software-for-mac",
-    "title": "Best Dictation Software for Mac for Long Writing Sessions",
+    "title": "Apple Dictation vs. Sensay on Mac When You Pause to Read",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -851,7 +851,7 @@
   {
     "id": "A094",
     "slug": "best-dictation-software-for-windows",
-    "title": "Best Dictation Software for Windows for Work Across Apps",
+    "title": "Windows 11 Dictation Across Apps With Win + H and Sensay",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -1828,7 +1828,7 @@
   {
     "id": "A202",
     "slug": "best-dictation-software-for-writers",
-    "title": "Best Dictation Software for Writers Drafting Long Chapters",
+    "title": "Mac Dictation for Writers Who Need Consistent Character Names",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -3058,7 +3058,8 @@
     "edition": "editorial",
     "figures": [
       "architecture",
-      "mind-map"
+      "mind-map",
+      "comparison"
     ]
   },
   {
@@ -3164,7 +3165,7 @@
   {
     "id": "A350",
     "slug": "delete-a-dictation-recording-before-sending-a-support-request",
-    "title": "Delete a Dictation Recording Before Sending a Support Request",
+    "title": "How to Keep Private Audio Out of a Dictation Support Request",
     "edition": "balanced",
     "figures": [
       "flowchart"
@@ -3239,7 +3240,8 @@
     "title": "How to Test Dictation Accuracy With Your Own Writing",
     "edition": "editorial",
     "figures": [
-      "flowchart"
+      "flowchart",
+      "comparison"
     ]
   },
   {
@@ -3330,7 +3332,8 @@
     "title": "How to Compare Dictation Apps Across Three Operating Systems",
     "edition": "balanced",
     "figures": [
-      "flowchart"
+      "flowchart",
+      "comparison"
     ]
   },
   {

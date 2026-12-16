@@ -15,11 +15,11 @@ const ITEMS: Item[] = [
   },
   {
     q: "Is my voice recorded or stored?",
-    a: "No. Audio is processed in real time and never stored. Only the resulting text is handled.",
+    a: "Sensay records your voice and sends the audio to the selected speech service. On Mac, completed recordings are eligible for local cleanup after seven days. Failed attempts can stay available for a retry. If you report a mistake from History, Sensay receives the recording and text even in Local mode.",
   },
   {
     q: "Does it work offline?",
-    a: "Core transcription requires an internet connection. Offline mode for basic dictation is on our roadmap.",
+    a: "Hosted recognition needs internet access. On Mac and Linux, you can configure a speech server under Local. Your computer must be able to reach it, even when it runs on your own network.",
   },
   {
     q: "Which apps does it work with?",

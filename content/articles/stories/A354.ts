@@ -4,9 +4,10 @@ export const desktop: StorySource = {
   id: "A354",
   status: "published",
   publishedAt: "2026-12-14T17:16:10Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "How dictation works",
   headline: ["Does desktop dictation", "need the internet?"],
-  summary: "Sensay Whisper and Sensay Parakeet need internet access. With Local, your computer needs a connection to the speech server you’ve set up.",
+  summary: "Sensay Whisper and Sensay Parakeet need internet access. On Mac and Linux, Local needs a reachable speech server. A server on your office network may work during an internet outage and still be unreachable from a train.",
   cover: {
     type: "architecture", title: "Where your words go with hosted recognition",
     from: { icon: "desktop", label: "Your desktop", detail: "Records your voice and inserts the text." },
@@ -28,9 +29,20 @@ export const desktop: StorySource = {
       label: "The service",
       title: "Where does your speech model run?",
       body: [
-        "In Sensay on macOS and Linux, open Settings and look under Speech service.",
+        {
+          intro: "In Sensay for",
+          link: "https://www.sensay.app/facts",
+          label: "macOS and Linux",
+          outro: ", open Settings and look under Speech service. Check which service is selected before you record.",
+        },
         "Sensay Whisper and Sensay Parakeet both send recordings to the Sensay service. Switching between them changes the model. You still need internet access, whether it comes through Wi-Fi, a cable or a phone hotspot.",
         "Local points to a speech server at an address you supply. Selecting it doesn’t install a model. If the server lives on a machine in your office, you may be able to reach it at your desk even when the office loses internet access. On the train, that same machine could be out of reach.",
+        {
+          intro: "If you run your own service on a Mac, check the",
+          storyId: "A049",
+          label: "server address in Sensay",
+          outro: ". The address tells you which machine gets the first request. Check whether it can finish the job without calling another service.",
+        },
         "If you run the speech server on the laptop itself and its model is ready, recognition can happen on that laptop. There’s still a question worth settling before you travel.",
         { quote: "Can this laptop finish the sentence on its own?" },
       ],

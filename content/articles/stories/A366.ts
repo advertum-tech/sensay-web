@@ -4,12 +4,13 @@ export const story366: StorySource = {
   id: "A366",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Choosing a tool",
   headline: [
     "When is a dictation app",
     "worth installing?"
   ],
-  summary: "Consider a dedicated app when a recurring task still takes extra work with built-in dictation and an approved alternative removes that step. Keep the built-in tool if a small change to your routine solves the problem.",
+  summary: "Keep built-in dictation if it puts each note in the right field. If switching the microphone on and off slows you down, try a held shortcut. For work without a connection, test a local model first.",
   cover: {
     type: "decision-tree",
     title: "Is a new tool worth a trial?",
@@ -48,9 +49,15 @@ export const story366: StorySource = {
           intro: "Suppose the problem is moving between the microphone control and the records. On a compatible computer with approval, try",
           link: "https://www.sensay.app/facts",
           label: "Sensay’s recording shortcut",
-          outro: ". Hold to dictate and release while the right field has focus. Check permissions first and use a reachable speech service."
+          outro: ". Hold to dictate and release over the damage field. Check permissions and stay connected for hosted recognition.",
         },
-        "Repeat the same three cases. A tool that eliminates a transfer but adds a correction to every entry may save little. For an essential one-off task you cannot complete at all, judge the alternative by whether it makes that task possible."
+        "Repeat the same three cases. A tool that eliminates a transfer but adds a correction to every entry may save little. For an essential one-off task you cannot complete at all, judge the alternative by whether it makes that task possible.",
+        {
+          intro: "If the problem is a dead zone in the bike shed, compare",
+          storyId: "A355",
+          label: "tools that run offline",
+          outro: ". Download a model in Handy before your shift. Try “missing bell” without a connection in a local note. If the inventory system itself needs internet, a new dictation app won’t make the record available.",
+        },
       ]
     }
   ],
@@ -61,6 +68,6 @@ export const story366: StorySource = {
   ],
   related: [
     "A002",
-    "A003"
+    "A328"
   ]
 };

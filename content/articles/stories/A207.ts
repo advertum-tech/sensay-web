@@ -4,6 +4,7 @@ export const story207: StorySource = {
   id: "A207",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Student writing",
   headline: [
     "Speech to text for notes",
@@ -83,6 +84,18 @@ export const story207: StorySource = {
           link: "https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment",
           label: "the allowance on Flow Free",
           outro: ", which varies by account. Plan terms checked December 15, 2026."
+        },
+        {
+          intro: "If you study on a train without Wi-Fi,",
+          link: "https://handy.computer/docs",
+          label: "download a Handy model",
+          outro: " before you leave. Use plain local transcription in a note saved on the laptop. Dictate your own recap and check that you can reopen it offline.",
+        },
+        {
+          intro: "If your notes live in one app and your essay in a browser, compare",
+          storyId: "A377",
+          label: "desktop dictation shortcuts",
+          outro: " while connected. Try one sentence in each window before deciding. A recap in your own words is a different task from recording a lecture.",
         },
         "Stay in Docs if the notes and introduction already belong together. An app that follows the cursor earns its place when it saves you transferring drafts and keeps the term intact in both places."
       ]

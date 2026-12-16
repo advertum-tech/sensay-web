@@ -4,12 +4,13 @@ export const story340: StorySource = {
   id: "A340",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Saved dictations",
   headline: [
     "Does dictation history mean",
     "the audio is still there?"
   ],
-  summary: "A history entry can keep the words after the recording is gone. Check the app’s audio cleanup rules separately from its text history, and look for exceptions for unfinished takes. A local deletion tells you nothing about copies held by another service.",
+  summary: "In Sensay for Mac 0.3.1, the words can outlast the recording. Local cleanup can remove audio from completed entries older than seven days. Failed attempts can keep their audio for a retry.",
   cover: {
     type: "comparison",
     title: "Sensay for Mac 0.3.1 after a completed take",
@@ -61,7 +62,13 @@ export const story340: StorySource = {
       title: "Check without sending anything",
       body: [
         "Hover over a completed entry. “Transcribe again” means the row still points to a recording. The file itself could be missing. There’s no playback button on this row. Choosing a retry can send available audio to the selected speech service. If you only need the words, choose “Copy the text.”",
-        "“Delete, with the recording” acts immediately in this version. Use it only if you intend to lose the row and its recording. The row disappearing doesn’t verify file removal or erase a line you pasted into a script."
+        "“Delete, with the recording” acts immediately in this version. Use it only if you intend to lose the row and its recording. The row disappearing doesn’t verify file removal or erase a line you pasted into a script.",
+        {
+          intro: "If you used",
+          storyId: "A343",
+          label: "Report a mistake in the text",
+          outro: ", the report included the recording. Cleaning up the Mac’s copy does not delete a submitted report. The seven-day rule says nothing about how long a server keeps its copy.",
+        }
       ]
     }
   ],

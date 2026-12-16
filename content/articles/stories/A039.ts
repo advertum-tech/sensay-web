@@ -4,13 +4,13 @@ export const story039: StorySource = {
   id: "A039",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-15T16:22:09Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Mac alternatives",
   headline: [
     "When to replace",
     "Mac Dictation"
   ],
-  summary: "Apple Dictation starts with your Mac’s Dictation shortcut and stops with Escape. Wispr Flow’s push-to-talk mode records while you hold a key. Try the same description in both and check where it ends.",
+  summary: "On Mac, press Escape to end Apple Dictation. In Wispr Flow’s push-to-talk mode or Sensay, release the shortcut. If you often turn to speak to someone else mid-task, try the same cutoff with all three.",
   cover: {
     type: "decision-tree",
     title: "Is Apple Dictation enough on this Mac?",
@@ -31,10 +31,22 @@ export const story039: StorySource = {
       title: "Where does the description end?",
       body: [
         {
+          intro: "Check the computer first.",
+          link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements",
+          label: "Wispr’s device guide",
+          outro: " lists macOS 12 or later on Intel and Apple silicon. Sensay supports those processors from macOS 13. Plan on a connection for Flow and for Sensay’s hosted recognition. Sensay is free during private beta."
+        },
+        {
+          intro: "If a week of catalog work could exceed your",
+          link: "https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment",
+          label: "Flow Free allowance",
+          outro: ", check the counter before starting a batch. For one print, pay attention to the instant the recording ends.",
+        },
+        {
           intro: "With",
           link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",
           label: "Apple Dictation",
-          outro: " already enabled, place the cursor in a private test record. Use the shortcut shown in Keyboard settings. Say the description, press Escape and check that dictation has ended before speaking again. If Voice Control is on, it handles dictation separately."
+          outro: " already enabled, place the cursor in a private test record. Use the shortcut shown in Keyboard settings. Say the description, press Escape and check that dictation has ended before speaking again. If Voice Control is on, it handles dictation separately.",
         },
         "Try a harmless second sentence, “Which year?” Check whether you got just the description. If this felt natural, keep the built-in option."
       ]

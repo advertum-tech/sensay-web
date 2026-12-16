@@ -4,44 +4,45 @@ export const story377: StorySource = {
   id: "A377",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Desktop writing",
   headline: [
     "Choosing speech to text",
     "for desktop writing"
   ],
-  summary: "For a Windows 11 desk, try Win + H first. Choose Handy if recognition needs to run locally, or try Sensay if you want to hold one shortcut across supported Mac, Windows and Linux desktops. Test both a reply and a document before you move your work.",
+  summary: "On Windows 11, try Win + H for occasional online dictation. Choose Handy for on-device recognition or Sensay for a held shortcut with hosted recognition on Mac, Windows x64 or Linux.",
   cover: {
     type: "comparison",
-    title: "Two apps, three candidates",
-    criterion: "Check",
+    title: "Three ways to write a reply",
+    criterion: "Tool",
     options: [
       {
-        label: "Built in on Windows 11"
+        label: "How to start"
       },
       {
-        label: "Handy and Sensay, separately"
+        label: "What to check"
       }
     ],
     rows: [
       {
-        label: "Setup",
+        label: "Win + H",
         values: [
-          "Win + H with internet access.",
-          "Handy needs a model. Sensay’s hosted mode needs a connection."
+          "Built into Windows 11. Press Win + H.",
+          "Needs internet."
         ]
       },
       {
-        label: "Email",
+        label: "Handy",
         values: [
-          "Log edits, pastes and placement in the reply.",
-          "Log edits, pastes and placement in each reply."
+          "Free on Mac, Windows and Linux. Use its shortcut.",
+          "Local model needs disk space and processing power."
         ]
       },
       {
-        label: "Document",
+        label: "Sensay",
         values: [
-          "Log edits, pastes and placement below the heading.",
-          "Repeat the three checks for each tool below the heading."
+          "Mac, Windows x64 and Linux. Hold to speak, release to insert.",
+          "Hosted mode needs internet. Free during beta."
         ]
       }
     ]
@@ -68,7 +69,7 @@ export const story377: StorySource = {
           intro: "For",
           link: "https://www.sensay.app/facts",
           label: "Sensay",
-          outro: ", check your machine first. The desktop builds cover macOS 13 or later, x64 Windows 10 and 11, and x86_64 or ARM64 Linux. In hosted mode you send audio over the network. Hold your recording key and release it when the sentence ends."
+          outro: ", check your machine first. The desktop builds cover macOS 13 or later, x64 Windows 10 and 11, and x86_64 or ARM64 Linux. In hosted mode you send audio over the network. Hold your recording key and release it when the sentence ends. Sensay is free during the private beta."
         }
       ]
     },

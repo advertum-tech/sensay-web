@@ -4,10 +4,11 @@ export const story036: StorySource = {
   id: "A036",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Desktop comparisons",
   headline: [
-    "What could replace",
-    "Superwhisper?"
+    "Superwhisper alternatives",
+    "on Windows"
   ],
   summary: "For plain text on Windows 11, try Windows voice typing. For local speech recognition, compare Handy with the local models in Superwhisper. If you rely on a mode that rewrites speech, test the final wording separately before switching.",
   cover: {
@@ -58,6 +59,12 @@ export const story036: StorySource = {
           label: "Superwhisper for Windows",
           outro: " describes local recognition options, a custom vocabulary and modes that format text for different apps. List the part you actually use. A microphone shortcut alone tells you very little about the resulting draft."
         },
+        {
+          intro: "If the main question is how to start and stop a note, compare",
+          storyId: "A040",
+          label: "Windows voice typing and held shortcuts",
+          outro: ". For a note that has to stay on this PC, check where both recognition and any rewrite run. A local speech model only answers the first question.",
+        },
         "For a short internal note on Windows 11, place the cursor in a blank document, press Win + H and wait for Listening. Say the suggestion and stop with the microphone button. This test needs a working mic and permission to use online recognition."
       ]
     },
@@ -88,7 +95,7 @@ export const story036: StorySource = {
     "Read the two drafts as the customer. Could either be mistaken for an unconditional offer? Keep it out of the outbox until the wording is clear."
   ],
   related: [
-    "A040",
+    "A355",
     "A360"
   ]
 };

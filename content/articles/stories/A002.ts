@@ -4,6 +4,7 @@ export const story002: StorySource = {
   id: "A002",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Desktop text entry",
   headline: [
     "System-wide dictation",
@@ -16,7 +17,7 @@ export const story002: StorySource = {
     criterion: "Check",
     options: [
       {
-        label: "A separate dictation pad"
+        label: "Draft and transfer"
       },
       {
         label: "Direct entry"
@@ -26,8 +27,8 @@ export const story002: StorySource = {
       {
         label: "Start",
         values: [
-          "Record in the pad.",
-          "Click inside the destination and start dictating."
+          "Use Tools → Voice typing in Google Docs.",
+          "Click the target. Try Win + H on Windows 11 or hold your Sensay shortcut."
         ]
       },
       {
@@ -65,7 +66,13 @@ export const story002: StorySource = {
       title: "Try the cells you would actually fill",
       body: [
         "In a spare sheet, double-click an empty text cell so you can see the insertion point. Dictate “The top hinge is loose.” In an unsaved ticket description try “The bottom hinge is loose.” Wait for each result before moving on.",
-        "Does the ticket have a separate Part field that only lets you choose from a list? Select an existing part there. A dictation tool can’t turn a fixed menu into a free-text box."
+        "Does the ticket have a separate Part field that only lets you choose from a list? Select an existing part there. A dictation tool can’t turn a fixed menu into a free-text box.",
+        {
+          intro: "If direct entry works in the ticket but fails in the sheet, dictate the top hinge line in a private",
+          storyId: "A019",
+          label: "Google document",
+          outro: ". Stop its microphone, copy the sentence and paste it into the editable cell. Leave the ticket unsent and check that each hinge stayed in its own field.",
+        }
       ]
     },
     {

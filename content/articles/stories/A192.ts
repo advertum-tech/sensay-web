@@ -4,44 +4,45 @@ export const story192: StorySource = {
   id: "A192",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Microsoft Word",
   headline: [
     "Which dictation tool",
     "works best in Word?"
   ],
-  summary: "Start with Word Dictate if you have Microsoft 365 and edit mainly in Word. On Windows 11, try Win + H for occasional entries across programs or Sensay on x64 for a hold-to-speak shortcut. Choose on the strength of the saved document, including its comments.",
+  summary: "For Word with an eligible Microsoft 365 account, start with Home → Dictate. On Windows 11, try Win + H without installing software or Sensay on x64 for hold-to-talk input across apps.",
   cover: {
     type: "comparison",
-    title: "One Word file, three checks",
-    criterion: "Check",
+    title: "Dictating in Word on Windows 11",
+    criterion: "Tool",
     options: [
       {
-        label: "Word Dictate"
+        label: "Requirements"
       },
       {
-        label: "Win + H or Sensay"
+        label: "Start and stop"
       }
     ],
     rows: [
       {
-        label: "Paragraph",
+        label: "Word Dictate",
         values: [
-          "Start from Home in the body.",
-          "Click the body before starting the shortcut."
+          "Eligible Microsoft 365 plan and internet.",
+          "Home → Dictate. Click the mic to stop."
         ]
       },
       {
-        label: "Replacement",
+        label: "Win + H",
         values: [
-          "Select “east” and try “west”.",
-          "Try the same selection in a fresh copy."
+          "Online speech enabled. No Dictate subscription.",
+          "Press Win + H. Click the mic to stop."
         ]
       },
       {
-        label: "Comment",
+        label: "Sensay",
         values: [
-          "Try the comment editor. Check where the words land.",
-          "Focus the comment box first. Verify the anchor after posting."
+          "x64 install. Internet for hosted mode.",
+          "Hold the shortcut to speak. Release to insert."
         ]
       }
     ]
@@ -54,7 +55,7 @@ export const story192: StorySource = {
       body: [
         {
           intro: "Use an editable DOCX on Windows 11. In the subscription edition of Word, sign in and look under",
-          link: "https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web",
+          link: "https://support.microsoft.com/en-gb/word/dictate-your-documents-in-word",
           label: "Home → Dictate",
           outro: ". Word needs a working internet connection. If you have perpetual Word 2019, skip this candidate. A missing Dictate button needn’t end the exercise."
         },
@@ -62,7 +63,7 @@ export const story192: StorySource = {
           intro: "Click the text and press",
           link: "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
           label: "Windows key + H",
-          outro: " for online voice typing. Click the microphone to stop. "
+          outro: ". Click the microphone to stop."
         },
         {
           intro: "If you want one held key across apps, try",
@@ -76,6 +77,7 @@ export const story192: StorySource = {
       label: "Three copies",
       title: "Change one direction in each file",
       body: [
+        "These are acceptance checks for your Word build. Paragraph insertion, selection replacement and comment placement are untested here for all three tools. Write down your Word version and mark each check separately. A working paragraph tells you very little about a comment box.",
         "Make a private test document for each available tool. Dictate “The east gate opens at six.” Stop, select just “east” and say “west” in a new take. A clean replacement leaves one gate and one direction. If both directions survive, undo and type the replacement. Count that as a manual edit.",
         "Select “west gate”, choose Review → New Comment and click inside the comment box. Try “Please confirm with security.” Stop recording before you post the test comment. If dictation is unavailable there, type it manually or paste from a note. Record the extra step."
       ]

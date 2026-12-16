@@ -4,44 +4,45 @@ export const story355: StorySource = {
   id: "A355",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Offline check",
   headline: [
     "Which speech tools work",
     "without a connection?"
   ],
-  summary: "Handy with a downloaded model and whisper.cpp with local model files can recognize speech on the computer. Test the job you need while disconnected, including a fresh launch. A server on your home network can disappear the moment you leave home.",
+  summary: "For offline typing, try Handy with a downloaded model. For an audio file, try whisper.cpp. Sensay’s Local option on Mac and Linux needs a reachable speech server that you configure.",
   cover: {
     type: "comparison",
-    title: "What needs to be on the laptop?",
-    criterion: "Check",
+    title: "What happens when the connection drops?",
+    criterion: "Task",
     options: [
       {
-        label: "Handy"
+        label: "No public internet"
       },
       {
-        label: "whisper.cpp CLI"
+        label: "No network at all"
       }
     ],
     rows: [
       {
-        label: "Prepare",
+        label: "Type with Handy",
         values: [
-          "Install the app and a local model.",
-          "Install the executable and save the model file."
+          "Use a downloaded model and plain transcription.",
+          "Test a new phrase in a local editor."
         ]
       },
       {
-        label: "Restart offline",
+        label: "Transcribe a file with whisper.cpp",
         values: [
-          "Reopen and check the same model is selected.",
-          "Run a new process with the saved model path."
+          "Use the saved recording and model.",
+          "Read the new output file. Paste the words yourself."
         ]
       },
       {
-        label: "Finish",
+        label: "Dictate with Sensay Local",
         values: [
-          "Dictate a different number into a local editor and find it there.",
-          "Write to a fresh output name and open the new file. No cursor insertion."
+          "Mac or Linux can still reach a server on the same LAN.",
+          "Try a server running on the laptop itself. Check for any upstream dependency."
         ]
       }
     ]
@@ -87,6 +88,12 @@ export const story355: StorySource = {
           link: "https://www.sensay.app/facts",
           label: "Sensay’s Local setting",
           outro: " on Mac and Linux can point to a compatible service. Check where that service runs. A server on another computer still needs a route to it. Hosted recognition needs a connection. Neither label by itself proves the whole workflow works on a train."
+        },
+        {
+          intro: "To configure a service in the Mac client, use the",
+          storyId: "A049",
+          label: "self-hosted dictation setup",
+          outro: ". A server on your home Wi-Fi won’t travel with you. Try one new station name with external internet disconnected and another with the laptop off the local network too.",
         }
       ]
     }

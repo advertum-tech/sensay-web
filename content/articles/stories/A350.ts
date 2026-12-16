@@ -4,6 +4,7 @@ export const story350: StorySource = {
   id: "A350",
   status: "published",
   publishedAt: "2026-12-15T18:47:57Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Support requests",
   headline: [
     "Keep the original recording",

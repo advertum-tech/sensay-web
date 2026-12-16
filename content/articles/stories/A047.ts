@@ -4,6 +4,7 @@ export const story047: StorySource = {
   id: "A047",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Choosing a recognizer",
   headline: [
     "What to ask before choosing",
@@ -50,6 +51,12 @@ export const story047: StorySource = {
           link: "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3",
           label: "v3 model card",
           outro: " lists 25 languages, including Spanish. That makes v3 worth investigating. The app might still restrict input to English or use a different revision. Ask which version actually serves this mode and whether it accepts Spanish."
+        },
+        {
+          intro: "In Sensay for Mac 0.3.1, Settings → Speech service shows “Sensay Parakeet.” That identifies a service. It doesn’t tell you the model revision or which languages the service accepts. For a Spanish comparison, see how",
+          storyId: "A048",
+          label: "Whisper and Parakeet handled names",
+          outro: " in the same three recordings.",
         }
       ]
     },

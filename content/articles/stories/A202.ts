@@ -4,10 +4,11 @@ export const story202: StorySource = {
   id: "A202",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Writing fiction",
   headline: [
-    "Dictation software",
-    "for long chapters"
+    "Dictating character names",
+    "on a Mac"
   ],
   summary: "For a novel on Mac, try Apple Dictation as a baseline. If recurring names drive most of your corrections, compare it with Wispr Flow’s personal dictionary. Judge by the repairs left in a later scene after a break.",
   cover: {
@@ -26,8 +27,8 @@ export const story202: StorySource = {
       {
         label: "First scene",
         values: [
-          "Check the name as dictated.",
-          "Add the name to Dictionary before speaking."
+          "Dictate both names and count repairs.",
+          "Time the Maro entry in Dictionary, then dictate both names."
         ]
       },
       {
@@ -40,8 +41,8 @@ export const story202: StorySource = {
       {
         label: "Next scene",
         values: [
-          "Restart after a long pause. Repeat the name.",
-          "Begin a new take. Check the spelling again."
+          "Count repairs to Maro and Marrow again.",
+          "Check whether the saved spelling helps the captain or changes the ship."
         ]
       }
     ]
@@ -81,7 +82,13 @@ export const story202: StorySource = {
       title: "Count the chapter repairs",
       body: [
         "Mark each wrong name, speaker break and missing quotation mark. Count the initial dictionary setup separately. If a new entry costs three actions and saves one action per chapter, it draws even after three chapters. If it makes the ship’s name wrong too, subtract those repairs from the savings.",
-        "Stay with the built-in tool if most work is punctuation you prefer to type anyway. Try a dictionary when the net saving continues in new scenes."
+        "Stay with the built-in tool if most work is punctuation you prefer to type anyway. Try a dictionary when the net saving continues in new scenes.",
+        {
+          intro: "If you lose the next sentence while looking up a character, try the",
+          storyId: "A073",
+          label: "long-pause test on Mac",
+          outro: ". Count restarts separately from spelling repairs.",
+        }
       ]
     }
   ],
@@ -91,7 +98,7 @@ export const story202: StorySource = {
     "Read the whole line around each match. Does the spelling fit the captain or the ship?"
   ],
   related: [
-    "A073",
+    "A039",
     "A203"
   ]
 };

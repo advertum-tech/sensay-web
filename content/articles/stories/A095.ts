@@ -4,46 +4,42 @@ export const story095: StorySource = {
   id: "A095",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Windows budget",
   headline: [
     "Free dictation on Windows",
     "after the trial"
   ],
-  summary: "On Windows 11, use Win + H for occasional online dictation or Handy with a local model for offline work. Wispr Flow Free is another option if your account’s weekly allowance covers your busiest days.",
+  summary: "For free online dictation on Windows 11, press Win + H. For offline use, install Handy and download a model first. Sensay is also free during its private beta on supported Windows PCs.",
   cover: {
     type: "comparison",
-    title: "A five-day writing budget",
-    criterion: "Check",
+    title: "Can you finish a 2,400-word week?",
+    criterion: "Option",
     options: [
       {
-        label: "Win + H or Handy"
+        label: "Before Monday"
       },
       {
-        label: "Wispr Flow Free"
+        label: "What could interrupt Friday"
       }
     ],
     rows: [
+      { label: "Win + H", values: ["Use Windows 11 online voice typing. No separate app.", "No internet at the desk."] },
       {
-        label: "Start",
-        values: [
-          "Windows setting or local model download.",
-          "Sign in and check the Free plan."
-        ]
+        label: "Handy",
+        values: ["Install the app and download a local model for free.", "A missing model or a PC that can’t run it."],
       },
       {
-        label: "Week",
-        values: [
-          "No word pack to buy for either route.",
-          "Check 2,400 words against slowdown and stop thresholds."
-        ]
+        label: "Flow Free",
+        values: ["Compare 2,400 words with your current allowance.", "A second take can push you over the weekly limit."],
       },
       {
-        label: "Two windows",
+        label: "Sensay beta",
         values: [
-          "Check the cursor in each app.",
-          "Check both fields while still under the limit."
-        ]
-      }
+          "Install on Windows x64. No card during beta.",
+          "Hosted mode needs internet. Check the beta terms before counting on future weeks.",
+        ],
+      },
     ]
   },
   lead: "A quiet Monday is a poor time to judge a free plan. Suppose you answer customer questions all week and write one long stock report on Friday.",
@@ -69,8 +65,8 @@ export const story095: StorySource = {
       ]
     },
     {
-      label: "Two alternatives",
-      title: "Choose what can run every Friday",
+      label: "Windows options",
+      title: "What can you use if the meter runs out?",
       body: [
         {
           intro: "For",
@@ -83,6 +79,12 @@ export const story095: StorySource = {
           link: "https://github.com/cjpais/Handy",
           label: "Handy",
           outro: " is free and open source. Install it and download a local model while connected. Basic local transcription needs no hosted transcription account. Make sure your computer can run the model comfortably before you rely on it."
+        },
+        {
+          intro: "A separate option while the beta lasts is",
+          link: "https://www.sensay.app/facts",
+          label: "Sensay for Windows x64",
+          outro: ". As of December 16, 2026, the private beta is free without a payment card. Hold your shortcut while speaking and release it over the draft. Recheck the terms before making it your long-term fallback.",
         }
       ]
     },
@@ -91,7 +93,7 @@ export const story095: StorySource = {
       title: "Move from a reply to the stock report",
       body: [
         "Dictate “Two cartons arrived.” Stop, click the report and dictate “One carton was dented.” Check that the reply contains only the first sentence. If the report requires manual pasting, include that work in your decision.",
-        "If both free options fit, keep Win + H for a managed PC where installation is restricted or Handy if Friday’s report has to work offline."
+        "On a managed PC where installation is restricted, keep Win + H if online speech is allowed. If Friday’s report has to work offline, finish a paragraph with Handy while disconnected before you count on it."
       ]
     }
   ],
@@ -101,7 +103,7 @@ export const story095: StorySource = {
     "Add a second attempt at the longest paragraph. Check whether the free allowance would still get you through Friday."
   ],
   related: [
-    "A007",
+    "A040",
     "A077"
   ]
 };

@@ -4,27 +4,51 @@ export const story054: StorySource = {
   id: "A054",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Replacing Dragon",
   headline: [
-    "Alternatives to Dragon",
-    "by the job you need"
+    "Replacing Dragon",
+    "on Mac or Windows"
   ],
-  summary: "For plain typing, start with Win + H on Windows 11 or Dictation on Mac. For spoken commands, test Windows Voice Access or Mac Voice Control. If you depend on custom vocabulary, check the language and try adding a term before retiring Dragon.",
+  summary: "Dragon Professional 16 requires Windows. On a Mac, try Apple Dictation for plain text or Sensay for a held shortcut across apps. If you rely on spoken commands, test Voice Control and your custom vocabulary before switching.",
+  coverPlacement: "afterFirstChapter",
   cover: {
-    type: "decision-tree",
-    title: "Do you need window control?",
-    question: "Must you switch between apps by voice as well as write?",
-    yes: {
-      label: "Test voice control",
-      detail: "Try Voice Access on Windows 11 or Voice Control on Mac. Check vocabulary separately."
-    },
-    no: {
-      label: "Start with text",
-      detail: "Try built-in dictation. If a name keeps failing, test a custom dictionary."
-    }
+    type: "comparison",
+    title: "Which part of Dragon do you use?",
+    criterion: "Job",
+    options: [{ label: "Mac" }, { label: "Windows 11" }],
+    rows: [
+      {
+        label: "Write in several apps",
+        values: ["Try Apple Dictation or hold a key in Sensay.", "Start with Win + H. Try Sensay on x64 for a held shortcut."],
+      },
+      {
+        label: "Spell a name",
+        values: ["Check Voice Control vocabulary for your language.", "Check Add to vocabulary in Voice Access."],
+      },
+      { label: "Switch windows", values: ["Try the app command in Voice Control.", "Use “Switch to” in Voice Access."] },
+      {
+        label: "Run a macro",
+        values: ["Test each step in the Mac app you depend on.", "Keep the existing workflow until the whole sequence passes."],
+      },
+    ],
   },
   lead: "Imagine you usually say a supplier’s name, switch to a calendar by voice and add a delivery note. A replacement can type the note beautifully and still leave you reaching for a mouse.",
   chapters: [
+    {
+      label: "Dragon on Mac",
+      title: "Can I use Dragon Professional 16 on a Mac?",
+      body: [
+        {
+          intro: "There’s no native macOS version of Dragon Professional 16 in",
+          link: "https://www.nuance.com/products/help/dragon16/dragon-for-pc/enx/dpg-vla/content/ReleaseNotes/DG_relnotes_16.htm#SystemReq",
+          label: "Nuance’s system requirements",
+          outro: ". The desktop list includes Windows 10 and 64-bit Windows 11. Check the exact Dragon edition on your receipt before applying those requirements to an older product.",
+        },
+        "A Windows virtual machine adds a boundary. Can the guest use your microphone, and is the document inside Windows or in a Mac app? Check support for your processor and guest OS with Nuance before buying anything. A phrase entered in a Windows editor only proves it worked inside that session.",
+        "If your job ends in a Mac app, try the note, the supplier’s name and the calendar switch there. For a macro, list every step it performs and see which ones still need a hand.",
+      ],
+    },
     {
       label: "Plain text",
       title: "Get one sentence onto the page",

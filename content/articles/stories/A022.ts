@@ -4,7 +4,7 @@ export const story022: StorySource = {
   id: "A022",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-15T16:22:09Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Word documents",
   headline: [
     "Dictate a paragraph",
@@ -65,6 +65,18 @@ export const story022: StorySource = {
           link: "https://support.microsoft.com/en-gb/office/lifecycle/lc-account/about-office-what-version-of-office-am-i-using",
           label: "the product name",
           outro: " under File → Account → Product Information on Windows or Word → About Word on Mac. A Windows version and a Word edition answer different questions."
+        },
+        {
+          intro: "If your edition should have Dictate but the button is missing,",
+          storyId: "A156",
+          label: "check the account and microphone",
+          outro: " before changing tools.",
+        },
+        {
+          intro: "If you’re deciding which microphone control to use on Windows 11,",
+          storyId: "A192",
+          label: "compare Word Dictate, Win + H and Sensay",
+          outro: ". For a first paragraph, use the steps for your edition below.",
         },
         {
           intro: "Word for Microsoft 365 on Mac. Choose Home → Dictate or press Option + F1. Stop with Word’s microphone control. To try",

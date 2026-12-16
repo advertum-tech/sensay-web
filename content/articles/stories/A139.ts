@@ -4,9 +4,10 @@ export const recovery: StorySource = {
   id: "A139",
   status: "published",
   publishedAt: "2026-12-14T17:16:10Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Troubleshooting",
   headline: ["Dictation worked.", "Where’s the text?"],
-  summary: "Open History and find the entry that matches your missing words. Copy it into a blank note, then check the original draft before pasting it there.",
+  summary: "In Sensay for Mac 0.3.1 or Linux 0.2.1, open History. Copy a finished transcript to a blank note before trying another paste. If the row is still processing, wait. For a failed take, check whether the recording is available for a retry.",
   cover: {
     type: "decision-tree", title: "Can you recover the text?",
     question: "Can you see your words in History?",
@@ -47,7 +48,12 @@ export const recovery: StorySource = {
       body: [
         "“Queued,” “Sending” and “Transcribing” mean there’s still work in progress. Recognition can finish after the 15-second window closes.",
         { intro: "If the row shows a connection error, check", storyId: "A354", label: "which speech service you’re using", outro: " and reconnect if needed." },
-        "For a failed recording, look for “Transcribe again” on the row. If it’s available and the audio is still there, use it. The new result appears in History. Copy it into your draft yourself.",
+        {
+          intro: "For a failed take on Mac, check the selected speech service before you",
+          storyId: "A145",
+          label: "retry the saved recording",
+          outro: ". Use “Transcribe again” only if that destination is appropriate. A successful retry updates the History entry. Copy the text into your draft yourself.",
+        },
         "If there’s no matching row at all, keep the draft open and try the short test below.",
       ],
     },

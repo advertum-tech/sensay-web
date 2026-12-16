@@ -4,19 +4,36 @@ export const flowAlternatives: StorySource = {
   id: "A034",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-15T16:22:09Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Choosing an app",
   headline: ["Wispr Flow alternatives", "for Windows and Linux"],
   summary: "For a Wispr Flow alternative on both Windows x64 and Linux ARM64, consider Sensay if hosted recognition fits your work. For on-device recognition, check Handy’s builds and model requirements on both computers.",
   cover: {
-    type: "comparison", title: "Can one app cover both desks?",
-    criterion: "Checked December 14, 2026",
-    options: [{ label: "Wispr Flow" }, { label: "Sensay" }],
+    type: "comparison", title: "Which app can you install on both computers?",
+    criterion: "App",
+    options: [{ label: "Builds to look for" }, { label: "What recognition needs" }],
     rows: [
-      { label: "Windows", values: ["10 or 11, x64", "10 or 11, x64"] },
-      { label: "Linux", values: ["Docs list x86_64 only. Confirm installer access first.", "x86_64 or ARM64. Check your package format."] },
-      { label: "Dictation", values: ["Hold the shortcut to speak on Windows. Verify Linux separately.", "Hold to speak, release to insert in a supported field. Hosted mode needs internet."] },
-      { label: "Free use", values: ["Weekly dictation allowance on the free plan.", "Free during the private beta."] },
+      {
+        label: "Wispr Flow",
+        values: [
+          "Windows x64. Linux requirements list x86_64 only. Check installer access.",
+          "Use a connection for Flow dictation. Verify access on each machine.",
+        ],
+      },
+      {
+        label: "Handy",
+        values: [
+          "Windows x64 installer and Ubuntu ARM64 DEB.",
+          "Download a local model for each PC. Plain transcription can run offline.",
+        ],
+      },
+      {
+        label: "Sensay",
+        values: [
+          "Windows x64 EXE and Ubuntu ARM64 DEB.",
+          "Hosted mode needs internet. Linux Local needs a reachable speech server.",
+        ],
+      },
     ],
   },
   lead: "There’s a Windows laptop at work and a little Ubuntu machine at home. If you want the same shortcut for writing on both, the smaller computer may decide which app you try first.",
@@ -32,8 +49,8 @@ export const flowAlternatives: StorySource = {
           outro: ". Here the same app has to work at both desks."
         },
         "Take a Windows 11 laptop with an x64 processor and an Ubuntu desktop running ARM64. On Windows, look for System type under Settings → System → About. On Ubuntu, run dpkg --print-architecture in a terminal to see which Debian packages fit. In this example the answer is arm64. An amd64 package is for x86_64.",
-        { intro: "As of December 14, 2026,", link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements", label: "Wispr Flow’s system requirements", outro: " list Windows 10 and 11 on x64 and limit Linux to x86_64. That rules out our ARM64 desktop." },
-        { intro: "What if Ubuntu reports amd64? The", link: "https://wisprflow.ai/downloads", label: "public Flow downloads page", outro: " still offers a vote for Linux support. The requirements page alone doesn’t tell you whether you can get the app. Check for an official Linux installer you can access before counting Flow as an option for both desks." },
+        { intro: "As of December 16, 2026,", link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements", label: "Wispr Flow’s system requirements", outro: " list Windows 10 and 11 on x64 and limit Linux to x86_64. That rules out our ARM64 desktop." },
+        { intro: "What if Ubuntu reports amd64? The", link: "https://wisprflow.ai/get-started", label: "public Flow downloads page", outro: " is the next check. Confirm that you can get an installer for your account and distribution before putting Flow on the shortlist." },
         { figure: {
           type: "decision-tree", title: "Before you try a shortcut",
           question: "Can you get an official build for each OS and processor?",
@@ -46,7 +63,7 @@ export const flowAlternatives: StorySource = {
       label: "The shortlist",
       title: "Where can the audio go?",
       body: [
-        { intro: "If an online service is fine, I’d try Sensay first on this pair. The", link: "https://www.sensay.app/download", label: "Sensay downloads page", outro: " has a Windows x64 installer and an ARM64 DEB for Ubuntu. For other Linux setups, check the RPM and AppImage options as well." },
+        { intro: "If both computers can reach the speech service, try Sensay on this pair. The", link: "https://www.sensay.app/download", label: "Sensay downloads page", outro: " has a Windows x64 installer and an ARM64 DEB for Ubuntu. For other Linux setups, check the RPM and AppImage options as well." },
         { intro: "Sensay’s", link: "https://www.sensay.app/facts", label: "hosted recognition", outro: " sends recorded audio over the network. The Local option on Linux needs a speech server you run. Installing the desktop client alone won’t give you offline recognition on both machines." },
         { intro: "If the recording has to stay on each computer, start with", link: "https://handy.computer/docs", label: "Handy’s setup guide", outro: ". Handy supports Windows and Linux and downloads a model to run on the device." },
         { intro: "For this pair, the", link: "https://handy.computer/download", label: "Handy downloads page", outro: " lists a Windows x64 installer and a Linux ARM package for Ubuntu. Check that the DEB filename ends in _arm64.deb. Allow time for the model download on both computers before you go offline." },

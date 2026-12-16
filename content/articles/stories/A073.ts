@@ -4,10 +4,11 @@ export const story073: StorySource = {
   id: "A073",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Mac writing",
   headline: [
-    "Dictation for a long",
-    "writing session on Mac"
+    "Mac dictation",
+    "with long pauses"
   ],
   summary: "Use Apple Dictation for long stretches of uninterrupted speech on a Mac. It stops after 30 seconds of silence. If you pause often to consult sources, try separate takes with Sensay and check where the next paragraph lands.",
   cover: {
@@ -23,6 +24,13 @@ export const story073: StorySource = {
       }
     ],
     rows: [
+      {
+        label: "Before writing",
+        values: [
+          "Enable Dictation for your language in Keyboard settings.",
+          "macOS 13+, Intel or Apple silicon. Hosted mode needs internet.",
+        ],
+      },
       {
         label: "Pause",
         values: [
@@ -52,7 +60,7 @@ export const story073: StorySource = {
       label: "Your Mac",
       title: "Choose what to put on the desk",
       body: [
-        "Look in About This Mac for the chip and macOS version. In System Settings → Keyboard, turn on Dictation and check its shortcut and language. On Apple silicon, supported configurations let you mix typing and speaking. Stop before typing for a test you can also use on Intel.",
+        "Look in About This Mac for the chip and macOS version. In System Settings → Keyboard, turn on Dictation and check its shortcut and language. On Apple silicon, supported configurations let you mix typing and speaking. Stop before typing for a test you can also use on Intel. If you plan to work offline, check the information for the selected language in Dictation settings before leaving your connection.",
         {
           intro: "",
           link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",

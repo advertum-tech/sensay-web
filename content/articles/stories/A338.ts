@@ -4,12 +4,13 @@ export const story338: StorySource = {
   id: "A338",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-16T18:52:37Z",
   topic: "Audio destinations",
   headline: [
     "Where does a dictation app",
     "send your audio?"
   ],
-  summary: "Check which service will be selected when the app sends your recording. Recognition can run on your device, on a server you point to or at a provider. Follow any forwarding beyond the first address and check retries and reports separately.",
+  summary: "In Sensay for Mac 0.3.1, dictation and retries use the speech service selected when the request goes out. Reporting a mistake sends the saved recording and text to Sensay, even if you chose Local for dictation.",
   cover: {
     type: "architecture",
     title: "One possible route for hosted recognition",
@@ -61,13 +62,49 @@ export const story338: StorySource = {
       label: "One more trip",
       title: "What if you try again?",
       body: [
-        "Suppose you used your own server yesterday and selected a hosted service today. In this Mac version, “Transcribe again” uses the currently selected service. That choice applies when the request leaves the queue. A service change can also redirect recordings still waiting to go out. Check for pending work before switching and skip the retry if the new destination is unsuitable.",
         {
-          intro: "Reporting a mistake is another action with its own destination. See",
-          storyId: "A353",
-          label: "what a self-hosted setup covers",
-          outro: " before you submit anything."
-        }
+          figure: {
+            type: "comparison",
+            title: "Three audio routes in Sensay for Mac 0.3.1",
+            criterion: "Action",
+            options: [{ label: "What triggers it" }, { label: "First recipient" }],
+            rows: [
+              {
+                label: "Dictate",
+                values: [
+                  "Release the recording key. The app checks the service when dispatching the take.",
+                  "Sensay API for hosted modes, or your configured server for Local.",
+                ],
+              },
+              {
+                label: "Transcribe again",
+                values: [
+                  "Retry a saved recording in History. The current service applies when the request goes out.",
+                  "The service selected at dispatch, even if a different one handled the original.",
+                ],
+              },
+              {
+                label: "Report a mistake",
+                values: [
+                  "Clicking the report control submits the saved audio, text and request details immediately.",
+                  "Sensay API, including when recognition is set to Local.",
+                ],
+              },
+            ],
+          },
+        },
+        {
+          intro: "Suppose yesterday’s take used your server and today you chose hosted recognition. Check the queue before you",
+          storyId: "A348",
+          label: "switch services",
+          outro: ". The new destination can apply to a waiting recording as well as a retry. Skip the retry if that destination is unsuitable.",
+        },
+        {
+          intro: "Read",
+          storyId: "A343",
+          label: "what a mistake report sends",
+          outro: " before clicking. On this Mac version the action immediately sends the saved recording and text to the Sensay API, even in Local mode. There’s no preview. An accepted report stores the audio separately from your Mac’s history.",
+        },
       ]
     }
   ],
