@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { GuidePair, WorkshopFeature } from "./BalancedCatalog";
-import { SearchableCatalog } from "./SearchableCatalog";
+import { CatalogPagination } from "./CatalogPagination";
 import { CoverArt } from "./CoverArt";
-import { catalogPath } from "./content";
+import { SearchableCatalog } from "./SearchableCatalog";
 import type { Catalog } from "./catalog";
 import { CatalogSchema } from "./seo";
 import type { Story } from "./stories";
@@ -56,16 +56,10 @@ export function CatalogView({ catalog }: { catalog: Catalog }) {
   return <>
     {ordered.length > 0 && <link rel="alternate" type="text/markdown" href="/blog/index.md" />}
     <CatalogSchema catalog={catalog} />
-    <SearchableCatalog>
+    <SearchableCatalog pageLabel={page > 1 ? `Page ${page} of ${pages}` : undefined}>
       {!ordered.length ? <p>New guides and stories are on their way.</p>
         : page === 1 ? <FrontPage {...catalog} /> : <ReadingList stories={ordered} />}
-      {pages > 1 && <nav className={c.pagination} aria-label="Article pages">
-        {page > 1 && <Link href={catalogPath(page - 1)}>‹ Previous</Link>}
-        {Array.from({ length: pages }, (_, i) => i + 1)
-          .filter(n => n === 1 || n === pages || Math.abs(n - page) <= 1)
-          .map(n => <Link key={n} aria-current={page === n ? "page" : undefined} href={catalogPath(n)}>{n}</Link>)}
-        {page < pages && <Link href={catalogPath(page + 1)}>Next ›</Link>}
-      </nav>}
+      <CatalogPagination page={page} pages={pages} />
     </SearchableCatalog>
   </>;
 }

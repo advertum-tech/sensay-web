@@ -20,9 +20,6 @@
 .time { color: #57564d; font-size: var(--type-label); }
 .art { overflow: hidden; }
 .art svg { display: block; width: 100%; height: auto; }
-.pagination { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; font-size: var(--type-ui); }
-.pagination a { padding: 8px 12px; border: 1px solid var(--line); border-radius: 5px; }
-.pagination a[aria-current] { background: var(--ink); color: var(--paper); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .art svg { transition: transform .5s ease; }
   .row:hover svg { transform: scale(1.025); }

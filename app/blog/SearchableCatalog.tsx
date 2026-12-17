@@ -32,7 +32,7 @@ function Results({ index, query }: { index: SearchEntry[]; query: string }) {
   </>;
 }
 
-export function SearchableCatalog({ children }: { children: ReactNode }) {
+export function SearchableCatalog({ children, pageLabel }: { children: ReactNode; pageLabel?: string }) {
   const input = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
   const [index, setIndex] = useState<SearchEntry[] | null>(null);
@@ -74,7 +74,7 @@ export function SearchableCatalog({ children }: { children: ReactNode }) {
     input.current?.focus();
   }
 
-  return <BalancedCatalog search={
+  return <BalancedCatalog pageLabel={searching ? undefined : pageLabel} search={
     <div role="search" className={c.search}>
       <FiSearch aria-hidden="true" size={19} />
       <input ref={input} type="search" autoComplete="off" placeholder="Search all articles"

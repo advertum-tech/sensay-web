@@ -85,6 +85,33 @@ async function checkPage(path, doc, article) {
   }
 }
 
+function checkPagination(doc, path) {
+  const nav = doc.querySelector('nav[aria-label="Article pages"]');
+  if (!nav) return;
+  const current = path === "/blog" ? 1 : Number(path.split("/").pop());
+  const url = n => n === 1 ? "/blog" : "/blog/page/" + n;
+  const slots = nav.querySelectorAll("li").map(item => item.text.trim());
+  const last = Number(slots.at(-1));
+  assert(last > 1 && current <= last, path);
+  assert.equal(slots.length, Math.min(last, 7), path);
+  assert.equal(slots[0], "1", path);
+  assert.deepEqual(hrefs(nav, 'a[aria-current="page"]'), [path], path);
+  assert.deepEqual(hrefs(nav, 'a[rel="prev"]'), current > 1 ? [url(current - 1)] : [], path);
+  assert.deepEqual(hrefs(nav, 'a[rel="next"]'), current < last ? [url(current + 1)] : [], path);
+  for (const n of [current - 1, current, current + 1]) {
+    if (n >= 1 && n <= last) assert(slots.includes(String(n)), path);
+  }
+  for (let i = 1; i < slots.length; i++) {
+    if (slots[i] === "…") {
+      assert(Number(slots[i + 1]) - Number(slots[i - 1]) > 2, path + " unnecessary ellipsis");
+    } else if (slots[i - 1] !== "…") {
+      assert.equal(Number(slots[i]), Number(slots[i - 1]) + 1, path + " missing ellipsis");
+    }
+  }
+  assert.deepEqual(hrefs(nav, "li a"), slots.filter(n => n !== "…").map(n => url(Number(n))), path);
+  assert.deepEqual(hrefs(doc, "#catalog-pages a"), Array.from({ length: last }, (_, i) => url(i + 1)), path);
+}
+
 const robots = await (await get("/robots.txt")).text();
 assert(robots.includes("Allow: /") && robots.includes("Sitemap: " + origin + "/sitemap.xml"));
 const xml = parse(await (await get("/sitemap.xml")).text());
@@ -102,6 +129,7 @@ for (const path of pages) {
     break;
   }
   await checkPage(path, doc, false);
+  checkPagination(doc, path);
   assert(doc.querySelector('main input[type="search"]'), "Missing catalog search on " + path);
   if (path === "/blog") {
     for (const slug of ["voice-typing-mac", "voice-typing-windows-11", "voice-typing-linux"]) {
