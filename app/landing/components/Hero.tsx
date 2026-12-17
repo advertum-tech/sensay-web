@@ -3,23 +3,7 @@ import HeroPersonMobile from './HeroPersonMobile';
 import HeroMicBtn from './HeroMicBtn';
 import HeroSeeHow from './HeroSeeHow';
 import BetaStamp from './BetaStamp';
-
-function LovedBadge({ size = 120 }: { size?: number }) {
-  return (
-    <div className="relative" style={{ width: size, aspectRatio: "232 / 192" }}>
-      <img src="/loved-circle.svg" alt="" className="absolute inset-0 w-full h-full" />
-      <div className="absolute inset-0 flex flex-col items-center justify-center pt-[20%] -rotate-[5deg]">
-        <div className="w-full flex flex-col items-center" style={{ transform: "translateY(-20px)" }}>
-          <img src="/loved-avatars.svg" alt="" className="w-[27%] mb-1" />
-          <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: size * 0.062, lineHeight: "2" }}>
-            Loved by <strong>100+</strong>
-            <br />people already
-          </p>
-        </div>
-      </div>
-    </div>
-  );
-}
+import DesktopHero from './DesktopHero';
 
 export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: string }) {
   return (
@@ -315,118 +299,8 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
 
       </div>
 
-      {/* ═══ DESKTOP (xl+) ═══ */}
-      <div className="hidden xl:block">
-        <div className="max-w-screen-2xl mx-auto px-16">
-          <div className="flex pt-16">
-
-            {/* Left column */}
-            <div className="w-[44%] flex-none pb-12 flex flex-col relative z-30">
-              <div className="relative w-fit mb-8">
-                <img src="/voice-dictation-works-in-any-app-bg-desktop.svg" alt="" width={402} className="absolute left-0 pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[20px] uppercase text-stone-500 -rotate-[3deg] whitespace-nowrap">
-                  Voice dictation · works in any app
-                </p>
-              </div>
-              <div className="font-['Inter',_sans-serif] font-bold uppercase mb-12">
-                <div className="text-[140px] leading-[120px]">JUST</div>
-                <div className="text-[140px] leading-[120px]">SAY</div>
-                <div className="text-[140px] leading-[120px] text-coral">IT.</div>
-              </div>
-              <div>
-                <a
-                  href="#start-for-free"
-                  className="relative inline-block bg-coral border border-coral text-white font-bold text-base uppercase rounded-xl px-10 py-4 mb-5 hover:bg-white hover:text-coral transition-colors duration-200"
-                >
-                  Start free<span className="hidden min-[1350px]:inline"> — no signup</span>
-                  <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Private beta</BetaStamp>
-                </a>
-                <div>
-                  <HeroSeeHow className="text-[16px] leading-[28px] font-bold uppercase text-black" />
-                </div>
-              </div>
-            </div>
-
-            {/* Right column — visual composition */}
-            <div className="flex-1 relative flex flex-col justify-end">
-
-              {/* Description */}
-              <p className="absolute top-[11%] left-0 w-[58%] font-['Inter',_sans-serif] text-[16px] font-medium uppercase leading-[28px] text-black">
-                <strong className="font-bold">Speak.</strong>{" "}Get clean, ready-to-send text — in your email, Slack, WhatsApp, or anywhere
-                else.{" "}
-                <strong className="font-bold">No typing. No switching apps.</strong>
-              </p>
-
-              {/* Loved badge */}
-              <div className="absolute top-[9%] right-0">
-                <LovedBadge size={200} />
-              </div>
-
-              {/* Visual cluster — right-anchored at <1500px */}
-              <div className="absolute right-0 bottom-0 min-[1500px]:relative min-[1500px]:right-auto min-[1500px]:bottom-auto min-[1500px]:ml-auto" data-hero-video-container>
-
-                {/* Bubble */}
-                {/* <img
-                  src="/hero-bubble-desktop.svg"
-                  alt=""
-                  className="absolute z-20 pointer-events-none w-[384px] left-[-245px] top-[5px]"
-                /> */}
-                <img
-                  src="/hero-bubble-desktop-2x.png"
-                  alt=""
-                  className="absolute z-20 pointer-events-none w-[384px] left-[-245px] top-[5px]"
-                />
-
-                {/* Person + iPhone — in flow, determines container height */}
-                <div className="flex items-end relative z-10" style={{ paddingLeft: "31px", gap: "28px" }}>
-                  <HeroPerson src={videoSrc} className="block shrink-0 w-[382px]" />
-                  <div className="relative shrink-0 w-[310px]">
-                    <img src="/hero-iphone.png" alt="Sensay app" className="w-full" />
-                    <img
-                      src="/phone-text-and-white-logo.svg"
-                      alt=""
-                      className="absolute"
-                      style={{ left: "14%", top: "27%", width: "72%" }}
-                    />
-                  </div>
-                </div>
-
-                {/* Record button */}
-                <img
-                  src="/hero-record-btn.svg"
-                  alt=""
-                  className="absolute z-20 w-[84px] left-[308px] bottom-[100px]"
-                />
-
-                {/* Mic button */}
-                <HeroMicBtn className="absolute z-50 w-[30px] left-[31px] bottom-[24px]" />
-
-                {/* Dashed connector 1 */}
-                <img
-                  src="/hero-dashed-1.svg"
-                  alt=""
-                  className="absolute pointer-events-none w-[238px] left-[221px] bottom-[122px]"
-                  style={{ zIndex: 15 }}
-                />
-
-                {/* Dashed connector all */}
-                <img
-                  src="/hero-dashed-all-desktop.svg"
-                  alt=""
-                  className="absolute z-0 pointer-events-none left-[81px] top-[203px]"
-                />
-
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-        {/* Separator */}
-        <div className="max-w-screen-2xl mx-auto px-16">
-          <div className="h-px bg-white max-[499px]:ml-[calc(50%-50vw)] max-[499px]:w-screen" />
-        </div>
-      </div>
+      {/* ═══ DESKTOP (xl+, 1280px+) ═══ */}
+      <DesktopHero />
 
     </section>
   );

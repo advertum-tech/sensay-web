@@ -1,0 +1,110 @@
+.desktop {
+  display: none;
+}
+
+@media (min-width: 1280px) {
+  .desktop {
+    display: block;
+    position: relative;
+    max-width: 1680px;
+    margin-inline: auto;
+    container-type: inline-size;
+    background: var(--color-sand);
+    color: #000;
+    overflow-x: clip;
+    font-family: "Inter", sans-serif;
+    font-synthesis: none;
+    --hero-accent: #ff4122;
+  }
+}
+
+.hero {
+  position: relative;
+  /* The artwork and both parts of the line share the lower sections' frame. */
+  max-width: 1536px;
+  height: 689px;
+  margin-inline: auto;
+}
+.desktop a:focus-visible { outline: 3px solid #2f2f2f; outline-offset: 5px; }
+.desktop picture { display: contents; }
+.heroCopy { position: absolute; top: 136px; left: 81px; display: flex; flex-direction: column; align-items: flex-start; }
+.badge { position: absolute; left: -4px; top: -47px; z-index: 2; }
+.badge p { position: relative; width: 397.854px; font-size: 20px; line-height: 27px; font-weight: 700; text-transform: uppercase; color: #79736d; transform: rotate(-3deg); transform-origin: top left; white-space: nowrap; }
+.badgePaint { position: absolute; left: 1.15px; top: .89px; width: 402.355px; height: 27.062px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.badgePaint > div { position: relative; width: 402.592px; height: 6px; transform: rotate(177deg) scaleY(-1); }
+.badgePaint img { position: absolute; left: 0; top: -21.174px; width: 402.6px; height: 49.2755px; max-width: none; }
+.title { font-size: clamp(110px, 7.5cqw + 14px, 140px); line-height: clamp(100px, 5cqw + 36px, 120px); font-weight: 700; text-transform: uppercase; }
+.title span { display: block; }
+.title span:last-child { color: var(--hero-accent); }
+.startButton { display: flex; align-items: center; justify-content: center; width: 280px; max-width: 100%; min-height: 60px; margin-top: 52px; border: 1px solid var(--hero-accent); border-radius: 10px; background: var(--hero-accent); color: white; font-size: 16px; line-height: 28px; font-weight: 700; text-transform: uppercase; text-align: center; }
+.startButton:hover { background: white; color: var(--hero-accent); }
+.seeHow { display: block; width: fit-content; margin-top: 18px; text-decoration: underline; text-underline-offset: 4px; font-size: 16px; font-weight: 700; line-height: 28px; text-transform: uppercase; }
+.seeHow:hover { text-decoration: none; }
+.artwork { position: absolute; bottom: 0; right: 266px; width: 683px; height: 455px; pointer-events: none; }
+.artwork img, .illustration { position: absolute; max-width: none; }
+.person { inset: 0; width: 100%; height: 100%; object-fit: cover; filter: url("#sensay-desktop-person-color") blur(.35px); }
+.illustration { left: -4px; top: -134px; width: 430px; height: auto; }
+.illustration[data-complete] > path { display: none; }
+.illustration[data-complete] image { mask: none; }
+@media (prefers-reduced-motion: reduce) {
+  .illustration > path { display: none; }
+  .illustration image { mask: none; }
+}
+.laptopLine { left: 131px; top: 192px; width: 224px; height: 129px; }
+.bubble { position: absolute; right: 32px; top: 80px; width: 385px; height: 262px; font-size: 24px; padding: 2.625em .958333em 1.291667em 2.833333em; isolation: isolate; }
+.bubble::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+  background: url("/landing-assets/desktop-hero/bubble.svg") center / 100% 100% no-repeat;
+}
+.signal { position: absolute; right: 1.25em; top: .875em; width: 1.708333em; height: 1.685529em; overflow: visible; pointer-events: none; }
+.signal path { transform-box: fill-box; transform-origin: center; }
+.transcript { position: relative; width: 12.25em; line-height: 1.4; font-weight: 500; color: #a29a91; }
+.transcriptLine { display: block; }
+.word { position: relative; display: inline-block; }
+.wordMeasure { visibility: hidden; }
+.typedWord { position: absolute; left: 0; top: 0; white-space: nowrap; }
+.cursor { position: absolute; display: inline-block; width: 2px; height: 1em; background: #a29a9180; left: calc(100% + 5px); top: .2em; visibility: hidden; opacity: var(--cursor-opacity, 1); }
+.word[data-active="true"] .cursor { visibility: visible; }
+@media (scripting: enabled) {
+  .bubble:not([data-motion]) .typedWord { opacity: 0; }
+}
+.caption { position: absolute; right: 112px; top: 371px; width: 215px; font-size: 16px; line-height: 22px; font-weight: 500; }
+.caption p { position: relative; }
+.caption strong { display: block; margin-bottom: 8px; font-size: 24px; line-height: 1.15; font-weight: 700; text-transform: uppercase; }
+.captionPaint { position: absolute; left: -4.79px; top: 11.25px; width: 208.785px; height: 21.231px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.captionPaint > div { position: relative; width: 208.53px; height: 10.331px; transform: rotate(177deg) scaleY(-1); }
+.captionPaint img { position: absolute; top: -22.477px; left: 0; width: 208.699px; height: 45.3807px; max-width: none; }
+.divider { position: absolute; bottom: 0; left: clamp(30px, 10cqw - 98px, 70px); width: clamp(1220px, 76.5cqw + 240.8px, 1526px); height: 1px; pointer-events: none; }
+.sectionLine { position: absolute; top: 541px; right: 5px; width: 727.404px; pointer-events: none; }
+.sectionLine > picture > img { display: block; width: 100%; height: 2085px; }
+.laptopReturn { position: absolute; top: 0; left: 0; overflow: visible; }
+.wideArc { display: none; }
+
+/* The laptop moves 110px left in the wide tier. Switch its arc in the same frame. */
+@media (min-width: 1500px) {
+  .artwork { right: 376px; }
+  .illustration { left: -73.65px; top: -194px; width: 515.451px; }
+  .bubble { right: 64px; }
+  .caption { right: 166px; }
+  .compactArc { display: none; }
+  .wideArc { display: inline; }
+}
+.loopCaption {
+  position: absolute;
+  left: 340px;
+  top: 368px;
+  width: 250px;
+  transform: translate(-50%, -50%) rotate(5deg);
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 500;
+  pointer-events: auto;
+}
+.loopCaption span { font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble .typedWord { opacity: 1 !important; }
+  .signal path { transform: none !important; }
+  .word .cursor { visibility: hidden; }
+  .transcriptLine:last-child > span:last-child .cursor { visibility: visible; opacity: 1; }
+}

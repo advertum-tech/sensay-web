@@ -29,13 +29,6 @@ export default function HowItWorks() {
           <p className="mt-4 font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase font-medium text-black max-w-[193px] md:hidden">
             No learning curve. <span className="font-bold">No setup.</span> You already know how to use it.
           </p>
-          {/* Desktop supplement */}
-          <p
-            className="hidden xl:block xl:absolute font-['Inter',sans-serif] xl:text-[16px] xl:leading-[28px] xl:uppercase xl:text-black xl:font-medium xl:origin-top-left"
-            style={{ top: 66, right: 218, width: 250, transform: 'rotate(5deg)' }}
-          >
-            No learning curve.<br /><span className="font-bold">No setup.</span> You already know how to use it.
-          </p>
         </div>
 
         {/* 3 step cards — equal heights via uniform min-h on mobile; md+ row-flex
