@@ -3,26 +3,22 @@ import Link from "next/link";
 import DownloadButton from "@/app/blog/DownloadButton";
 import { showBlogLink } from "@/app/blog/stories";
 import BetaStamp from "./BetaStamp";
+import SiteNavigation from "./SiteNavigation";
 
-const actionStyle = "shrink-0 whitespace-nowrap rounded-[5px] border border-black/60 bg-white px-3 py-[5px] text-[13px] font-bold uppercase text-[#FF4122] transition-colors duration-200 hover:border-[#FF4122] hover:bg-[#FF4122] hover:text-white md:px-5 md:text-[14px]";
+const actionStyle = "shrink-0 whitespace-nowrap rounded-[5px] border border-black/60 bg-white px-3 py-[5px] text-[13px] font-bold uppercase text-[#FF4122] transition-colors duration-200 hover:border-[#FF4122] hover:bg-[#FF4122] hover:text-white max-[380px]:px-2 max-[380px]:text-[12px] md:px-5 md:text-[14px]";
 
 export default function LandingHeader({ page = "home" }: { page?: "home" | "downloads" | "journal" }) {
   return (
     <header className="sticky top-0 z-50 mt-[5px] font-['Inter',sans-serif] text-black md:mt-[13px]">
-      <div className="relative ml-[11px] mr-[5px] flex h-[60px] items-center justify-between gap-3 rounded-2xl bg-white px-3 min-[440px]:px-5 md:mx-[15px] md:h-[70px] md:gap-8 md:px-8">
-        <Link href="/" aria-label="Sensay home" className="flex shrink-0 items-center gap-2">
-          <Image unoptimized src="/icon.svg" alt="" width={40} height={40} />
-          <span className="hidden text-[18px] text-black/80 min-[380px]:inline"><span className="font-light">Sen</span>say</span>
-          <span className="hidden min-[540px]:inline">
+      <div className="relative ml-[11px] mr-[5px] flex h-[60px] items-center justify-between gap-3 rounded-2xl bg-white px-3 max-[380px]:gap-2 max-[380px]:px-2 min-[440px]:px-5 md:mx-[15px] md:h-[70px] md:gap-8 md:px-8">
+        <Link href="/" aria-label="Sensay home" aria-current={page === "home" ? "page" : undefined} className="flex shrink-0 items-center gap-2">
+          <Image unoptimized src="/icon.svg" alt="" width={40} height={40} className="max-[350px]:size-8" />
+          <span className="hidden text-[18px] text-black/80 min-[472px]:inline"><span className="font-light">Sen</span>say</span>
+          <span className="hidden min-[584px]:inline">
             <BetaStamp size="header" delayMs={400} className="ml-1 -rotate-[6deg]">Private beta</BetaStamp>
           </span>
         </Link>
-        {showBlogLink && (
-          <nav aria-label="Main" className="ml-auto flex items-center gap-3 text-[13px] font-medium md:gap-8 md:text-[14px]">
-            <Link href="/blog" className="py-3 transition-colors hover:text-[#FF4122]">Blog</Link>
-            <Link href="/download" className="py-3 transition-colors hover:text-[#FF4122]">Downloads</Link>
-          </nav>
-        )}
+        {showBlogLink && <SiteNavigation />}
         {page === "journal" ? (
           <DownloadButton withDownloadPage={showBlogLink} className={actionStyle}>Try free</DownloadButton>
         ) : (

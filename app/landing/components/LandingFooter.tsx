@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { showBlogLink } from "@/app/blog/stories";
+import SiteNavigation from "./SiteNavigation";
 
 // On the landing page the dark speech bubble starts above the footer, behind the final CTA.
 export default function LandingFooter({ attached = false }: { attached?: boolean }) {
@@ -11,13 +11,7 @@ export default function LandingFooter({ attached = false }: { attached?: boolean
           className="pointer-events-none absolute -right-[10px] bottom-0 -scale-x-100" />
       )}
 
-      {showBlogLink && (
-        <nav aria-label="Explore Sensay" className="mb-4 flex flex-wrap items-center justify-center gap-x-5 md:gap-x-8 font-['Inter',sans-serif] text-[16px] font-medium text-[#e3dad0]">
-          <Link href="/download" className="py-3 underline underline-offset-4 hover:text-white">Downloads</Link>
-          <Link href="/blog" className="py-3 underline underline-offset-4 hover:text-white">Blog</Link>
-          <Link href="/facts" className="py-3 underline underline-offset-4 hover:text-white">Product facts</Link>
-        </nav>
-      )}
+      {showBlogLink && <SiteNavigation footer />}
 
       {/* Tagline */}
       <p className="text-center font-['Inter',sans-serif] text-[13px] leading-[28px] uppercase text-[#bfb9ac] mb-6 md:mb-8">

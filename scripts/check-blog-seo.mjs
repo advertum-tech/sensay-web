@@ -126,6 +126,15 @@ function checkSiteNavigation(doc, path) {
   const publicLinks = articles.size > 0;
   assert.deepEqual(hrefs(header, 'nav a'), publicLinks ? ["/blog", "/download"] : [], path + " header links");
   assert.deepEqual(hrefs(footer, 'nav a'), publicLinks ? ["/download", "/blog", "/facts"] : [], path + " footer links");
+  if (publicLinks) {
+    const section = path.startsWith("/blog/") ? "/blog" : path;
+    for (const area of [header, footer]) {
+      assert.equal(area.querySelector('nav a[href="/blog"]').text.trim(), "Guides & Stories");
+      const active = area.querySelectorAll('nav a[aria-current]');
+      const shouldHighlight = section !== "/" && (area === footer || section !== "/facts");
+      assert.deepEqual(active.map(link => link.getAttribute("href")), shouldHighlight ? [section] : [], path);
+    }
+  }
 }
 checkSiteNavigation(home, "/");
 if (articles.size) {
