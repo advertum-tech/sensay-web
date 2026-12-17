@@ -1,7 +1,6 @@
-import Image from "next/image";
-import Link from "next/link";
 import { JsonLd } from "@/app/JsonLd";
 import { origin, platforms, productPages } from "@/app/_agents/product";
+import LandingFooter from "@/app/landing/components/LandingFooter";
 import LandingHeader from "@/app/landing/components/LandingHeader";
 import { productMetadata } from "../ProductPage";
 import DownloadSection from "./DownloadSection";
@@ -14,8 +13,8 @@ export default function Download() {
     <link rel="describedby" type="text/plain" href="/llms.txt" />
     <link rel="alternate" type="text/markdown" href="/download.md" />
     <a className="sr-only focus:not-sr-only" href="#content">Skip to content</a>
-    <LandingHeader downloadPage />
-    <main id="content" className="m-auto w-full max-w-[1308px] px-[10px] py-9 md:px-10 md:py-12 xl:px-16">
+    <LandingHeader page="downloads" />
+    <main id="content" className="m-auto w-full max-w-[1308px] scroll-mt-20 px-[10px] py-9 md:px-10 md:py-12 xl:px-16">
       <JsonLd data={{
         "@type": "CollectionPage", name: page.title, url: origin + page.path, description: page.description,
         mainEntity: {
@@ -42,15 +41,6 @@ export default function Download() {
         </details>
       </DownloadSection>
     </main>
-    <footer className="relative mx-[11px] mb-3 flex flex-wrap items-center justify-between gap-5 rounded-2xl bg-[#2f2f2f] px-6 py-6 text-[14px] text-[#e3dad0] md:mx-[15px] md:px-8">
-      <Image unoptimized src="/landing-assets/card-tail-dark.svg" alt="" width={25} height={16}
-        className="absolute -right-[10px] bottom-0 -scale-x-100" />
-      <Link href="/" className="hover:underline"><strong>Sensay</strong> by Advertum</Link>
-      <nav aria-label="Explore Sensay" className="flex items-center gap-6 font-medium">
-        <Link href="/download" aria-current="page" className="underline underline-offset-4">Downloads</Link>
-        <Link href="/blog" className="hover:underline">Blog</Link>
-        <Link href="/facts" className="hover:underline">Product facts</Link>
-      </nav>
-    </footer>
+    <LandingFooter />
   </div>;
 }

@@ -115,11 +115,24 @@ for (const path of pages) {
   }
   for (const href of hrefs(doc, 'nav[aria-label="Article pages"] a')) pages.add(href);
 }
-for (const [path, label] of [["/download", "Downloads"], ["/blog", "Blog"]]) {
-  const links = home.querySelectorAll(`footer a[href="${path}"]`);
-  assert.deepEqual(links.map(link => link.text.trim()), articles.size ? [label] : [], "Footer link " + path);
+function checkSiteNavigation(doc, path) {
+  const header = doc.querySelector("header");
+  assert(header.querySelector('a[href="/"]'), path + " home link");
+  assert.match(header.text, /try free/i, path + " primary action");
+  const footer = doc.querySelector("footer");
+  assert(footer.querySelector('img[alt="Advertum"]'), path + " footer logo");
+  assert.match(footer.text, /Tallinn/);
+  assert.doesNotMatch(footer.text, /get directions/i);
+  const publicLinks = articles.size > 0;
+  assert.deepEqual(hrefs(header, 'nav a'), publicLinks ? ["/blog", "/download"] : [], path + " header links");
+  assert.deepEqual(hrefs(footer, 'nav a'), publicLinks ? ["/download", "/blog", "/facts"] : [], path + " footer links");
 }
-assert.doesNotMatch(home.querySelector("footer").text, /get directions/i);
+checkSiteNavigation(home, "/");
+if (articles.size) {
+  for (const path of ["/download", "/facts", "/blog", articles.values().next().value]) {
+    checkSiteNavigation(await html(path), path);
+  }
+}
 const search = await get("/blog/search.json");
 assert.match(search.headers.get("x-robots-tag") ?? "", /noindex/);
 const index = await search.json();

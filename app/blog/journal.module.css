@@ -392,5 +392,9 @@
   .balancedArticle .nextRead { padding: 24px; }
 }
 
-.footerNav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 24px; }
-.footerNav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.shell.siteShell {
+  display: flow-root;
+  padding-top: 0;
+  --article-toolbar-position: static;
+}
+.siteShell > main { scroll-margin-top: 84px; }

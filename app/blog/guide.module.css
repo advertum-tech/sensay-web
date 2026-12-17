@@ -10,7 +10,7 @@
 }
 .guide[data-edition="balanced"] { padding-top: 0; }
 .toolbar {
-  position: sticky;
+  position: var(--article-toolbar-position, sticky);
   top: 0;
   z-index: 20;
   display: flex;
