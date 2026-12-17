@@ -92,7 +92,7 @@ export default function UseCases() {
           <div
             key={c.label}
             className="absolute bg-[#eaeaea] rounded-[20px] p-6"
-            style={{ left: c.cardLeft, top: c.cardTop, width: 240, height: 240 }}
+            style={{ left: `min(${c.cardLeft}px, 100% - 260px)`, top: c.cardTop, width: 240, height: 240 }}
           >
             <div
               className={`absolute bottom-0 w-[25px] h-[16px] pointer-events-none ${c.tailRight ? "-right-[10px] -scale-x-100" : "-left-[10px]"}`}

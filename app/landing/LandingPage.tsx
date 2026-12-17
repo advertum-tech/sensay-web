@@ -12,7 +12,7 @@ import LandingHeader from "./components/LandingHeader";
 
 export default function LandingPage({ videoSrc }: { videoSrc: string }) {
   return (
-    <div className="bg-sand">
+    <div className="overflow-x-clip bg-sand">
 
       <LandingHeader />
 
