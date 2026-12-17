@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { JournalShell } from "@/app/blog/JournalShell";
 import { en } from "@/app/locales/en";
 import { preview } from "@/app/blog/content";
 import { origin, productPages } from "@/app/_agents/product";
@@ -19,22 +20,21 @@ export function productMetadata({ title, description, path }: Page): Metadata {
 }
 
 export function ProductPage({ page, children }: { page: Page; children: React.ReactNode }) {
-  const downloads = page.path === "/download";
-  return <main className={s.main} id="content">
-    <link rel="alternate" type="text/markdown" href={page.path + ".md"} />
-    <header className={s.intro}>
-      <div>
-        <p className={s.label}>{downloads ? "Desktop app" : "Product facts"}</p>
-        <h1>{downloads ? "Download" : "What is"} <em>{downloads ? "Sensay" : "Sensay?"}</em></h1>
-      </div>
-      <p>{page.description}</p>
-    </header>
-    {children}
-    <nav className={s.links} aria-label="More about Sensay">
-      <Link href="/blog">‹ Guides &amp; Stories</Link>
-      <Link href={downloads ? "/facts" : "/download"}>
-        {downloads ? "Product facts" : "Download Sensay"} ›
-      </Link>
-    </nav>
-  </main>;
+  return <JournalShell>
+    <main className={s.main} id="content">
+      <link rel="alternate" type="text/markdown" href={page.path + ".md"} />
+      <header className={s.intro}>
+        <div>
+          <p className={s.label}>Product facts</p>
+          <h1>What is <em>Sensay?</em></h1>
+        </div>
+        <p>{page.description}</p>
+      </header>
+      {children}
+      <nav className={s.links} aria-label="More about Sensay">
+        <Link href="/blog">‹ Guides &amp; Stories</Link>
+        <Link href="/download">Download Sensay ›</Link>
+      </nav>
+    </main>
+  </JournalShell>;
 }

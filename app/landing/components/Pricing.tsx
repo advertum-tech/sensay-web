@@ -1,22 +1,20 @@
 "use client";
 
-import { useState, useRef, type ReactNode } from "react";
+import { useState, useRef } from "react";
 import {
-  LuSparkles, LuArrowRight,
+  LuSparkles,
   LuMessageSquare, LuStickyNote, LuMail,
   LuFileText, LuMic, LuFileAudio, LuInfinity,
 } from "react-icons/lu";
 import { SiApple } from "react-icons/si";
 import { FaWindows, FaAppStoreIos, FaAndroid, FaLinux } from "react-icons/fa";
-import { HiOutlineDownload } from "react-icons/hi";
 import PricingMicFreeAnim, { type MicAnimHandle } from "./PricingMicFreeAnim";
 import PricingMicProAnim from "./PricingMicProAnim";
 import PricingMicMaxAnim from "./PricingMicMaxAnim";
 import { PlanPrice } from "./PricingZero";
-import { usePlatform, type Platform } from "@/app/hooks/usePlatform";
-import { getDownloadUrl } from "@/app/utils/downloads";
-import { reachGoal } from "@/app/utils/reachGoal";
+import { usePlatform } from "@/app/hooks/usePlatform";
 import { locale } from "@/app/locales";
+import PrimaryDownload from "./PrimaryDownload";
 import DownloadPicker from "@/app/components/DownloadPicker";
 
 // Card content: weekly word limit sits right under the price; the closing block
@@ -49,25 +47,6 @@ const PLAN_MAX = {
   ],
 };
 
-// Download button — ported from HeroDownload (auto platform detect + S3 build URL).
-const dlT = locale.heroDownload;
-const DL_PARAM_MAP: Record<Platform, Record<string, boolean>> = {
-  "mac-arm": { mac_arm: true },
-  "mac-x64": { mac_x64: true },
-  windows:   { windows: true },
-  "linux-x64":   { linux_x64: true },
-  "linux-arm64": { linux_arm64: true },
-  unknown:   { other: true },
-};
-const DL_BUTTON_CONFIG: Record<Platform, { icon: ReactNode; label: string }> = {
-  "mac-arm": { icon: <SiApple size={24} />, label: dlT.macArm },
-  "mac-x64": { icon: <SiApple size={24} />, label: dlT.macIntel },
-  windows:   { icon: <FaWindows size={24} />, label: dlT.windows },
-  "linux-x64":   { icon: <FaLinux size={24} />, label: dlT.linux },
-  "linux-arm64": { icon: <FaLinux size={24} />, label: dlT.linux },
-  unknown:   { icon: <HiOutlineDownload size={24} />, label: dlT.generic },
-};
-
 export default function Pricing() {
   const freeAnimRef = useRef<MicAnimHandle>(null);
   const proAnimRef  = useRef<MicAnimHandle>(null);
@@ -75,12 +54,6 @@ export default function Pricing() {
 
   const { platform } = usePlatform();
   const [pickerVisible, setPickerVisible] = useState(false);
-  const downloadUrl = getDownloadUrl(platform);
-  const dlConfig = DL_BUTTON_CONFIG[platform];
-
-  function handleDownloadClick() {
-    reachGoal("click_download_button", { platform: DL_PARAM_MAP[platform] });
-  }
 
   function handleOtherPlatforms() {
     setPickerVisible(true);
@@ -265,36 +238,13 @@ export default function Pricing() {
           {/* Foundation CTA — one shared button for every plan (same intent as the header CTA),
               sitting as the base the cards rest on. No per-card purchase button. */}
           <div className="mt-5">
-            {downloadUrl ? (
-              <a
-                href={downloadUrl}
-                onClick={handleDownloadClick}
-                className="group w-full bg-[#FF4122] rounded-[14px] h-[76px] md:h-[88px] flex items-center justify-center gap-2.5 text-white font-['Inter',sans-serif] font-bold text-[20px] md:text-[24px] leading-none hover:-translate-y-[2px] transition-transform duration-200"
-              >
-                <span className="flex items-center">{dlConfig.icon}</span>
-                {dlConfig.label}
-                <LuArrowRight size={22} className="transition-transform duration-200 group-hover:translate-x-1.5" />
-              </a>
-            ) : (
-              <button
-                type="button"
-                onClick={() => {
-                  handleDownloadClick();
-                  handleOtherPlatforms();
-                }}
-                className="group w-full bg-[#FF4122] rounded-[14px] h-[76px] md:h-[88px] flex items-center justify-center gap-2.5 text-white font-['Inter',sans-serif] font-bold text-[20px] md:text-[24px] leading-none hover:-translate-y-[2px] transition-transform duration-200 cursor-pointer"
-              >
-                <span className="flex items-center">{dlConfig.icon}</span>
-                {dlConfig.label}
-                <LuArrowRight size={22} className="transition-transform duration-200 group-hover:translate-x-1.5" />
-              </button>
-            )}
+            <PrimaryDownload platform={platform} openPicker={handleOtherPlatforms} />
             <button
               type="button"
               onClick={handleOtherPlatforms}
               className="mt-5 w-full bg-transparent border border-black/15 rounded-[14px] h-[76px] md:h-[88px] flex items-center justify-center gap-3 text-black/45 font-['Inter',sans-serif] font-bold text-[20px] md:text-[24px] leading-none hover:border-black/30 hover:text-black/70 transition-colors duration-200 cursor-pointer"
             >
-              {dlT.otherPlatforms}
+              {locale.heroDownload.otherPlatforms}
               <span className="flex items-center gap-2">
                 <SiApple size={24} />
                 <FaWindows size={24} />

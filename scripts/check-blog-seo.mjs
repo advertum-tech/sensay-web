@@ -115,7 +115,11 @@ for (const path of pages) {
   }
   for (const href of hrefs(doc, 'nav[aria-label="Article pages"] a')) pages.add(href);
 }
-assert.equal(Boolean(home.querySelector('a[href="/blog"]')), articles.size > 0);
+for (const [path, label] of [["/download", "Downloads"], ["/blog", "Blog"]]) {
+  const links = home.querySelectorAll(`footer a[href="${path}"]`);
+  assert.deepEqual(links.map(link => link.text.trim()), articles.size ? [label] : [], "Footer link " + path);
+}
+assert.doesNotMatch(home.querySelector("footer").text, /get directions/i);
 const search = await get("/blog/search.json");
 assert.match(search.headers.get("x-robots-tag") ?? "", /noindex/);
 const index = await search.json();

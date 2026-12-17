@@ -49,8 +49,8 @@ export const platforms = [
   files: platform.files.flatMap(file => file.url ? [{ ...file, url: file.url }] : []),
 })).filter(platform => platform.files.length > 0);
 
-export const downloadSummary = "Choose a Sensay installer for your operating system and processor. Each link downloads one file.";
+export const downloadSummary = "Sensay is a voice dictation app by Advertum for macOS, Windows and Linux. Choose the installer for your operating system and processor.";
 export const productPages = [
   { path: "/facts", title: "What is Sensay?", description: productSummary },
-  { path: "/download", title: "Download Sensay", description: downloadSummary },
+  { path: "/download", title: "Download for macOS, Windows and Linux", description: downloadSummary },
 ] as const;

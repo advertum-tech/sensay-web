@@ -41,7 +41,7 @@ interface OsCard {
 // One card per OS; a chip is one downloadable file (format × architecture).
 const cards: OsCard[] = [
   {
-    id: "mac",
+    id: "macos",
     name: t.mac.name,
     version: buildVersions.mac,
     help: t.mac.help,
@@ -127,42 +127,59 @@ export default function DownloadPicker({ visible, onClose, platform }: DownloadP
       onClick={onClose}
       className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/45 p-4"
     >
-      <div
-        role="dialog"
-        aria-modal="true"
-        onClick={(e) => e.stopPropagation()}
-        className="w-[min(520px,100%)] max-h-[calc(100vh-32px)] overflow-auto rounded-2xl bg-white p-6 md:p-8 text-left text-[#111111]"
-        style={{ fontFamily: SANS }}
-      >
-        <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-[#ff4422]">
-          <AnimatedSensayLogoHover width={33} height={32} />
-        </div>
-        <h3 className="mb-1.5 text-center text-[1.3rem] font-bold tracking-[-.01em]">{t.title}</h3>
-        <p className="mb-6 text-center text-[.88rem] text-[#888888]">{t.body}</p>
+      <DownloadPanel platform={platform} onClose={onClose} />
+    </div>
+  );
+}
 
-        <div className="grid grid-cols-1 gap-3">
-          {cards.map((card) => {
-            const mine = card.platforms.includes(platform);
-            return (
-              <section
-                key={card.id}
-                style={{ order: mine ? 0 : 1 }}
-                className={`min-w-0 rounded-xl border-[1.5px] bg-white px-4 pb-2 pt-3.5 ${mine ? "border-[#ff4422]" : "border-[#e8e8e4]"}`}
-              >
-                <div className="mb-1 flex items-center gap-2.5">
-                  <span className="flex text-[#888888]">{card.icon}</span>
-                  <span className="text-[.95rem] font-semibold">{card.name}</span>
-                  {mine && (
-                    <span className="whitespace-nowrap rounded-[10px] bg-[#ff4422]/10 px-2 py-0.5 text-[.62rem] font-bold uppercase tracking-[.1em] text-[#ff4422]">
-                      {t.yourDevice}
-                    </span>
-                  )}
-                  <span className="ml-auto font-mono text-[.72rem] tabular-nums text-[#888888]">v{card.version}</span>
-                </div>
-                <p className="mb-1.5 text-[.78rem] text-[#888888]">{card.help}</p>
+// The standalone page uses the same controls without dialog behavior or an inner scrollbar.
+export function DownloadPanel({ platform, onClose }: { platform: Platform; onClose?: () => void }) {
+  const inline = !onClose;
+  const Title = inline ? "h2" : "h3";
+  const SystemName = inline ? "h3" : "span";
+  return (
+    <div
+      id={inline ? "platforms" : undefined}
+      role={inline ? undefined : "dialog"}
+      aria-modal={inline ? undefined : true}
+      onClick={inline ? undefined : (e) => e.stopPropagation()}
+      className={`w-[min(520px,100%)] rounded-2xl bg-white p-6 md:p-8 text-left text-[#111111] ${
+        inline ? "scroll-mt-24 max-[420px]:px-3.5" : "max-h-[calc(100vh-32px)] overflow-auto"
+      }`}
+      style={{ fontFamily: SANS }}
+    >
+      <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-[#ff4422]">
+        <AnimatedSensayLogoHover width={33} height={32} />
+      </div>
+      <Title className="mb-1.5 text-center text-[1.3rem] font-bold tracking-[-.01em]">{t.title}</Title>
+      <p className="mb-6 text-center text-[.88rem] text-[#888888]">{t.body}</p>
 
+      <div className="grid grid-cols-1 gap-3">
+        {cards.map((card) => {
+          const mine = card.platforms.includes(platform);
+          return (
+            <section
+              key={card.id}
+              id={inline ? card.id : undefined}
+              aria-labelledby={inline ? card.id + "-title" : undefined}
+              style={{ order: mine ? 0 : 1 }}
+              className={`min-w-0 scroll-mt-24 rounded-xl border-[1.5px] bg-white px-4 pb-2 pt-3.5 ${mine ? "border-[#ff4422]" : "border-[#e8e8e4]"}`}
+            >
+              <div className="mb-1 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                <span className="flex text-[#888888]">{card.icon}</span>
+                <SystemName id={inline ? card.id + "-title" : undefined} className="text-[.95rem] font-semibold">{card.name}</SystemName>
+                {mine && (
+                  <span className="whitespace-nowrap rounded-[10px] bg-[#ff4422]/10 px-2 py-0.5 text-[.62rem] font-bold uppercase tracking-[.1em] text-[#ff4422]">
+                    {t.yourDevice}
+                  </span>
+                )}
+                <span className="ml-auto font-mono text-[.72rem] tabular-nums text-[#888888]">v{card.version}</span>
+              </div>
+              <p className="mb-1.5 text-[.78rem] text-[#888888]">{card.help}</p>
+
+              <ul>
                 {card.rows.map((row, i) => (
-                  <div
+                  <li
                     key={row.label}
                     // First separator (header → options) runs edge to edge of the card.
                     className={`flex flex-wrap items-center justify-between gap-x-2.5 gap-y-1.5 pb-2 ${i === 0 ? "-mx-4 border-t-2 border-dotted border-black/15 px-4 pt-4" : "border-t border-[#e8e8e4] pt-2"}`}
@@ -177,6 +194,7 @@ export default function DownloadPicker({ visible, onClose, platform }: DownloadP
                           <a
                             key={chip.label}
                             href={chip.url}
+                            aria-label={inline ? `Download Sensay ${card.version} for ${card.name} ${row.label} ${chip.label} ${row.ext}` : undefined}
                             onClick={() => {
                               reachGoal("click_download_button", { platform: chip.param, format: chip.format });
                             }}
@@ -202,38 +220,38 @@ export default function DownloadPicker({ visible, onClose, platform }: DownloadP
                         ),
                       )}
                     </div>
-                  </div>
+                  </li>
                 ))}
-              </section>
-            );
-          })}
-        </div>
-
-        <div className="mt-3 grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-2">
-          {soonPlatforms.map((p) => (
-            <div
-              key={p.key}
-              className="flex cursor-not-allowed items-center justify-between gap-2.5 rounded-lg border-[1.5px] border-[#e8e8e4] px-4 py-2.5 text-[.88rem] font-medium opacity-[.55]"
-            >
-              <span className="inline-flex items-center gap-2.5">
-                <span className="flex text-[#888888]">{p.icon}</span>
-                {p.label}
-              </span>
-              <span className="text-[.72rem] font-semibold uppercase tracking-[.08em] text-[#888888]">{t.soon}</span>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-6 text-center">
-          <button
-            type="button"
-            onClick={onClose}
-            className="cursor-pointer rounded-lg bg-[#ff4422] px-9 py-3 text-[.9rem] font-semibold text-white transition-colors hover:bg-[#ff6644]"
-          >
-            {t.btn}
-          </button>
-        </div>
+              </ul>
+            </section>
+          );
+        })}
       </div>
+
+      <div className="mt-3 grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-2">
+        {soonPlatforms.map((p) => (
+          <div
+            key={p.key}
+            className="flex cursor-not-allowed items-center justify-between gap-2.5 rounded-lg border-[1.5px] border-[#e8e8e4] px-4 py-2.5 text-[.88rem] font-medium opacity-[.55]"
+          >
+            <span className="inline-flex items-center gap-2.5">
+              <span className="flex text-[#888888]">{p.icon}</span>
+              {p.label}
+            </span>
+            <span className="text-[.72rem] font-semibold uppercase tracking-[.08em] text-[#888888]">{t.soon}</span>
+          </div>
+        ))}
+      </div>
+
+      {onClose && <div className="mt-6 text-center">
+        <button
+          type="button"
+          onClick={onClose}
+          className="cursor-pointer rounded-lg bg-[#ff4422] px-9 py-3 text-[.9rem] font-semibold text-white transition-colors hover:bg-[#ff6644]"
+        >
+          {t.btn}
+        </button>
+      </div>}
     </div>
   );
 }

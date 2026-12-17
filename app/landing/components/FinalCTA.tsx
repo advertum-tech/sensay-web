@@ -5,7 +5,7 @@ import { showBlogLink } from "@/app/blog/stories";
 
 export default function FinalCTA() {
   return (
-    <section className="pt-16 md:pt-24">
+    <footer className="pt-16 md:pt-24">
 
       {/* Orange CTA card — mobile: 10px margin, tablet: 20px, desktop: 0 */}
       <div className="mx-[10px] md:mx-5 xl:mx-0 relative bg-[#FF4122] rounded-tl-[20px] rounded-tr-[20px] xl:rounded-none min-[1600px]:!mx-auto min-[1600px]:!max-w-[1580px] min-[1600px]:!rounded-tl-[20px] min-[1600px]:!rounded-tr-[20px] z-20">
@@ -89,9 +89,12 @@ export default function FinalCTA() {
           {/* Divider — full wrapper width via negative margin */}
           <div className="border-t border-white/20 mb-6 md:mb-8 -mx-5 md:-mx-12 xl:-mx-[100px]" />
 
-          {showBlogLink && <div className="text-center mb-6">
-            <Link href="/blog" className="text-[#e3dad0] underline underline-offset-4">Guides &amp; Stories</Link>
-          </div>}
+          {showBlogLink && (
+            <nav aria-label="Explore Sensay" className="mb-4 flex items-center justify-center gap-8 font-['Inter',sans-serif] text-[16px] font-medium text-[#e3dad0]">
+              <Link href="/download" className="py-3 underline underline-offset-4 hover:text-white">Downloads</Link>
+              <Link href="/blog" className="py-3 underline underline-offset-4 hover:text-white">Blog</Link>
+            </nav>
+          )}
 
           {/* Tagline */}
           <p className="text-center font-['Inter',sans-serif] text-[13px] leading-[28px] uppercase text-[#bfb9ac] mb-6 md:mb-8">
@@ -112,8 +115,7 @@ export default function FinalCTA() {
                 Narva mnt 5, 10117<br />
                 Tallinn<br />
                 Harjumaa,<br />
-                Estonia<br />
-                Get directions
+                Estonia
               </div>
               <div>
                 Follow<br />
@@ -127,8 +129,7 @@ export default function FinalCTA() {
               </div>
               <div>
                 Narva mnt 5, 10117 Tallinn,<br />
-                Harjumaa, Estonia<br />
-                Get directions
+                Harjumaa, Estonia
               </div>
               <div className="text-right">
                 <span className="font-semibold xl:font-normal">Follow </span><a href="https://instagram.com/advertumofficial" target="_blank" rel="noopener noreferrer" className="font-medium hover:underline">@advertumofficial</a>
@@ -139,6 +140,6 @@ export default function FinalCTA() {
         </div>
       </div>
 
-    </section>
+    </footer>
   );
 }
