@@ -4,13 +4,13 @@ export const story022: StorySource = {
   id: "A022",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-20T17:19:03Z",
   topic: "Word documents",
   headline: [
     "Dictate a paragraph",
     "in Microsoft Word"
   ],
-  summary: "In Word for Microsoft 365, click in the paragraph and choose Home → Dictate. On a Mac, Option + F1 can start Word Dictate. If the button is missing, use Mac Dictation or press Win + H on Windows 10 or 11.",
+  summary: "In Word for Microsoft 365, click in the paragraph and choose Home → Dictate. On a Mac, Option + F1 can start Word Dictate. If the button is missing, use Mac Dictation or press Win + H on Windows 10 or 11. Word 2013 and 2007 aren’t in Microsoft’s Dictate guide, so on those versions try Win + H in the document instead.",
   cover: {
     type: "comparison",
     title: "Two ways to fill the paragraph",
@@ -27,7 +27,7 @@ export const story022: StorySource = {
       {
         label: "Start",
         values: [
-          "Sign in with a supported account. Click in the paragraph, choose Home → Dictate and wait for the mic.",
+          "Word for Microsoft 365, 2024 or 2021. Sign in with a supported account. Click in the paragraph, choose Home → Dictate and wait for the mic. No Dictate in 2013 or 2007: use Win + H.",
           "Focus the paragraph. Hold the configured recording shortcut and wait for recording."
         ]
       },
@@ -91,12 +91,40 @@ export const story022: StorySource = {
           outro: " for Word on Windows. Stop with the toolbar microphone. On Windows 10 or 11, Win + H starts Windows dictation separately in the same paragraph."
         },
         {
-          intro: "Word 2016. Check Home for Dictate. If your standalone copy lacks it, click below Visitors. On",
+          intro: "Word 2016 or 2019 on Windows. Microsoft’s",
+          link: "https://support.microsoft.com/en-us/office/dictate-your-documents-in-word-3876e05f-3fcc-418f-b8ab-db7ce0d11d3c",
+          label: "Dictate guide",
+          outro: " says Dictate isn’t available in Office 2016 or 2019 for Windows without Microsoft 365. If Home has no Dictate, use Windows input in the next steps. On a Mac, use the system shortcut above."
+        },
+        {
+          intro: "Word 2016, 2019, 2013 or 2007 with Windows input. Click below Visitors. Check that you’re online, then press Win + H. Say “The west gallery reopened in May.” On",
           storyId: "A007",
           label: "Windows 10",
-          outro: ", press Win + H with an internet connection. Say the first sentence below and, in US English, say “Stop dictation.” On Mac use the system shortcut above."
+          outro: ", then say “Stop dictation.” On Windows 11, say “Stop listening” or press the microphone button on the voice typing menu. Make sure you can edit the sentence under Visitors."
         },
-        "Word 2019. Look on Home for Dictate. If it’s missing, click under Visitors and use Win + H on Windows 10 or 11, or the Mac shortcut in Keyboard settings. Stop the microphone and make sure you can edit the sentence under Visitors."
+        "Windows input follows your input language. To switch it, press Win + Spacebar. In Italian (Italy), Microsoft lists “Termina dettatura” to stop.",
+        {
+          intro: "Word 2013 or 2007. Microsoft’s Dictate guide covers Word for Microsoft 365, Word for the web, Word 2024 and Word 2021. It doesn’t list Word 2013 or 2007, so don’t look for Home → Dictate there. According to Microsoft’s",
+          link: "https://learn.microsoft.com/en-us/lifecycle/products/microsoft-office-2013",
+          label: "lifecycle page",
+          outro: ", extended support for Office 2013 ended in April 2023. Office 2007 support ended in October 2017."
+        },
+        {
+          intro: "The Windows input path for 2013 and 2007 is your own check, not a documented feature of those Word versions. Microsoft’s",
+          link: "https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f",
+          label: "voice typing guide",
+          outro: " asks only for an internet connection, a working microphone and the cursor in a text box. It doesn’t name any Word version. We checked Microsoft’s pages on December 20, 2026, not an old copy of Word."
+        },
+        {
+          intro: "If nothing appears under Visitors, click in Notepad and try Win + H there. Text in Notepad but not in Word points to Word. Nothing in either points to the microphone, the connection or the input language: check",
+          storyId: "A043",
+          label: "microphone access",
+          outro: " and try again. If Word still stays empty, type the sentence by hand. This article has no voice path for Windows versions older than 10."
+        },
+        {
+          label: "Record your version check",
+          template: "Word version (from Word’s Account or About screen):\nWindows version: \nInput language: \nHome → Dictate: present / missing\nWin + H in Word: text appeared under Visitors / nothing appeared\nWin + H in Notepad: text appeared / nothing appeared\nNext step: keep Win + H / check the microphone / type by hand"
+        }
       ]
     },
     {

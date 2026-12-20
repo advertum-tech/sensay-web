@@ -4,6 +4,7 @@ export const story325: StorySource = {
   id: "A325",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-20T17:14:00Z",
   topic: "Read-back test",
   headline: [
     "Choosing dictation software",
@@ -76,6 +77,12 @@ export const story325: StorySource = {
           link: "https://support.microsoft.com/en-us/accessibility/windows/narrator/chapter-4-reading-text",
           label: "Narrator + Ctrl + K",
           outro: ". The Narrator key is usually Caps Lock or Insert. Press Ctrl to quiet speech before editing. Replace the word, return to the paragraph and listen again. Turn Narrator off in Settings when you finish if it wasn’t on before."
+        },
+        {
+          intro: "If spelling and handwriting are the harder part, and you want to fix a wrong word by voice instead of retyping it, see",
+          storyId: "A426",
+          label: "drafting and editing by voice with dysgraphia",
+          outro: "."
         }
       ]
     },

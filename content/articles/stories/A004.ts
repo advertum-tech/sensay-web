@@ -4,10 +4,10 @@ export const macDictation: StorySource = {
   id: "A004",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-20T17:23:37Z",
   topic: "macOS",
   headline: ["Voice typing", "on a Mac"],
-  summary: "Turn on Dictation in System Settings → Keyboard. Click in a note, use the shortcut shown under Dictation, speak and press Escape to finish. If Voice Control is on, use its dictation feature instead.",
+  summary: "Turn on Dictation in System Settings → Keyboard. Click in a note, use the shortcut shown under Dictation, speak and press Escape to finish. Escape only ends that recording. To switch Dictation off, turn it off in the same Keyboard settings; to bring it back, turn it on there and click Enable. If Voice Control is on, it handles dictation itself: use it, or pause it in Accessibility settings if you don’t want it listening.",
   cover: {
     type: "comparison", title: "Two ways to put a sentence in Notes",
     criterion: "On a Mac",
@@ -15,7 +15,7 @@ export const macDictation: StorySource = {
     rows: [
       { label: "Setup", values: ["Turn on Dictation in Keyboard settings.", "Install the app. Allow Microphone and Accessibility."] },
       { label: "Start", values: ["Press your Dictation shortcut.", "Hold your Sensay activation key."] },
-      { label: "Finish", values: ["Press Escape.", "Release the key. Wait for the text."] },
+      { label: "Finish", values: ["Press Escape. To switch Dictation off, use Keyboard settings.", "Release the key. Wait for the text."] },
       { label: "Good fit", values: ["You want both hands free while you speak.", "You want to stop recording by lifting a finger."] },
     ],
   },
@@ -28,6 +28,18 @@ export const macDictation: StorySource = {
         "Open the Apple menu and choose System Settings → Keyboard. Scroll to Dictation, turn it on and confirm if asked. Check the language you plan to speak and read the Shortcut setting. You can change it here if the current combination is awkward.",
         "If you already use Voice Control, leave it on. It handles dictation itself, and the regular Dictation shortcut won’t start a second listener. Use Voice Control’s Dictation mode for the note below.",
         { intro: "For the available languages and ways to start and stop, see", link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac", label: "Apple’s guide to Dictation" },
+      ],
+    },
+    {
+      label: "Stop or turn off",
+      title: "End this recording, or switch Dictation off?",
+      body: [
+        "These are two different actions. Stopping ends the recording you’re in, and Dictation stays ready for next time. Turning it off removes Dictation until you switch it back on. The steps follow Apple’s Dictation guide, checked on December 20, 2026.",
+        "To stop the current recording, press Escape. The Microphone key, if your keyboard has one, or your Dictation shortcut also stops it. If you stop talking, Dictation stops by itself after 30 seconds without speech.",
+        "To turn Dictation off, open the Apple menu and choose System Settings → Keyboard. Scroll to Dictation. Before you switch it off, note the key combination shown next to Shortcut. Then turn Dictation off.",
+        "Check that it’s off. Click in a note and press the shortcut you noted. If no listening indicator appears, Dictation is off. Press the Microphone key briefly, not held down: holding it starts Siri if Siri is on.",
+        { intro: "If something still listens and types, open System Settings → Accessibility → Voice Control. Apple says that when Voice Control is on, it handles dictation instead of the standard feature, so turning Dictation off won’t silence it. Apple’s Voice Control guide, checked on December 20, 2026, describes pausing it so your words aren’t treated as commands or dictation. See", link: "https://support.apple.com/en-gb/guide/mac-help/mh40719/mac", label: "Pause or resume Voice Control", outro: ". To switch Voice Control off entirely, look for its control on that Voice Control settings page." },
+        "To turn Dictation back on, return to System Settings → Keyboard → Dictation, turn it on and click Enable. If you’re asked whether to improve Siri and Dictation, choose either answer. Check the Shortcut setting, then press it in a note and say “The spare pots are under the bench.” Press Escape when you finish.",
       ],
     },
     {

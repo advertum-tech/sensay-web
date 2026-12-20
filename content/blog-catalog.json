@@ -401,7 +401,8 @@
     "title": "Why Voice Typing Uses the Wrong Language—and What to Check",
     "edition": "balanced",
     "figures": [
-      "decision-tree"
+      "decision-tree",
+      "flowchart"
     ]
   },
   {
@@ -475,7 +476,8 @@
     "title": "How to Choose Meeting Transcription Software for Live Calls",
     "edition": "balanced",
     "figures": [
-      "comparison"
+      "comparison",
+      "decision-tree"
     ]
   },
   {
@@ -493,7 +495,8 @@
     "title": "Dragon Alternatives for Dictation and Voice Control on Mac and Windows",
     "edition": "balanced",
     "figures": [
-      "comparison"
+      "comparison",
+      "flowchart"
     ]
   },
   {
@@ -3855,6 +3858,27 @@
     "edition": "balanced",
     "figures": [
       "comparison",
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A426",
+    "slug": "speech-to-text-for-dysgraphia",
+    "title": "How to Draft and Edit Text by Voice With Dysgraphia",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
+      "before-after",
+      "comparison"
+    ]
+  },
+  {
+    "id": "A427",
+    "slug": "dictation-openoffice-writer",
+    "title": "How to Dictate in Apache OpenOffice Writer",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
       "decision-tree"
     ]
   }

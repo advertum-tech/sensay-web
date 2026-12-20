@@ -432,6 +432,8 @@ import { story424 } from "@/content/articles/stories/A424";
 import { story422 } from "@/content/articles/stories/A422";
 import { story423 } from "@/content/articles/stories/A423";
 import { story425 } from "@/content/articles/stories/A425";
+import { story426 } from "@/content/articles/stories/A426";
+import { story427 } from "@/content/articles/stories/A427";
 
 export const secondBatch = [bugReport, editingTime, voiceMessage, numbers, codingLoop, keyboard, handover, dialogue, timingTest, segment];
 const platformGuides = [macDictation, windowsDictation, linuxOptions];
@@ -540,7 +542,7 @@ const releaseEleven = [
   story294,
 ];
 const promotionQueue = [
-  story424, story422, story423, story425,
+  story424, story422, story423, story425, story426, story427,
 ];
 const sources = [
   latency, email, firstDraft, ...platformGuides,
