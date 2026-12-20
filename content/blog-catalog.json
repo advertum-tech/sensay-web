@@ -1828,7 +1828,7 @@
   {
     "id": "A202",
     "slug": "best-dictation-software-for-writers",
-    "title": "Mac Dictation for Writers Who Need Consistent Character Names",
+    "title": "Dictation for Writers: Character Names on Mac, Windows and Linux",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -3842,6 +3842,16 @@
     "id": "A423",
     "slug": "dictation-software-for-small-business",
     "title": "How to Choose Dictation Software for a Small Business",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A425",
+    "slug": "macwhisper-alternatives",
+    "title": "MacWhisper Alternatives for Dictation and Audio Files",
     "edition": "balanced",
     "figures": [
       "comparison",

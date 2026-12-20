@@ -4,7 +4,7 @@ export const story036: StorySource = {
   id: "A036",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-19T20:15:00Z",
+  updatedAt: "2026-12-20T16:25:00Z",
   topic: "Desktop comparisons",
   headline: [
     "Superwhisper alternatives",
@@ -130,6 +130,12 @@ export const story036: StorySource = {
           storyId: "A077",
           label: "free Mac options",
           outro: " if you dictate every day."
+        },
+        {
+          intro: "If you’re leaving MacWhisper and also transcribe recordings, compare",
+          storyId: "A425",
+          label: "MacWhisper alternatives for dictation and audio files",
+          outro: ". Superwhisper needs Pro to transcribe a file."
         },
         {
           intro: "On Linux, Handy offers AppImage, DEB and RPM packages for x64 and ARM. Its",
