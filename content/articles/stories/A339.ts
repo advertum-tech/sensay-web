@@ -4,12 +4,13 @@ export const story339: StorySource = {
   id: "A339",
   status: "published",
   publishedAt: "2026-12-15T11:26:13Z",
+  updatedAt: "2026-12-19T20:20:00Z",
   topic: "Comparing data flows",
   headline: [
     "Local or cloud dictation?",
     "What changes for your data"
   ],
-  summary: "With on-device recognition, the model can process speech on your computer. With cloud recognition, a remote service receives audio. Compare what happens to the original recording, the transcript and the document separately. Moving recognition alone leaves other copies to check.",
+  summary: "With on-device recognition, the model can process speech on your computer. With cloud recognition, a remote service receives audio. Compare what happens to the original recording, the transcript and the document separately. Cloud apps such as Wispr Flow and Typeless can also keep audio on your computer for retries, and a retry sends it to the service again.",
   cover: {
     type: "comparison",
     title: "One shopping list, two recognition modes",
@@ -53,7 +54,44 @@ export const story339: StorySource = {
       title: "Account for the visible copy",
       body: [
         "Imagine the shopping list syncs with the household. Even if speech recognition happened entirely on the laptop, the notes app could still deliver the written reminder to the tablet. Seeing those words tells you that the text got there. It doesn’t tell you how the speech was processed.",
-        "Try mapping the same note with hosted recognition. The service now receives audio to make the words. Find out what the provider retains, for how long and under which settings. The laptop might also keep its own history. Don’t fill in either answer from the other."
+        "Now map the same note in two cloud apps. We read Wispr Flow and Typeless documentation on December 19, 2026. We didn’t run either app, so these are the places to check, not observed results.",
+        {
+          intro: "In Wispr Flow,",
+          link: "https://wisprflow.ai/data-controls",
+          label: "transcription always happens in the cloud",
+          outro: ". Flow also uses the name of the app you’re dictating in and the text around the cursor. A setting called Dictation Cloud Storage decides whether Wispr keeps transcripts, audio and history on its servers. The page doesn’t state its default, so open Flow’s settings and note whether it’s on before you dictate private notes."
+        },
+        {
+          intro: "On the laptop, Flow’s History keeps the audio so you can",
+          link: "https://docs.wisprflow.ai/articles/2503460374-retry-failed-transcriptions",
+          label: "retry a failed transcription",
+          outro: ". If the connection drops while you speak, recording continues. Retry needs a connection and sends that saved audio for transcription again. It works only on the computer you recorded on. If local storage is turned off, no audio is saved for recovery."
+        },
+        {
+          intro: "Clearing Flow’s History on the laptop",
+          link: "https://docs.wisprflow.ai/articles/4465314211-delete-transcripts-and-history-in-wispr-flow",
+          label: "doesn’t remove copies",
+          outro: " already uploaded to the cloud. Check the cloud storage setting separately."
+        },
+        {
+          intro: "Typeless also",
+          link: "https://www.typeless.com/data-controls",
+          label: "transcribes in the cloud",
+          outro: ". It sends your audio with limited context, such as the app you’re using and relevant text in it. Typeless says the server discards both once the result reaches your device. History text stays on the laptop unless you turn on cloud sync."
+        },
+        {
+          intro: "In",
+          link: "https://www.typeless.com/help/quickstart/history-and-dictionary",
+          label: "Typeless History",
+          outro: " keeps each dictation on the laptop. You can download its original audio, or retry it with the same audio if it didn’t go through, which sends that audio to the cloud again. The Typeless help pages we read don’t say what happens if the connection drops mid-dictation. Test that with a harmless line before you rely on it."
+        },
+        "So for “buy a birthday candle”, write down four places per app: the audio on the laptop, the text in its History, any cloud copy, and the shared note. Recognition in the cloud is only one of them. Don’t fill in one app’s answer from the other.",
+        {
+          intro: "Sensay’s hosted recognition sends the recording to a speech service over the network. In",
+          storyId: "A338",
+          label: "Sensay for Mac 0.3.1",
+          outro: ", a retry from History goes to the service selected when the retry is sent. If you recorded in Local mode and then switch to a hosted mode, a retry sends that recording to the hosted service. Reporting a mistake sends the saved recording and text to Sensay, even in Local mode."
+        }
       ]
     },
     {

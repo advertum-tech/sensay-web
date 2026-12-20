@@ -306,7 +306,7 @@
   {
     "id": "A034",
     "slug": "wispr-flow-alternatives",
-    "title": "Wispr Flow Alternatives for Windows x64 and Linux ARM64",
+    "title": "Wispr Flow Alternatives for Mac, Windows and Linux",
     "edition": "balanced",
     "figures": [
       "comparison",
@@ -325,7 +325,7 @@
   {
     "id": "A036",
     "slug": "superwhisper-alternatives",
-    "title": "Superwhisper Alternatives for Windows 11 Dictation",
+    "title": "Superwhisper Alternatives for Windows, Mac and Linux",
     "edition": "balanced",
     "figures": [
       "comparison"
@@ -3815,6 +3815,37 @@
     "edition": "editorial",
     "figures": [
       "mind-map"
+    ]
+  },
+  {
+    "id": "A424",
+    "slug": "typeless-alternatives",
+    "title": "Typeless vs Wispr Flow: Typeless Alternatives for Desktop Dictation",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
+      "before-after",
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A422",
+    "slug": "opencode-voice-input",
+    "title": "How to Dictate a Prompt in OpenCode",
+    "edition": "balanced",
+    "figures": [
+      "flowchart",
+      "decision-tree"
+    ]
+  },
+  {
+    "id": "A423",
+    "slug": "dictation-software-for-small-business",
+    "title": "How to Choose Dictation Software for a Small Business",
+    "edition": "balanced",
+    "figures": [
+      "comparison",
+      "decision-tree"
     ]
   }
 ]

@@ -428,6 +428,9 @@ import { story296 } from "@/content/articles/stories/A296";
 import { story295 } from "@/content/articles/stories/A295";
 import { story274 } from "@/content/articles/stories/A274";
 import { story294 } from "@/content/articles/stories/A294";
+import { story424 } from "@/content/articles/stories/A424";
+import { story422 } from "@/content/articles/stories/A422";
+import { story423 } from "@/content/articles/stories/A423";
 
 export const secondBatch = [bugReport, editingTime, voiceMessage, numbers, codingLoop, keyboard, handover, dialogue, timingTest, segment];
 const platformGuides = [macDictation, windowsDictation, linuxOptions];
@@ -535,11 +538,14 @@ const releaseEleven = [
   story289, story290, story296, story295, story274,
   story294,
 ];
+const promotionQueue = [
+  story424, story422, story423,
+];
 const sources = [
   latency, email, firstDraft, ...platformGuides,
   ...secondBatch, recovery, office, shortcut, desktop, speech, notes, refactor, ...nextBatch, ...nextTen,
   ...releaseTwo, ...releaseThree, ...releaseFour, ...releaseFive, ...releaseSix, ...releaseSeven,
-  ...releaseEight, ...releaseNine, ...releaseTen, ...releaseEleven,
+  ...releaseEight, ...releaseNine, ...releaseTen, ...releaseEleven, ...promotionQueue,
 ];
 const planById = new Map((getLocalPlan() ?? catalog).map(row => [row.id, row]));
 export const showBlogLink = preview || sources.some(item => item.status === "published");
