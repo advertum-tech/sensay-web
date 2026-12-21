@@ -4,12 +4,13 @@ export const story242: StorySource = {
   id: "A242",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
+  updatedAt: "2026-12-21T15:18:30Z",
   topic: "Claude Desktop",
   headline: [
     "Dictate and edit a prompt",
     "in Claude Desktop"
   ],
-  summary: "On macOS 14 or later, Claude Desktop’s quick entry can take dictation through an optional Caps Lock shortcut. Stop recording before editing. On Windows 11, try Win + H in Claude’s regular message box. Review the recipient in the prompt before sending.",
+  summary: "On macOS 14 or later, Claude Desktop’s quick entry can take dictation through an optional Caps Lock shortcut. Stop recording before editing. On Windows 11, try Win + H in Claude’s regular message box. Review the recipient in the prompt before sending. Dictating into Claude Code in a terminal has its own guide, linked at the start of the steps.",
   cover: {
     type: "flowchart",
     title: "A Mac quick entry draft",
@@ -38,6 +39,13 @@ export const story242: StorySource = {
       label: "Mac shortcut",
       title: "Keep the prompt open",
       body: [
+        "The steps in this section and the next are for the Claude Desktop app on a Mac. For Windows 11, see the last section.",
+        {
+          intro: "If you dictate into Claude Code in a terminal rather than the desktop app, follow",
+          storyId: "A224",
+          label: "voice input for Claude Code and other terminal chats",
+          outro: " instead."
+        },
         {
           intro: "Follow",
           link: "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac",
@@ -67,7 +75,7 @@ export const story242: StorySource = {
           intro: "The quick entry steps above are for Mac. On Windows 11, click inside a new Claude message, use",
           link: "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
           label: "Win + H",
-          outro: " while online and stop with the microphone control. On a Mac where you want to keep Caps Lock, use the system Dictation shortcut in the focused message box and stop with Escape."
+          outro: " while online and stop with the microphone control. On a Mac where you want to keep Caps Lock, click in the message box, press the Dictation shortcut shown in System Settings → Keyboard → Dictation and stop with Escape."
         },
         "Verify the prompt is editable before adding the source. If the box stays empty, try the same words in a blank note and paste the checked request."
       ]

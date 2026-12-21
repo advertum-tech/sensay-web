@@ -4,7 +4,7 @@ export const story040: StorySource = {
   id: "A040",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-21T15:19:06Z",
   topic: "Windows alternatives",
   headline: [
     "Windows voice typing",
@@ -100,6 +100,17 @@ export const story040: StorySource = {
           label: "Handy’s local recognition",
           outro: ". Check model size, language, company policy and the PC’s ability to run it. An online hold shortcut alone won’t meet an offline requirement."
         }
+      ]
+    },
+    {
+      label: "Second app",
+      title: "Repeat one label in Notepad and an email draft",
+      body: [
+        "A clean line in one editor doesn’t tell you how a tool behaves in your other apps. Take one label, “green check,” and repeat it in two places: an empty Notepad file and a new email draft. Leave the To field of the draft empty and don’t press Send. The test only needs the message body.",
+        "Start with Win + H. In Notepad, click in the empty file, press Win + H, say “green check” and stop the microphone. In the email draft, click in the message body and do the same. Then switch to the desktop app you picked, Wispr Flow or Sensay. Click in the same two places, hold its shortcut, say “green check,” release and wait before you click anywhere else. Flow’s default is Ctrl + Windows. Sensay’s public pages don’t name a default shortcut, so look it up in the app first.",
+        "Write one of three results after each try. Inserted: the words appeared at the cursor. Pasted by hand: nothing appeared, and you had to paste or retype the words yourself. Other field: the words landed somewhere else, such as Subject, To or a search box. If they landed in To, delete them before you do anything else.",
+        { label: "Results for “green check”", template: "Tool | Notepad | Email draft (To left empty)\nWin + H | [Inserted / Pasted by hand / Other field] | [Inserted / Pasted by hand / Other field]\n[Desktop app] | [Inserted / Pasted by hand / Other field] | [Inserted / Pasted by hand / Other field]" },
+        "Choose the tool with Inserted in both columns. If both tools have a Pasted by hand or Other field result, repeat those tries once with the cursor clearly placed in the message body. If the results stay the same, choose the tool with fewer extra steps. If both tools pass everywhere, keep Win + H unless holding a key worked better for you in the three-label test. Win + H needs no install."
       ]
     }
   ],

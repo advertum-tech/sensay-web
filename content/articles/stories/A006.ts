@@ -4,10 +4,10 @@ export const windowsDictation: StorySource = {
   id: "A006",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-21T15:14:43Z",
   topic: "Windows 11",
   headline: ["Voice typing", "in Windows 11"],
-  summary: "Windows 11 has built-in voice typing. If online speech recognition is allowed, connect to the internet, check your mic and match the input language to your speech. Click in a text box, press Win + H and wait for “Listening.”",
+  summary: "Windows 11 has built-in voice typing. If online speech recognition is allowed, connect to the internet, check your mic and match the input language to your speech. Click in a text box, press Win + H and wait for “Listening.” To stop the current session, click the microphone or say “Stop listening.” To stop the voice typing launcher from appearing in text boxes, press Win + H, open the gear icon on the voice typing panel and switch off Voice typing launcher.",
   cover: {
     type: "flowchart", title: "Windows 11 test in Notepad with online speech allowed",
     steps: [
@@ -21,10 +21,12 @@ export const windowsDictation: StorySource = {
   chapters: [
     {
       label: "No installation",
-      title: "Start with four harmless words",
+      title: "Press Win + H and say four harmless words",
       body: [
         "If your workplace allows online speech recognition, open Notepad from Start and click in a blank document. Keep customer names and other work details out of the test. For the English example, use a supported English input language. Windows key + Space cycles through the installed options.",
         "Hold the Windows logo key and tap H. Let go of both keys. Wait for “Listening,” then say “Bring the red folder.” Click the microphone on the voice typing panel to stop. You should be able to put the cursor between “red” and “folder” in Notepad.",
+        { intro: "Stopping and hiding are two different actions. To stop the current session, click the microphone on the panel or say “Stop listening.” Press Win + H to start a new session. To stop the launcher from showing up whenever you click in a text box, press Win + H to open the voice typing panel and select its gear icon. In", link: "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc", label: "Microsoft’s list of voice typing settings", outro: ", Voice typing launcher is the setting that lets you quickly use voice typing in a text box. Switch it off, click in a new text box and check that the launcher no longer appears. If the gear menu doesn’t list this setting, that guide describes no other way to hide the launcher. Stop each session with the microphone, and on a managed PC ask IT whether the setting is restricted." },
+        { intro: "These steps cover the voice typing panel that Win + H opens. If a different speech tool started, check whether it’s", storyId: "A083", label: "Windows Voice Access", outro: ". Its steps are in that guide." },
         { intro: "Check the supported languages and controls in", link: "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc", label: "Microsoft’s voice typing guide" },
       ],
     },

@@ -4,6 +4,7 @@ export const ubuntuDictation: StorySource = {
   id: "A009",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
+  updatedAt: "2026-12-21T15:17:24Z",
   topic: "Ubuntu",
   headline: ["Set up voice dictation", "on Ubuntu"],
   summary: "For Sensay on Ubuntu Desktop, match the DEB to your system’s architecture. Install it with APT, check the microphone and activation key, then dictate into a blank editor. The hosted speech service needs an internet connection.",
@@ -52,6 +53,9 @@ export const ubuntuDictation: StorySource = {
       body: [
         "Click in a blank document in Text Editor. Hold your activation key, say “The library opens at ten” and release the key. Stay in the editor until the result arrives. If the line appears there, you’ve checked recording, recognition and insertion in this application.",
         { intro: "If the editor stays empty, run sensay history. A matching transcript means you can", storyId: "A139", label: "recover the words and check the paste", outro: ". If there’s an error instead, check the speech service and connection. If there’s no new entry, recheck the activation key and the microphone before trying again." },
+        { intro: "Next, repeat the line in a text editor inside Terminal. In Terminal, type nano library-note.txt by hand and press Enter. The", link: "https://www.nano-editor.org/dist/latest/nano.html", label: "nano manual", outro: " gives nano [FILE] as the usual way to start it. If nano isn’t installed, open the terminal editor you already use and switch it to the mode where typed letters go into the text. Wait until the editor fills the window and the cursor sits in the empty draft. Type one letter by hand and delete it. If it appeared in the draft, the cursor is in the text. Then hold your activation key, say “The library opens at ten” and release. The help lines at the bottom of nano show its commands." },
+        "Dictate only after the cursor is inside the draft. Don’t dictate at the shell prompt, where commands are typed, and don’t try to run commands by voice. A dictated line that lands at the prompt can run as a command.",
+        { intro: "Read the two signals separately. A new History entry means Sensay recognized your speech. A line under the cursor in the draft means the text was inserted. If History has the line and the draft is empty, open History from the tray menu, choose “Copy the text” on the matching row and paste it into the draft. In GNOME Terminal,", link: "https://help.gnome.org/users/gnome-terminal/stable/txt-copy-paste.html.en", label: "the copy and paste help", outro: " says to right-click and select Paste, or press Shift + Ctrl + V. Ctrl + V doesn’t paste there. In another terminal, use the Paste item in its menu. These keys are for your own paste. Whether automatic insertion reaches a terminal editor on your desktop is what this test shows." },
       ],
     },
   ],

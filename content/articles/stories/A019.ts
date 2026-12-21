@@ -4,7 +4,7 @@ export const docsVoice: StorySource = {
   id: "A019",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-21T15:15:25Z",
   topic: "Google Docs",
   headline: ["Voice typing", "in Google Docs"],
   summary: "In an editable Google Doc, choose Tools → Voice typing, pick your language and click the microphone. Click it again to stop. If you also write in other apps, try your computer’s built-in dictation in both places before installing another tool.",
@@ -28,6 +28,7 @@ export const docsVoice: StorySource = {
         "Click where the paragraph should begin. Choose Tools → Voice typing. Select English in the microphone box for this example and click the mic. Allow microphone access for Docs if prompted and permitted.",
         "Say “The side entrance opens at eight. Pick up a name tag from the desk.” Click the mic again to stop. Read the paragraph before fixing the punctuation by hand. Did you get the side entrance, the opening time and the desk?",
         "If the menu item is missing, check that you’re editing a document in a supported browser. A work or school administrator can disable the feature. If the mic stays silent, check the site’s microphone permission and the browser’s access in your system settings. Ask your administrator about any restrictions.",
+        { intro: "If the menu item is still missing or the mic stays silent after those checks, work through", storyId: "A312", label: "the menu, microphone and cursor checks for Docs voice typing", outro: "." },
       ],
     },
     {

@@ -4,7 +4,7 @@ export const story077: StorySource = {
   id: "A077",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-21T15:13:11Z",
   topic: "Mac budget",
   headline: [
     "Free dictation for",
@@ -37,7 +37,7 @@ export const story077: StorySource = {
         label: "Sensay beta",
         values: [
           "Hold to record on macOS 13+.",
-          "Hosted mode needs internet. Free during beta.",
+          "Free lists 7,000 words a week, so 2,100 leaves 4,900. Check how retries count. Needs internet. Free in beta.",
         ],
       },
     ]
@@ -53,7 +53,13 @@ export const story077: StorySource = {
           intro: "On December 15, 2026,",
           link: "https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment",
           label: "Wispr Flow Free",
-          outro: " had a weekly allowance. After the trial, sign in on your Mac and look for your plan and weekly usage in Settings. Exactly 2,100 available words would leave no room for an extra 50-word note. Your own speaking sample gives a better estimate than a fixed conversion from minutes."
+          outro: " had a weekly allowance. After the trial, sign in on your Mac and look for your plan and weekly usage in Settings. Use the number your account shows. If it showed exactly 2,100 words, there would be no room for an extra 50-word note. Your own speaking sample gives a better estimate than a fixed conversion from minutes."
+        },
+        {
+          intro: "Sensay Free has a fixed weekly figure. As of December 21, 2026,",
+          link: "https://www.sensay.app/#start-for-free",
+          label: "the Sensay plan list",
+          outro: " shows 7,000 words a week on Free. Your 2,100 words fit, with 4,900 left for retries and extra notes. The same list says every plan is free during the private beta and prices will be announced at launch, so treat 7,000 as a beta figure. The page doesn’t say how retries are counted. Check the counter in the app after a week of notes."
         }
       ]
     },

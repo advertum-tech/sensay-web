@@ -4,7 +4,7 @@ export const story377: StorySource = {
   id: "A377",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-20T17:06:00Z",
+  updatedAt: "2026-12-21T15:10:34Z",
   topic: "Desktop writing",
   headline: [
     "Choosing speech to text",
@@ -63,13 +63,25 @@ export const story377: StorySource = {
           intro: "",
           link: "https://github.com/cjpais/Handy",
           label: "Handy",
-          outro: " offers local recognition on Windows, macOS and Linux after you install a model. Allow time and disk space for that download. Try it first when audio needs to stay on the machine."
+          outro: " offers local recognition on Windows, macOS and Linux after you install a model. Allow time and disk space for that download. Try it first when audio needs to stay on the machine. For Ubuntu, its README says to download a release and install the .deb with APT. It doesn’t name ARM64, so on an ARM64 laptop check the file names on the releases page before you count on it."
         },
         {
           intro: "For",
           link: "https://www.sensay.app/facts",
           label: "Sensay",
           outro: ", check your machine first. The desktop builds cover macOS 13 or later, x64 Windows 10 and 11, and x86_64 or ARM64 Linux. In hosted mode you send audio over the network. Hold your recording key and release it when the sentence ends. Sensay is free during the private beta."
+        },
+        {
+          intro: "Here’s how that check picks a file. Suppose your laptop runs Ubuntu. Open a terminal and run uname -m. If it prints aarch64, your processor is ARM64. On the",
+          link: "https://www.sensay.app/download",
+          label: "Sensay Downloads page",
+          outro: ", choose the Debian or Ubuntu package format and the ARM64 processor. If it prints x86_64, choose x86_64 instead. Any other result means none of Sensay’s Linux files fits that machine."
+        },
+        {
+          intro: "To install that package and dictate a first line into an editor, follow",
+          storyId: "A009",
+          label: "setting up voice dictation on Ubuntu",
+          outro: "."
         }
       ]
     },

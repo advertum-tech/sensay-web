@@ -4,16 +4,16 @@ export const story059: StorySource = {
   id: "A059",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-15T16:22:09Z",
+  updatedAt: "2026-12-21T15:15:11Z",
   topic: "Mac keyboards",
   headline: [
     "Which key should you hold",
     "for dictation on a Mac?"
   ],
-  summary: "Find your Mac dictation shortcut in System Settings → Keyboard → Dictation. Try it in TextEdit and press Escape to stop. Sensay has a separate hold key. Choose one that leaves your usual layout switch and symbols available.",
+  summary: "Find your Mac dictation shortcut in System Settings → Keyboard → Dictation. Without a Globe key, choose Edit → Start Dictation in an app that lists it, or pick another shortcut there. Try it in TextEdit and press Escape to stop. Sensay has a separate hold key. Choose one that leaves your usual layout switch and symbols available.",
   cover: {
     type: "comparison",
-    title: "Which key can you spare?",
+    title: "Which key can you spare for Sensay?",
     criterion: "Check",
     options: [
       {
@@ -59,6 +59,12 @@ export const story059: StorySource = {
           link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",
           label: "Apple Dictation shortcut",
           outro: " separately. Run the shortcut shown there and dictate the product name. Press Escape and check that the name is editable. If you only needed Apple Dictation, you can stop here. Sensay has its own key selector."
+        },
+        {
+          intro: "If your keyboard has no Globe or Fn key, first check that Dictation is turned on in System Settings → Keyboard. Then start it from the menu. In the app you’re typing in, open the Edit menu. If it lists Start Dictation, choose it, dictate the product name and press Escape. If it doesn’t, go back to Keyboard → Dictation, click the Shortcut pop-up menu and choose a shortcut you can press on this keyboard. Apple’s",
+          link: "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",
+          label: "Dictation guide",
+          outro: " gives Edit > Start Dictation as an alternative to the keyboard shortcut. This menu item starts Apple Dictation only, not Sensay, which records while you hold its key."
         }
       ]
     },
