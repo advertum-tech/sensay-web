@@ -1,5 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 import { showBlogLink } from "@/app/blog/stories";
+import { CONSENT_REQUIRED } from "@/app/consent/consent";
+import CookieSettingsButton from "@/app/consent/CookieSettingsButton";
 import SiteNavigation from "./SiteNavigation";
 
 // On the landing page the dark speech bubble starts above the footer, behind the final CTA.
@@ -14,9 +17,18 @@ export default function LandingFooter({ attached = false }: { attached?: boolean
       {showBlogLink && <SiteNavigation footer />}
 
       {/* Tagline */}
-      <p className="text-center font-['Inter',sans-serif] text-[13px] leading-[28px] uppercase text-[#bfb9ac] mb-6 md:mb-8">
+      <p className={`text-center font-['Inter',sans-serif] text-[13px] leading-[28px] uppercase text-[#bfb9ac] ${CONSENT_REQUIRED ? "" : "mb-6 md:mb-8"}`}>
         <span className="font-bold">Sensay</span><span className="font-medium"> — voice dictation AI &nbsp;·&nbsp; Developed by </span><a href="https://advertum.com" target="_blank" rel="noopener noreferrer" className="font-medium hover:underline">Advertum</a>
       </p>
+
+      {/* Privacy policy and consent settings — English site only */}
+      {CONSENT_REQUIRED && (
+        <p className="text-center font-['Inter',sans-serif] text-[13px] font-medium leading-[28px] uppercase text-[#bfb9ac] mb-6 md:mb-8">
+          <Link href="/privacy" className="underline underline-offset-4 hover:text-white">Privacy Policy</Link>
+          {" "}&nbsp;·&nbsp;{" "}
+          <CookieSettingsButton className="cursor-pointer uppercase underline underline-offset-4 hover:text-white" />
+        </p>
+      )}
 
       {/* Divider — full wrapper width via negative margin */}
       <div className="border-t border-white/20 mb-8 md:mb-10 -mx-5 md:-mx-12 xl:-mx-[100px]" />
