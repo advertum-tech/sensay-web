@@ -106,6 +106,8 @@ const gtag: (...command: unknown[]) => void = function () {
 
 // The Google tag script was added to this page.
 let googleTagAdded = false;
+// The visitor's consent is in force for Google Analytics right now.
+let googleCollecting = false;
 
 // The Google tag holds some events for a few seconds before it sends them and has no command to
 // drop them. While consent is withdrawn, requests of this tab to Google Analytics are answered
@@ -143,6 +145,7 @@ const googleProvider: AnalyticsProvider = {
   start() {
     if (!googleId) return;
     const w = googleGlobals();
+    googleCollecting = true;
     googleRequestsBlocked = false;
     w[`ga-disable-${googleId}`] = false;
     if (googleTagAdded) {
@@ -167,6 +170,7 @@ const googleProvider: AnalyticsProvider = {
   },
   stop() {
     if (!googleId) return;
+    googleCollecting = false;
     if (googleTagAdded) {
       // Google's own switch: with it the tag creates no new events and writes no cookies.
       googleGlobals()[`ga-disable-${googleId}`] = true;
@@ -206,4 +210,17 @@ function apply() {
 export function startAnalytics() {
   apply();
   if (CONSENT_REQUIRED) subscribeConsent(apply);
+}
+
+// Parameters of a site event. Google Analytics takes only plain values.
+export type EventParams = Record<string, string | number>;
+
+// Sends one site event, with the same name and parameters, to every analytics system that is
+// collecting on this page. Before the visitor accepts and after consent is withdrawn nothing is
+// sent and nothing is queued for later. `posthogOnly` holds properties for PostHog alone.
+export function trackEvent(name: string, params: EventParams = {}, posthogOnly: Record<string, unknown> = {}) {
+  if (typeof window === "undefined" || disabled) return;
+  // After a withdrawal the library is still loaded, and drops the event itself.
+  if (posthog.__loaded) posthog.capture(name, { ...params, ...posthogOnly });
+  if (googleCollecting) gtag("event", name, params);
 }

@@ -6,22 +6,13 @@ import { SiApple } from "react-icons/si";
 import { FaWindows, FaLinux } from "react-icons/fa";
 import { HiOutlineDownload } from "react-icons/hi";
 import DownloadAlert from "./DownloadAlert";
-import { reachGoal } from "@/app/utils/reachGoal";
+import { trackDownloadClick } from "@/app/utils/reachGoal";
 import { locale } from "@/app/locales";
 import { getDownloadUrl } from "@/app/utils/downloads";
 
 const CORAL = "#ff4422";
 const MUTED = "#888888";
 const SANS = "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif";
-
-const platformParamMap: Record<Platform, Record<string, boolean>> = {
-  "mac-arm": { mac_arm: true },
-  "mac-x64": { mac_x64: true },
-  windows:   { windows: true },
-  "linux-x64":   { linux_x64: true },
-  "linux-arm64": { linux_arm64: true },
-  unknown:   { other: true },
-};
 
 const t = locale.heroDownload;
 
@@ -52,7 +43,8 @@ export default function HeroDownload() {
   const downloadUrl = getDownloadUrl(platform);
 
   function handleDownloadClick() {
-    reachGoal("click_download_button", { platform: platformParamMap[platform] });
+    // Without a direct file the button only opens the dialog, and that is not a download.
+    if (downloadUrl) trackDownloadClick(platform, downloadUrl, "old_landing_button");
     setShowAllPlatforms(false);
     setAlertVisible(true);
   }

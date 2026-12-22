@@ -60,3 +60,8 @@ export function linuxArchOf(platform: Platform): LinuxArch | null {
 export function getDownloadUrl(platform: Platform): string | null {
   return downloadUrls[platform];
 }
+
+// The installer type, taken from the file extension: "dmg", "exe", "deb", "rpm" or "appimage".
+export function downloadFormat(url: string): string {
+  return url.slice(url.lastIndexOf(".") + 1).toLowerCase();
+}

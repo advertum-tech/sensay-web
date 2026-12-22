@@ -238,7 +238,7 @@ export default function Pricing() {
           {/* Foundation CTA — one shared button for every plan (same intent as the header CTA),
               sitting as the base the cards rest on. No per-card purchase button. */}
           <div className="mt-5">
-            <PrimaryDownload platform={platform} openPicker={handleOtherPlatforms} />
+            <PrimaryDownload platform={platform} location="pricing_button" openPicker={handleOtherPlatforms} />
             <button
               type="button"
               onClick={handleOtherPlatforms}
@@ -262,6 +262,7 @@ export default function Pricing() {
             visible={pickerVisible}
             onClose={() => setPickerVisible(false)}
             platform={platform}
+            location="pricing_picker"
           />
 
         </div>

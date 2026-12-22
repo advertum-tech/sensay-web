@@ -111,7 +111,7 @@ export function StoryArticle({ story, list, root = "/blog", children }: Props) {
           <p>{cta[2]}</p>
         </div>
         <div className={p.install}>
-          <DownloadButton withDownloadPage><FiDownload aria-hidden="true" /> Download Sensay</DownloadButton>
+          <DownloadButton withDownloadPage location="article_picker"><FiDownload aria-hidden="true" /> Download Sensay</DownloadButton>
           <span>macOS · Windows · Linux</span>
         </div>
       </aside>

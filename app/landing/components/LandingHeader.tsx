@@ -20,7 +20,7 @@ export default function LandingHeader({ page = "home" }: { page?: "home" | "down
         </Link>
         {showBlogLink && <SiteNavigation />}
         {page === "journal" ? (
-          <DownloadButton withDownloadPage={showBlogLink} className={actionStyle}>Try free</DownloadButton>
+          <DownloadButton withDownloadPage={showBlogLink} className={actionStyle} location="header_picker">Try free</DownloadButton>
         ) : (
           <a href={page === "home" ? "#start-for-free" : "#platforms"} className={actionStyle}>Try free</a>
         )}

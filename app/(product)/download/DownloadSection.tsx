@@ -24,11 +24,11 @@ export default function DownloadSection({ children }: { children: ReactNode }) {
           </p>
         </div>
         <div className="md:max-lg:col-span-2">
-          <PrimaryDownload platform={platform} />
+          <PrimaryDownload platform={platform} location="download_page_button" />
           {children}
         </div>
       </div>
-      <DownloadPanel platform={platform} />
+      <DownloadPanel platform={platform} location="download_page_list" />
     </div>
   );
 }

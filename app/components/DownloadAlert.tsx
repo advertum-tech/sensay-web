@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { SiApple } from "react-icons/si";
 import { FaWindows, FaAppStoreIos, FaAndroid } from "react-icons/fa";
 import type { Platform } from "@/app/hooks/usePlatform";
-import { reachGoal } from "@/app/utils/reachGoal";
+import { trackDownloadClick } from "@/app/utils/reachGoal";
 import { locale } from "@/app/locales";
 import { getDownloadUrl } from "@/app/utils/downloads";
 import AnimatedSensayLogoHover from "@/app/landing/components/AnimatedSensayLogoHover";
@@ -20,7 +20,6 @@ const t = locale.downloadAlert;
 
 interface PlatformOption {
   key: Platform;
-  platform: Record<string, boolean>;
   icon: React.ReactNode;
   label: string;
 }
@@ -28,19 +27,16 @@ interface PlatformOption {
 const platformOptions: PlatformOption[] = [
   {
     key: "mac-arm",
-    platform: { mac_arm: true },
     icon: <SiApple size={18} />,
     label: "Mac (Apple Silicon)",
   },
   {
     key: "mac-x64",
-    platform: { mac_x64: true },
     icon: <SiApple size={18} />,
     label: "Mac (Intel)",
   },
   {
     key: "windows",
-    platform: { windows: true },
     icon: <FaWindows size={18} />,
     label: "Windows",
   },
@@ -151,7 +147,7 @@ export default function DownloadAlert({ visible, onClose, showAllPlatforms }: Do
                       key={opt.key}
                       href={url}
                       onClick={() => {
-                        reachGoal("click_download_button", { platform: opt.platform });
+                        trackDownloadClick(opt.key, url, "old_landing_list");
                       }}
                       style={{
                         ...commonRowStyle,

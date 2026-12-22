@@ -5,7 +5,7 @@ import { SiApple } from "react-icons/si";
 import { FaWindows, FaLinux, FaAppStoreIos, FaAndroid } from "react-icons/fa";
 import { HiOutlineDownload } from "react-icons/hi";
 import type { Platform } from "@/app/hooks/usePlatform";
-import { reachGoal } from "@/app/utils/reachGoal";
+import { trackDownloadClick, type DownloadLocation } from "@/app/utils/reachGoal";
 import { locale } from "@/app/locales";
 import { downloadUrls, linuxDownloads, buildVersions } from "@/app/utils/downloads";
 import AnimatedSensayLogoHover from "@/app/landing/components/AnimatedSensayLogoHover";
@@ -18,8 +18,6 @@ interface Chip {
   label: string;
   url: string | null;
   platform: Platform;
-  param: Record<string, boolean>;
-  format: string;
 }
 
 interface Row {
@@ -52,8 +50,8 @@ const cards: OsCard[] = [
         label: t.mac.diskImage,
         ext: ".dmg",
         chips: [
-          { label: t.mac.appleSilicon, url: downloadUrls["mac-arm"], platform: "mac-arm", param: { mac_arm: true }, format: "dmg" },
-          { label: t.mac.intel, url: downloadUrls["mac-x64"], platform: "mac-x64", param: { mac_x64: true }, format: "dmg" },
+          { label: t.mac.appleSilicon, url: downloadUrls["mac-arm"], platform: "mac-arm" },
+          { label: t.mac.intel, url: downloadUrls["mac-x64"], platform: "mac-x64" },
         ],
       },
     ],
@@ -70,7 +68,7 @@ const cards: OsCard[] = [
         label: t.windows.app,
         ext: ".exe",
         chips: [
-          { label: t.windows.x64, url: downloadUrls.windows, platform: "windows", param: { windows: true }, format: "exe" },
+          { label: t.windows.x64, url: downloadUrls.windows, platform: "windows" },
         ],
       },
     ],
@@ -92,8 +90,8 @@ const cards: OsCard[] = [
       label,
       ext,
       chips: [
-        { label: "x86_64", url: linuxDownloads[format].x86_64, platform: "linux-x64", param: { linux_x64: true }, format },
-        { label: "arm64", url: linuxDownloads[format].arm64, platform: "linux-arm64", param: { linux_arm64: true }, format },
+        { label: "x86_64", url: linuxDownloads[format].x86_64, platform: "linux-x64" },
+        { label: "arm64", url: linuxDownloads[format].arm64, platform: "linux-arm64" },
       ],
     })),
   },
@@ -108,9 +106,11 @@ interface DownloadPickerProps {
   visible: boolean;
   onClose: () => void;
   platform: Platform;
+  // Reported with each download click: where the button that opened the picker is placed.
+  location: DownloadLocation;
 }
 
-export default function DownloadPicker({ visible, onClose, platform }: DownloadPickerProps) {
+export default function DownloadPicker({ visible, onClose, platform, location }: DownloadPickerProps) {
   useEffect(() => {
     if (!visible) return;
     const handleKey = (e: KeyboardEvent) => {
@@ -127,13 +127,17 @@ export default function DownloadPicker({ visible, onClose, platform }: DownloadP
       onClick={onClose}
       className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/45 p-4"
     >
-      <DownloadPanel platform={platform} onClose={onClose} />
+      <DownloadPanel platform={platform} location={location} onClose={onClose} />
     </div>
   );
 }
 
 // The standalone page uses the same controls without dialog behavior or an inner scrollbar.
-export function DownloadPanel({ platform, onClose }: { platform: Platform; onClose?: () => void }) {
+export function DownloadPanel({ platform, location, onClose }: {
+  platform: Platform;
+  location: DownloadLocation;
+  onClose?: () => void;
+}) {
   const inline = !onClose;
   const Title = inline ? "h2" : "h3";
   const SystemName = inline ? "h3" : "span";
@@ -196,7 +200,7 @@ export function DownloadPanel({ platform, onClose }: { platform: Platform; onClo
                             href={chip.url}
                             aria-label={inline ? `Download Sensay ${card.version} for ${card.name} ${row.label} ${chip.label} ${row.ext}` : undefined}
                             onClick={() => {
-                              reachGoal("click_download_button", { platform: chip.param, format: chip.format });
+                              if (chip.url) trackDownloadClick(chip.platform, chip.url, location);
                             }}
                             className={`group/chip inline-flex items-center rounded-md border-[1.5px] px-2.5 py-1.5 text-[.74rem] font-semibold leading-tight tabular-nums transition-colors ${
                               chip.platform === platform
