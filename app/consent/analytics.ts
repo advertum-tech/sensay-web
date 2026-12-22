@@ -1,9 +1,11 @@
 import posthog from "posthog-js";
-import { CONSENT_REQUIRED, getConsent, subscribeConsent } from "./consent";
+import { CONSENT_REQUIRED, getConsent, googleConsentSignals, subscribeConsent } from "./consent";
 
 // Kill switch: NEXT_PUBLIC_DISABLE_ANALYTICS=true keeps analytics off whatever the visitor chose.
 const disabled = process.env.NEXT_PUBLIC_DISABLE_ANALYTICS === "true";
 const token = process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN;
+// Google Analytics 4 measurement ID, "G-...". Without it Google Analytics stays off.
+const googleId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const posthogConfig = { api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST, defaults: "2026-08-30" } as const;
 
 // Options the library adds to every fetch() it makes. An aborted signal put here cancels each
@@ -93,22 +95,111 @@ const posthogProvider: AnalyticsProvider = {
   },
 };
 
-// Google Analytics 4 joins this list later as one more provider (Consent Mode v2, Basic):
-// start() loads the Google tag and sends googleConsentSignals() from ./consent,
-// stop() sends the denied signals and deletes the "_ga" cookies with removeStored().
-const providers: AnalyticsProvider[] = [posthogProvider];
+// What the Google tag reads from window: its command queue and the "ga-disable-<ID>" switch.
+const googleGlobals = () => window as unknown as { dataLayer?: unknown[] } & Record<string, unknown>;
+
+// Queues a command for the Google tag. The tag expects the `arguments` object itself, not an array.
+const gtag: (...command: unknown[]) => void = function () {
+  // eslint-disable-next-line prefer-rest-params
+  googleGlobals().dataLayer?.push(arguments);
+};
+
+// The Google tag script was added to this page.
+let googleTagAdded = false;
+
+// The Google tag holds some events for a few seconds before it sends them and has no command to
+// drop them. While consent is withdrawn, requests of this tab to Google Analytics are answered
+// here and do not leave the browser. The wrappers are installed once, at the first withdrawal,
+// and pass every other request through unchanged.
+let googleRequestsBlocked = false;
+let googleGuardInstalled = false;
+
+function blockGoogleRequests() {
+  googleRequestsBlocked = true;
+  if (googleGuardInstalled) return;
+  googleGuardInstalled = true;
+  const toGoogleAnalytics = (target: unknown) => {
+    if (!googleRequestsBlocked) return false;
+    try {
+      const url = typeof target === "string" ? target : target instanceof URL ? target.href : (target as Request).url;
+      return /(^|\.)(google-analytics\.com|analytics\.google\.com)$/.test(new URL(url, window.location.href).hostname);
+    } catch {
+      return false;
+    }
+  };
+  const originalFetch = window.fetch;
+  window.fetch = (input, init) =>
+    toGoogleAnalytics(input) ? Promise.resolve(new Response(null, { status: 204 })) : originalFetch.call(window, input, init);
+  if (typeof navigator.sendBeacon === "function") {
+    const originalBeacon = navigator.sendBeacon;
+    navigator.sendBeacon = (url, data) => (toGoogleAnalytics(url) ? true : originalBeacon.call(navigator, url, data));
+  }
+}
+
+// Google Analytics 4 through gtag.js with Consent Mode v2 in Basic mode: the Google tag is not
+// loaded before consent, so nothing reaches Google until then. Page views, also on navigation
+// inside the site, are sent by the tag itself (Enhanced measurement of the GA4 web stream).
+const googleProvider: AnalyticsProvider = {
+  start() {
+    if (!googleId) return;
+    const w = googleGlobals();
+    googleRequestsBlocked = false;
+    w[`ga-disable-${googleId}`] = false;
+    if (googleTagAdded) {
+      // Consent given again on the same page. The page view of this page was already sent.
+      gtag("consent", "update", googleConsentSignals("granted"));
+      return;
+    }
+    googleTagAdded = true;
+    w.dataLayer = w.dataLayer || [];
+    // Order from Google's guide: default state, then the visitor's choice, then the tag config.
+    gtag("consent", "default", googleConsentSignals("denied"));
+    gtag("consent", "update", googleConsentSignals("granted"));
+    // No Google signals and no ad personalisation: the site has no ads.
+    gtag("set", "allow_google_signals", false);
+    gtag("set", "allow_ad_personalization_signals", false);
+    gtag("js", new Date());
+    gtag("config", googleId);
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(googleId);
+    document.head.appendChild(script);
+  },
+  stop() {
+    if (!googleId) return;
+    if (googleTagAdded) {
+      // Google's own switch: with it the tag creates no new events and writes no cookies.
+      googleGlobals()[`ga-disable-${googleId}`] = true;
+      // Events the tag already holds would still be sent within a few seconds.
+      blockGoogleRequests();
+      gtag("consent", "update", googleConsentSignals("denied"));
+    }
+    // _ga and _ga_<container id>.
+    removeStored(["_ga"]);
+  },
+};
+
+const providers: AnalyticsProvider[] = [posthogProvider, googleProvider];
+
+// Providers were started on this page.
+let running = false;
 
 function apply() {
   if (disabled) return;
   if (!CONSENT_REQUIRED) {
-    // sensayapp.ru, unchanged: PostHog starts whenever a token is configured.
+    // sensayapp.ru, unchanged: PostHog starts whenever a token is configured. No Google Analytics.
     if (token && !posthog.__loaded) posthog.init(token, posthogConfig);
     return;
   }
   const { status } = getConsent();
-  if (status === "granted") providers.forEach((provider) => provider.start());
-  // No answer yet: nothing starts, nothing stored earlier is read or deleted.
-  else if (status === "denied" || posthog.__loaded) providers.forEach((provider) => provider.stop());
+  if (status === "granted") {
+    providers.forEach((provider) => provider.start());
+    running = true;
+  } else if (status === "denied" || running) {
+    // No answer yet and nothing running: nothing stored earlier is read or deleted.
+    providers.forEach((provider) => provider.stop());
+    running = false;
+  }
 }
 
 // Runs once from instrumentation-client.ts, before the page becomes interactive.

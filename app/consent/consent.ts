@@ -1,9 +1,10 @@
 // Analytics consent for the English site: the stored choice, its expiry and change notifications.
-// One mechanism for every analytics provider: PostHog now, Google Analytics 4 later.
+// One mechanism for every analytics provider: PostHog and Google Analytics 4.
 
 // Bump when the banner text, the purposes or the list of analytics providers change.
 // A stored choice with another version is ignored and the banner asks again.
-export const CONSENT_VERSION = 1;
+// 1: PostHog. 2: PostHog and Google Analytics.
+export const CONSENT_VERSION = 2;
 export const CONSENT_TTL_DAYS = 180;
 
 // sensayapp.ru is built from the same code with NEXT_PUBLIC_SENSAY_LOCALE=ru (see app/locales).
@@ -143,8 +144,8 @@ export function closeConsentSettings() {
   update({ settingsOpen: false });
 }
 
-// Consent Mode v2 signals for Google tags, for the day Google Analytics 4 is connected in Basic mode:
-// the Google tag is loaded only after "granted", then receives these values through
+// Consent Mode v2 signals for the Google tag (Google Analytics 4, Basic mode, see analytics.ts):
+// the tag is loaded only after "granted", then receives these values through
 // gtag("consent", "default", ...) and gtag("consent", "update", ...).
 // Advertising signals stay denied: the site has no ads and no ad personalisation.
 export function googleConsentSignals(status: ConsentSnapshot["status"]) {

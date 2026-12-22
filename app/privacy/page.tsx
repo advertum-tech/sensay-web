@@ -20,7 +20,7 @@ const todo = [
   "The legal basis for each purpose.",
   "The full list of cookies and browser storage entries, with their lifetimes.",
   "How long analytics data is kept.",
-  "Every service that receives data. Google Analytics goes here before it is switched on, with a link to Google’s page on how it uses data from partner sites.",
+  "Every service that receives data, with its role and the country where the data is kept.",
   "Transfers outside the European Union and the EEA, if there are any.",
   "The rights of visitors, how to use them, and how to complain to the Estonian Data Protection Inspectorate.",
   "What the Sensay desktop apps and the dictation service process.",
@@ -51,9 +51,21 @@ export default function Privacy() {
           <div>
             <dt>What this website collects</dt>
             <dd>
-              If you accept analytics cookies, this website uses PostHog (EU cloud) to record which pages you open,
-              which buttons and links you click, and which download you choose. If you reject, or do not answer,
-              analytics does not run and no analytics cookies are set.
+              If you accept analytics cookies, this website uses two analytics services, PostHog (EU cloud) and
+              Google Analytics, to see how people use it: which pages you open, which buttons and links you click,
+              and which download you choose. If you reject, or do not answer, neither service runs and no analytics
+              cookies are set.
+            </dd>
+          </div>
+          <div>
+            <dt>Google Analytics</dt>
+            <dd>
+              Google Analytics is a service of Google. It shows us how many people visit this website, where they
+              come from and which pages they read. It sets two cookies, <code>_ga</code> and{" "}
+              <code>_ga_&lt;container-id&gt;</code>, each kept for up to 2 years, to tell visitors and visits
+              apart. Google signals and ad personalisation are switched off on this website. Google describes how
+              it uses data from sites that use its services at{" "}
+              <a className="underline underline-offset-4" href="https://business.safety.google/privacy/" rel="noopener noreferrer" target="_blank">business.safety.google/privacy</a>.
             </dd>
           </div>
           <div>
