@@ -6,6 +6,10 @@ const disabled = process.env.NEXT_PUBLIC_DISABLE_ANALYTICS === "true";
 const token = process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN;
 const posthogConfig = { api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST, defaults: "2026-08-30" } as const;
 
+// Options the library adds to every fetch() it makes. An aborted signal put here cancels each
+// PostHog request of this tab before it is sent, including retries of requests that failed earlier.
+const fetchOptions: { cache?: RequestCache; signal?: AbortSignal } = {};
+
 // PostHog keeps its data under "ph_" and its own opt-out flag under "__ph_opt_in_out_".
 const POSTHOG_DATA = "ph_";
 const POSTHOG_OPT_OUT_FLAG = "__ph_opt_in_out_";
@@ -61,12 +65,15 @@ const posthogProvider: AnalyticsProvider = {
         // Send each event at once. With batching an event can wait up to 3 seconds in a queue
         // and would leave the browser after the visitor has withdrawn consent.
         request_batching: false,
+        fetch_options: fetchOptions,
       });
       return;
     }
     if (posthog.has_opted_out_capturing()) {
-      // Consent given again on the same page: continue under a new anonymous identity.
-      // The page view of this page was already sent, the library does not send it twice.
+      // Consent given again on the same page: let requests through again and continue under
+      // a new anonymous identity. The page view of this page was already sent, the library
+      // does not send it twice.
+      delete fetchOptions.signal;
       posthog.reset(true);
       posthog.opt_in_capturing({ captureEventName: false });
     }
@@ -74,6 +81,10 @@ const posthogProvider: AnalyticsProvider = {
   stop() {
     if (posthog.__loaded) {
       if (!posthog.has_opted_out_capturing()) posthog.opt_out_capturing();
+      // The library retries requests that failed (ad blocker, network) and does not stop on opt-out.
+      const cancelled = new AbortController();
+      cancelled.abort();
+      fetchOptions.signal = cancelled.signal;
       // The opt-out flag must stay while the library is in memory: it is what keeps it silent.
       removeStored([POSTHOG_DATA]);
     } else {
