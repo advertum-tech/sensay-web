@@ -52,9 +52,13 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             </p>
 
             <a href="#start-for-free" className="relative max-[499px]:block min-[500px]:inline-block bg-coral border border-coral text-white font-bold text-sm uppercase rounded-xl px-8 py-4 text-center mb-4 hover:bg-white hover:text-coral transition-colors duration-200">
-              Start free — no signup
+              Download free
               <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
             </a>
+            <p className="mb-3 text-balance text-center font-['Inter',_sans-serif] text-[16px] font-bold uppercase leading-[24px] text-black">
+              No account. No email. No Google login.
+              <span className="block font-medium">Really. Just install and talk.</span>
+            </p>
             <HeroSeeHow className="block text-sm font-bold uppercase text-black/60 text-center" />
           </div>
 
@@ -183,12 +187,19 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               className="absolute flex items-center justify-center bg-coral border border-coral text-white font-bold text-base uppercase rounded-xl hover:bg-white hover:text-coral transition-colors duration-200"
               style={{ left: "80px", top: "50px", width: "280px", height: "50px" }}
             >
-              Start free — no signup
+              Download free
               <BetaStamp size="sticker" delayMs={900} className="absolute -top-5 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
             </a>
+            <p
+              className="absolute text-balance text-center font-['Inter',_sans-serif] text-[16px] font-bold uppercase leading-[24px] text-black"
+              style={{ left: "80px", top: "114px", width: "280px" }}
+            >
+              No account. No email. No Google login.
+              <span className="block font-medium">Really. Just install and talk.</span>
+            </p>
             <HeroSeeHow
               className="absolute font-bold text-[18px] leading-[28px] uppercase text-black/60"
-              style={{ left: "165px", top: "115px" }}
+              style={{ left: "165px", top: "200px" }}
             />
             <div className="absolute" style={{ right: "113px", top: "32px", width: "312px" }}>
               <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
@@ -278,12 +289,19 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               className="absolute flex items-center justify-center bg-coral border border-coral text-white font-bold text-base uppercase rounded-xl hover:bg-white hover:text-coral transition-colors duration-200"
               style={{ left: "101px", top: "50px", width: "353px", height: "50px" }}
             >
-              Start free — no signup
+              Download free
               <BetaStamp size="sticker" delayMs={900} className="absolute -top-5 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
             </a>
+            <p
+              className="absolute text-balance text-center font-['Inter',_sans-serif] text-[16px] font-bold uppercase leading-[24px] text-black"
+              style={{ left: "101px", top: "114px", width: "353px" }}
+            >
+              No account. No email. No Google login.
+              <span className="block font-medium">Really. Just install and talk.</span>
+            </p>
             <HeroSeeHow
               className="absolute font-bold text-[18px] leading-[28px] uppercase text-black/60"
-              style={{ left: "208px", top: "115px" }}
+              style={{ left: "208px", top: "200px" }}
             />
             <div className="absolute" style={{ right: "142px", top: "32px", width: "312px" }}>
               <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />

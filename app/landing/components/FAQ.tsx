@@ -7,6 +7,10 @@ type Item = { q: string; a: string };
 
 const ITEMS: Item[] = [
   {
+    q: "Do I need an account?",
+    a: "No, really. There’s no sign-up screen in the app: no email, no password, no Google login. Sensay recognizes your computer by an App ID, a scrambled number made from its system ID. Install it, allow the microphone and start talking. On a Mac, you also allow Accessibility so Sensay can type for you.",
+  },
+  {
     q: "How accurate is it?",
     a: "Extremely. Sensay uses state-of-the-art speech recognition that adapts to your accent and speaking style over time.",
   },
@@ -50,8 +54,8 @@ function PlusCross({ open }: { open: boolean }) {
 }
 
 export default function FAQ() {
-  // Multi-open: opening one doesn't close the others. Default open: index 1 (matches figma).
-  const [open, setOpen] = useState<Set<number>>(new Set([1]));
+  // Multi-open: opening one doesn't close the others. Default open: the account question.
+  const [open, setOpen] = useState<Set<number>>(new Set([0]));
 
   function toggle(i: number) {
     setOpen((prev) => {

@@ -10,6 +10,7 @@ export function reachGoal(goal: string, params?: EventParams): void {
 
 // Where on the site the control that started the download is placed.
 export type DownloadLocation =
+  | "hero_button" // main button of the first screen on desktop
   | "pricing_button" // wide button in the pricing block of the landing page
   | "pricing_picker" // platform picker opened from the pricing block
   | "header_picker" // platform picker opened from the header button

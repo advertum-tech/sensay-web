@@ -41,9 +41,11 @@
 .title { font-size: clamp(110px, 7.5cqw + 14px, 140px); line-height: clamp(100px, 5cqw + 36px, 120px); font-weight: 700; text-transform: uppercase; }
 .title span { display: block; }
 .title span:last-child { color: var(--hero-accent); }
-.startButton { display: flex; align-items: center; justify-content: center; width: 280px; max-width: 100%; min-height: 60px; margin-top: 52px; border: 1px solid var(--hero-accent); border-radius: 10px; background: var(--hero-accent); color: white; font-size: 16px; line-height: 28px; font-weight: 700; text-transform: uppercase; text-align: center; }
+.startButton { display: flex; align-items: center; justify-content: center; width: 280px; max-width: 100%; min-height: 60px; margin-top: 20px; border: 1px solid var(--hero-accent); border-radius: 10px; background: var(--hero-accent); color: white; font-size: 16px; line-height: 28px; font-weight: 700; text-transform: uppercase; text-align: center; }
 .startButton:hover { background: white; color: var(--hero-accent); }
-.seeHow { display: block; width: fit-content; margin-top: 18px; text-decoration: underline; text-underline-offset: 4px; font-size: 16px; font-weight: 700; line-height: 28px; text-transform: uppercase; }
+.noAccount { margin-top: 14px; font-size: 18px; line-height: 24px; font-weight: 700; text-transform: uppercase; }
+.noAccount span { display: block; font-size: 15px; font-weight: 500; }
+.seeHow { display: block; width: fit-content; margin-top: 12px; text-decoration: underline; text-underline-offset: 4px; font-size: 16px; font-weight: 700; line-height: 28px; text-transform: uppercase; }
 .seeHow:hover { text-decoration: none; }
 .artwork { position: absolute; bottom: 0; right: 266px; width: 683px; height: 455px; pointer-events: none; }
 .artwork img, .illustration { position: absolute; max-width: none; }
@@ -88,6 +90,10 @@
 
 /* The laptop moves 110px left in the wide tier. Switch its arc in the same frame. */
 @media (min-width: 1500px) {
+  /* The title is taller here: tighter gaps keep the links above the divider. */
+  .startButton { min-height: 54px; margin-top: 14px; }
+  .noAccount { margin-top: 10px; }
+  .seeHow { margin-top: 6px; }
   .artwork { right: 376px; }
   .illustration { left: -73.65px; top: -194px; width: 515.451px; }
   .bubble { right: 64px; }

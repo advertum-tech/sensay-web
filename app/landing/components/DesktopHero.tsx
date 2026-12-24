@@ -1,3 +1,4 @@
+import DesktopHeroDownload from "./DesktopHeroDownload";
 import DesktopHeroSeeHow from "./DesktopHeroSeeHow";
 import DesktopHeroImage from "./DesktopHeroImage";
 import DictationBubble from "./DictationBubble";
@@ -21,7 +22,7 @@ export default function DesktopHero() {
           <h1 id="hero-title" className={styles.title}>
             <span>Just</span> <span>say</span> <span>it.</span>
           </h1>
-          <a href="#start-for-free" className={styles.startButton}>Start free — no signup</a>
+          <DesktopHeroDownload buttonClass={styles.startButton} noteClass={styles.noAccount} />
           <DesktopHeroSeeHow className={styles.seeHow} />
         </div>
 
@@ -50,7 +51,7 @@ export default function DesktopHero() {
               d="M570.779 3 C439 -1.7 311 72 210 125 C16 226 -120 247 -208 215 C-290 186 -312 95 -258.6 52" />
           </svg>
           <p className={styles.loopCaption}>
-            No learning curve.<br /><span>No setup.</span> You already know how to use it.
+            <span>No account. No email.</span><br />You already know how to use it.
           </p>
         </div>
       </div>

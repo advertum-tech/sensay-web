@@ -14,7 +14,7 @@ export default function HowItWorks() {
 
           style={{ width: 220, transform: 'rotate(5deg)' }}
         >
-          No learning curve.<br /><span className="font-bold">No setup.</span> You already know how to use it.
+          <span className="font-bold">No account. No email.</span> You already know how to use it.
         </p>
       </div>
 
@@ -26,8 +26,8 @@ export default function HowItWorks() {
             <span className="font-normal">Three<br className="hidden md:inline xl:hidden" /> seconds,<br className="hidden md:inline xl:hidden" /> </span><span className="font-bold">start to<br className="hidden md:inline xl:hidden" /> finish.</span>
           </h2>
           {/* Mobile-only supplement (normal flow) */}
-          <p className="mt-4 font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase font-medium text-black max-w-[193px] md:hidden">
-            No learning curve. <span className="font-bold">No setup.</span> You already know how to use it.
+          <p className="mt-4 font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase font-medium text-black max-w-[230px] md:hidden">
+            <span className="font-bold">No account. No email.</span><br />You already know how to use it.
           </p>
         </div>
 

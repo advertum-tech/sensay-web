@@ -261,7 +261,7 @@ export const en = {
 
   downloadPicker: {
     title: "Download for your platform",
-    body: "Free, no signup. Install and start talking.",
+    body: "No account, no email, no Google login. Install it and start talking.",
     yourDevice: "Your device",
     soon: "Soon",
     btn: "Got it",

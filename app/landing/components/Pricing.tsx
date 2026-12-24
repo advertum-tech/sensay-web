@@ -257,7 +257,7 @@ export default function Pricing() {
               </span>
             </button>
             <p className="mt-4 text-center font-['Inter',sans-serif] font-medium text-[13px] leading-[28px] uppercase text-black/50">
-              No credit card. No commitment.
+              No account. No email. No credit card.
             </p>
           </div>
 
