@@ -14,8 +14,8 @@ export default function LandingHeader({ page = "home" }: { page?: "home" | "down
         <Link href="/" aria-label="Sensay home" aria-current={page === "home" ? "page" : undefined} className="flex shrink-0 items-center gap-2">
           <Image unoptimized src="/icon.svg" alt="" width={40} height={40} className="max-[350px]:size-8" />
           <span className="hidden text-[18px] text-black/80 min-[472px]:inline"><span className="font-light">Sen</span>say</span>
-          <span className="hidden min-[584px]:inline">
-            <BetaStamp size="header" delayMs={400} className="ml-1 -rotate-[6deg]">Private beta</BetaStamp>
+          <span className="hidden min-[660px]:inline">
+            <BetaStamp size="header" delayMs={400} className="ml-1 -rotate-[6deg]">Free for a limited time</BetaStamp>
           </span>
         </Link>
         {showBlogLink && <SiteNavigation />}

@@ -1,0 +1,7 @@
+<svg overflow="visible" viewBox="0 0 212.394 1063" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes move{from{stroke-dashoffset:0}to{stroke-dashoffset:-24}}
+    path[stroke-dasharray]{animation:move 1600ms linear infinite}
+  </style>
+  <path d="M159.969 430.5C220.469 579.5 215.265 728.5 197.469 839C186.195 909 164.969 970.5 127.37 1060" stroke="white" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 12"/>
+</svg>

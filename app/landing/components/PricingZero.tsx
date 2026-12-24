@@ -3,9 +3,9 @@
 import type { CSSProperties, ReactNode } from "react";
 import { Stamp, useReplayInView } from "./BetaStamp";
 
-// Private beta: every plan costs $0. Pro and Max play a short scene every time
+// Every plan costs $0. Pro and Max play a short scene every time
 // their price comes into view: the digit spins like a slot machine reel and
-// stops on 0, the one-liner appears, then a "Free in beta" stamp lands.
+// stops on 0, the one-liner appears, then a "Free for now" stamp lands.
 export type Plan = "free" | "pro" | "max";
 type Tone = "light" | "dark";
 
@@ -103,7 +103,7 @@ export function PlanPrice({ plan, tone }: { plan: Plan; tone: Tone }) {
       <Stamp size="card" show={inView} delayMs={ms + 150} className="absolute right-0 bottom-[calc(100%-4px)] -rotate-[10deg]">
         Free
         <br />
-        in beta
+        for now
       </Stamp>
     </>
   );

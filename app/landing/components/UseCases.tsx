@@ -1,3 +1,6 @@
+import MotionImage from "./MotionImage";
+import DesktopHeroImage from "./DesktopHeroImage";
+
 const CASES = [
   {
     icon: "/landing-assets/icon-car.svg",
@@ -34,7 +37,7 @@ export default function UseCases() {
     <section className="pt-[100px] pb-6 md:pt-2 md:pb-28 md:-mt-[50px] xl:bg-transparent xl:py-0 xl:mt-0 relative z-[1]">
 
       {/* Mobile connector swirl — bridges SpeedStat and UseCases */}
-      <img
+      <MotionImage
         src="/landing-assets/connector-swirl-mobile.svg"
         alt=""
         width={22}
@@ -65,7 +68,7 @@ export default function UseCases() {
         >
           Which is, honestly, most of the time.
         </p>
-        <img
+        <MotionImage
           src="/landing-assets/usecases-swirl-mobile.svg"
           alt=""
           width={67}
@@ -74,7 +77,7 @@ export default function UseCases() {
           style={{ left: 250, top: 193 }}
           aria-hidden="true"
         />
-        <img
+        <MotionImage
           src="/landing-assets/usecases-swirl-mobile-2.svg"
           alt=""
           width={43}
@@ -145,7 +148,7 @@ export default function UseCases() {
         {/* TABLET background swirl + supplement — pixel-perfect 834px wrapper */}
         <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
           {/* Main swirl through cards (figma 261:358) */}
-          <img
+          <MotionImage
             src="/landing-assets/usecases-swirl-tablet.svg"
             alt=""
             width={458}
@@ -163,7 +166,7 @@ export default function UseCases() {
 
         {/* TABLET top transition swirl — pixel-perfect 834px wrapper. Figma node 261:204, native 17x168 */}
         <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
-          <img
+          <MotionImage
             data-figma-node="261:204"
             src="/landing-assets/usecases-swirl-top-tablet.svg"
             alt=""
@@ -184,8 +187,9 @@ export default function UseCases() {
         <div className="px-5 md:px-[50px] xl:px-16 max-w-[1680px] xl:max-w-screen-2xl mx-auto relative z-10 min-[500px]:pt-[73px] xl:pt-0">
 
           {/* Section-local dotted swirl — figma 161:3341, positioned relative to content container */}
-          <img
+          <DesktopHeroImage
             src="/landing-assets/usecases-swirl.svg"
+            motionSrc="/landing-assets/usecases-swirl-motion.svg"
             alt=""
             width={343}
             height={335}

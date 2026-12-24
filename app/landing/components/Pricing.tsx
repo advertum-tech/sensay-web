@@ -8,6 +8,8 @@ import {
 } from "react-icons/lu";
 import { SiApple } from "react-icons/si";
 import { FaWindows, FaAppStoreIos, FaAndroid, FaLinux } from "react-icons/fa";
+import MotionImage from "./MotionImage";
+import DesktopHeroImage from "./DesktopHeroImage";
 import PricingMicFreeAnim, { type MicAnimHandle } from "./PricingMicFreeAnim";
 import PricingMicProAnim from "./PricingMicProAnim";
 import PricingMicMaxAnim from "./PricingMicMaxAnim";
@@ -65,7 +67,7 @@ export default function Pricing() {
       {/* TABLET — pixel-perfect 834px wrapper, figma 261:60 (swirl + supplement) */}
       <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
         {/* Section-local dotted swirl — figma 261:712 */}
-        <img
+        <MotionImage
           src="/landing-assets/pricing-swirl.svg"
           alt=""
           width={299}
@@ -87,8 +89,9 @@ export default function Pricing() {
         {/* Heading + supplement (in swirl loop on xl) */}
         <div className="mb-12 md:mb-16 xl:relative">
 
-          <img
+          <DesktopHeroImage
             src="/landing-assets/pricing-swirl.svg"
+            motionSrc="/landing-assets/pricing-swirl-motion.svg"
             alt=""
             width={354}
             height={200}
@@ -116,10 +119,10 @@ export default function Pricing() {
         {/* 3 price cards — constrained 1180px sub-grid centered */}
         <div className="md:max-w-[1180px] md:mx-auto">
 
-          {/* Private beta: every plan is free, so the billing toggle gives way to this label. */}
+          {/* Every plan is free, so the billing toggle gives way to this label. */}
           <div className="mb-5 flex justify-center md:justify-end">
             <span className="inline-flex items-center h-[36px] px-4 rounded-[20px] bg-[#FF4122] text-white font-['Inter',sans-serif] font-bold text-[13px] uppercase">
-              Private beta · Everything free
+              All plans are currently free
             </span>
           </div>
 
@@ -254,7 +257,7 @@ export default function Pricing() {
               </span>
             </button>
             <p className="mt-4 text-center font-['Inter',sans-serif] font-medium text-[13px] leading-[28px] uppercase text-black/50">
-              Private beta: every plan is free. Prices announced at launch.
+              No credit card. No commitment.
             </p>
           </div>
 

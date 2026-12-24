@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import MotionImage from "./MotionImage";
 
 type Item = { q: string; a: string };
 
@@ -26,8 +27,8 @@ const ITEMS: Item[] = [
     a: "Any app with a text input — email, Slack, WhatsApp, Notion, browsers, coding editors, and more.",
   },
   {
-    q: "Is Sensay free?",
-    a: "Yes. During the private beta every plan is free. No card needed.",
+    q: "Why is Sensay free right now?",
+    a: "We’re figuring out what fair pricing looks like based on how much people actually dictate. In the meantime, it’s on us.",
   },
 ];
 
@@ -65,7 +66,7 @@ export default function FAQ() {
     <section className="pt-12 pb-20 md:pt-16 md:pb-28 relative">
 
       {/* Swirl peeking from under this card into Pricing — mobile only */}
-      <img
+      <MotionImage
         src="/landing-assets/swirl-pricing-mobile.svg"
         alt=""
         width={97}

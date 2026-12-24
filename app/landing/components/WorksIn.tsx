@@ -1,11 +1,14 @@
-// 12 icons — same set used across all breakpoints, just with different layouts
+import MotionImage from "./MotionImage";
+
+// 13 icons on tablet and desktop; mobile drops the last one to fill its 3-column grid
 const ICONS = [
+  { src: "/landing-assets/icon-anthropic.png", alt: "Claude" },
+  { src: "/landing-assets/icon-openai.png",    alt: "ChatGPT" },
+  { src: "/landing-assets/icon-cursor.png",    alt: "Cursor" },
   { src: "/landing-assets/icon-gmail.png",     alt: "Gmail" },
   { src: "/landing-assets/icon-slack.png",     alt: "Slack" },
   { src: "/landing-assets/icon-telegram.png",  alt: "Telegram" },
   { src: "/landing-assets/icon-whatsapp.png",  alt: "WhatsApp" },
-  { src: "/landing-assets/icon-openai.png",    alt: "ChatGPT" },
-  { src: "/landing-assets/icon-anthropic.png", alt: "Claude" },
   { src: "/landing-assets/icon-chrome.png",    alt: "Chrome" },
   { src: "/landing-assets/icon-notion.png",    alt: "Notion" },
   { src: "/landing-assets/icon-outlook.png",   alt: "Outlook" },
@@ -14,7 +17,10 @@ const ICONS = [
   { src: "/landing-assets/icon-teams.png",     alt: "Microsoft Teams" },
 ];
 
-// Desktop layout — 7 + 5, left-aligned
+// Mobile layout — 3 columns, 4 full rows
+const MOBILE_ICONS = ICONS.slice(0, 12);
+
+// Desktop layout — 7 + 6, left-aligned
 const DESKTOP_ROW1 = ICONS.slice(0, 7);
 const DESKTOP_ROW2 = ICONS.slice(7);
 
@@ -32,9 +38,9 @@ function CardTail({ mirrored }: { mirrored?: boolean }) {
 
 function AppCard({ src, alt, mirrored }: { src: string; alt: string; mirrored?: boolean }) {
   return (
-    <div className="relative w-[105px] h-[105px] md:w-[112px] md:h-[112px] xl:w-[140px] xl:h-[140px] bg-white rounded-[20px] flex items-center justify-center shrink-0">
+    <div className="relative w-[105px] h-[105px] md:w-[94px] md:h-[94px] lg:w-[112px] lg:h-[112px] xl:w-[140px] xl:h-[140px] bg-white rounded-[20px] flex items-center justify-center shrink-0">
       <CardTail mirrored={mirrored} />
-      <img src={src} alt={alt} className="w-[60px] h-[60px] md:w-[48px] md:h-[48px] xl:w-[55px] xl:h-[55px] object-contain" />
+      <img src={src} alt={alt} className="w-[66px] h-[66px] md:w-[58px] md:h-[58px] lg:w-[68px] lg:h-[68px] xl:w-[84px] xl:h-[84px] object-contain" />
     </div>
   );
 }
@@ -44,7 +50,7 @@ export default function WorksIn() {
     <section className="pt-10 pb-10 md:pt-12 md:pb-12 relative">
 
       {/* Mobile swirl top — short segment peeking from under "Text appears" card */}
-      <img
+      <MotionImage
         src="/landing-assets/worksIn-swirl-mobile-top.svg"
         alt=""
         width={206}
@@ -56,7 +62,7 @@ export default function WorksIn() {
 
       {/* TABLET swirl — pixel-perfect 834px wrapper (like Hero md/lg). Swirl natural size 336x942, starts under HowItWorks last card and extends down through SpeedStat */}
       <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
-        <img
+        <MotionImage
           src="/landing-assets/works-in-swirl.svg"
           alt=""
           width={336}
@@ -74,18 +80,19 @@ export default function WorksIn() {
         {/* Mobile logos — flex-wrap, 12 icons natural flow */}
         <div className="md:hidden">
           <div className="relative z-20 flex flex-wrap gap-[10px]">
+            {MOBILE_ICONS.map((app, i) => <AppCard key={app.alt} {...app} mirrored={i === MOBILE_ICONS.length - 1} />)}
+          </div>
+        </div>
+
+        {/* Tablet logos — 7 + 6 grid, fixed-width centered (non-fluid). Narrow tablet uses smaller cards;
+            min-height keeps the section height, so the swirls still line up */}
+        <div className="hidden md:block xl:hidden mx-auto w-fit min-h-[244px]">
+          <div className="relative z-20 grid grid-cols-7 gap-x-3 gap-y-5 lg:gap-x-5">
             {ICONS.map((app, i) => <AppCard key={app.alt} {...app} mirrored={i === ICONS.length - 1} />)}
           </div>
         </div>
 
-        {/* Tablet logos — 6 + 6 symmetric grid, fixed-width centered (non-fluid) */}
-        <div className="hidden md:block xl:hidden mx-auto w-fit">
-          <div className="relative z-20 grid grid-cols-6 gap-5">
-            {ICONS.map((app, i) => <AppCard key={app.alt} {...app} mirrored={i === ICONS.length - 1} />)}
-          </div>
-        </div>
-
-        {/* Desktop logos — 7 + 5 left-aligned */}
+        {/* Desktop logos — 7 + 6 left-aligned */}
         <div className="hidden xl:block xl:max-w-[1180px] xl:mx-auto">
           <div className="relative z-20 flex flex-wrap gap-5 mb-5">
             {DESKTOP_ROW1.map((app) => <AppCard key={app.alt} {...app} />)}

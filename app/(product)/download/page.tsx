@@ -29,8 +29,8 @@ export default function Download() {
       }} />
       <DownloadSection>
         <details className="group mt-3 text-center">
-          <summary className="inline-flex cursor-pointer list-none items-center gap-2 py-2 text-[14px] font-medium hover:underline [&::-webkit-details-marker]:hidden">
-            Which installer do I need?
+          <summary className="group/summary inline-flex cursor-pointer list-none items-center gap-2 py-2 text-[14px] font-medium [&::-webkit-details-marker]:hidden">
+            <span className="group-hover/summary:underline">Which installer do I need?</span>
             <span className="text-xl leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
           </summary>
           <ul className="mt-2 space-y-3 rounded-2xl bg-white p-5 text-left text-[14px] leading-relaxed">

@@ -1,3 +1,6 @@
+import MotionImage from "./MotionImage";
+import DesktopHeroImage from "./DesktopHeroImage";
+
 const TESTIMONIALS = [
   {
     quote: '“I replied to like 12 WhatsApps during my commute. Without Sensay I would’ve just stared at them until evening”.',
@@ -26,7 +29,7 @@ export default function Testimonials() {
   return (
     <section className="relative pt-12 pb-20 md:pt-16 md:pb-28">
       {/* Narrow tablet squiggle 768–1023px */}
-      <img
+      <MotionImage
         src="/landing-assets/testimonials-swirl.svg"
         alt=""
         width={246}
@@ -35,7 +38,7 @@ export default function Testimonials() {
         style={{ top: -150, left: '50%' }}
       />
       {/* Wide tablet squiggle 1024–1279px */}
-      <img
+      <MotionImage
         src="/landing-assets/testimonials-swirl.svg"
         alt=""
         width={246}
@@ -56,8 +59,9 @@ export default function Testimonials() {
         <div className="md:max-w-[1180px] md:mx-auto md:relative">
 
           {/* Desktop squiggle */}
-          <img
+          <DesktopHeroImage
             src="/landing-assets/testimonials-swirl.svg"
+            motionSrc="/landing-assets/testimonials-swirl-motion.svg"
             alt=""
             width={246}
             height={458}

@@ -1,10 +1,18 @@
 "use client";
 
 import type { ReactNode } from "react";
-import Image from "next/image";
+import { FaLinux, FaWindows } from "react-icons/fa";
+import { SiApple } from "react-icons/si";
 import { DownloadPanel } from "@/app/components/DownloadPicker";
 import { usePlatform } from "@/app/hooks/usePlatform";
+import MotionImage from "@/app/landing/components/MotionImage";
 import PrimaryDownload from "@/app/landing/components/PrimaryDownload";
+
+const systems = [
+  { name: "macOS", Icon: SiApple },
+  { name: "Windows", Icon: FaWindows },
+  { name: "Linux", Icon: FaLinux },
+];
 
 export default function DownloadSection({ children }: { children: ReactNode }) {
   const { platform } = usePlatform();
@@ -17,11 +25,19 @@ export default function DownloadSection({ children }: { children: ReactNode }) {
           <span className="font-normal">Sensay<span className="text-[#ff4122]" aria-hidden="true">.</span></span>
         </h1>
         <div className="relative my-5 md:mt-0 md:mb-8 md:flex md:h-[175px] md:items-center md:justify-center lg:mt-8">
-          <Image unoptimized src="/landing-assets/pricing-swirl.svg" width={354} height={177} alt=""
+          <MotionImage src="/landing-assets/pricing-swirl.svg" motionSrc="/landing-assets/download-oval-motion.svg" width={354} height={177} alt=""
             className="pointer-events-none absolute hidden rotate-2 md:block" />
-          <p className="max-w-[275px] text-balance text-[16px] font-medium uppercase leading-7 md:w-[212px] md:-rotate-[5deg]">
-            <strong className="font-bold">Voice dictation</strong> for macOS, Windows and Linux.
-          </p>
+          <div className="flex items-center gap-7 text-[16px] font-medium uppercase leading-7 md:-rotate-[5deg]">
+            <p className="whitespace-nowrap font-bold">You talk to</p>
+            <ul>
+              {systems.map(({ name, Icon }) => (
+                <li key={name} className="flex items-center gap-2.5">
+                  <Icon size={18} aria-hidden="true" />
+                  {name}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
         <div className="md:max-lg:col-span-2">
           <PrimaryDownload platform={platform} location="download_page_button" />

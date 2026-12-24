@@ -1,0 +1,11 @@
+/* Hidden chips keep their place, so the card never changes size. */
+.waiting { visibility: hidden; }
+.pop { animation: pop .2s ease-out; }
+.wrong { text-decoration: underline wavy #FF4122 1.5px; text-underline-offset: 3px; }
+.caret { width: 1.5px; height: 18px; margin-right: -1.5px; background: #000; animation: blink 1s step-end infinite; }
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(8px) scale(.7); }
+  60% { opacity: 1; transform: translateY(-2px) scale(1.06); }
+}
+@keyframes blink { 60% { opacity: 0; } }

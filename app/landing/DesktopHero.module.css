@@ -29,10 +29,15 @@
 .desktop picture { display: contents; }
 .heroCopy { position: absolute; top: 136px; left: 81px; display: flex; flex-direction: column; align-items: flex-start; }
 .badge { position: absolute; left: -4px; top: -47px; z-index: 2; }
-.badge p { position: relative; width: 397.854px; font-size: 20px; line-height: 27px; font-weight: 700; text-transform: uppercase; color: #79736d; transform: rotate(-3deg); transform-origin: top left; white-space: nowrap; }
-.badgePaint { position: absolute; left: 1.15px; top: .89px; width: 402.355px; height: 27.062px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
-.badgePaint > div { position: relative; width: 402.592px; height: 6px; transform: rotate(177deg) scaleY(-1); }
-.badgePaint img { position: absolute; left: 0; top: -21.174px; width: 402.6px; height: 49.2755px; max-width: none; }
+.badge p { position: relative; width: 376px; font-size: 20px; line-height: 27px; font-weight: 700; text-transform: uppercase; color: #79736d; transform: rotate(-3deg); transform-origin: top left; white-space: nowrap; }
+.badge p span { color: var(--hero-accent); }
+.badgePaint { position: absolute; left: 1.15px; top: 2.04px; width: 380.55px; height: 25.92px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.badgePaint > div { position: relative; width: 380.8px; height: 6px; transform: rotate(177deg) scaleY(-1); }
+.badgePaint img { position: absolute; left: 0; top: -21.174px; width: 380.8px; height: 49.2755px; max-width: none; }
+/* The moving SVG has 30px of room below the stroke for falling crumbs. */
+@media (prefers-reduced-motion: no-preference) {
+  .badgePaint img { height: 79.2755px; }
+}
 .title { font-size: clamp(110px, 7.5cqw + 14px, 140px); line-height: clamp(100px, 5cqw + 36px, 120px); font-weight: 700; text-transform: uppercase; }
 .title span { display: block; }
 .title span:last-child { color: var(--hero-accent); }
@@ -44,12 +49,6 @@
 .artwork img, .illustration { position: absolute; max-width: none; }
 .person { inset: 0; width: 100%; height: 100%; object-fit: cover; filter: url("#sensay-desktop-person-color") blur(.35px); }
 .illustration { left: -4px; top: -134px; width: 430px; height: auto; }
-.illustration[data-complete] > path { display: none; }
-.illustration[data-complete] image { mask: none; }
-@media (prefers-reduced-motion: reduce) {
-  .illustration > path { display: none; }
-  .illustration image { mask: none; }
-}
 .laptopLine { left: 131px; top: 192px; width: 224px; height: 129px; }
 .bubble { position: absolute; right: 32px; top: 80px; width: 385px; height: 262px; font-size: 24px; padding: 2.625em .958333em 1.291667em 2.833333em; isolation: isolate; }
 .bubble::before {
@@ -80,6 +79,13 @@
 .laptopReturn { position: absolute; top: 0; left: 0; overflow: visible; }
 .wideArc { display: none; }
 
+/* The moving SVG includes the return arc. Its viewBox starts at x=-350,
+   so extend only the left edge and keep the original origin and scale. */
+@media (min-width: 1280px) and (prefers-reduced-motion: no-preference) {
+  .sectionLine > picture > img { width: calc(100% + 350px); max-width: none; margin-left: -350px; }
+  .laptopReturn { display: none; }
+}
+
 /* The laptop moves 110px left in the wide tier. Switch its arc in the same frame. */
 @media (min-width: 1500px) {
   .artwork { right: 376px; }
@@ -98,6 +104,7 @@
   font-size: 16px;
   line-height: 22px;
   font-weight: 500;
+  text-transform: uppercase;
   pointer-events: auto;
 }
 .loopCaption span { font-weight: 700; }

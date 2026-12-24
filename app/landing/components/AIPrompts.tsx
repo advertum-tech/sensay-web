@@ -1,31 +1,13 @@
-import SensayDot from "./SensayDot";
-import AnimatedSensayLogoHover from "./AnimatedSensayLogoHover";
-
-const TYPED_CHIPS = ["summerize", "this", "article"];
-
-const SPOKEN_CHIPS = [
-  "Can", "you", "summerize", "this", "article",
-  "in", "3", "bullet points,", "focusing", "on the",
-  "practical", "implications", "for a", "non-technical",
-  "audience", "?",
-];
-
-const SPOKEN_CHIPS_KEEP = ["Keep", "it", "under", "100", "words"];
-
-function Chip({ children }: { children: React.ReactNode }) {
-  return (
-    <span className="inline-flex items-center px-[15px] h-[30px] rounded-[30px] text-[16px] leading-[28px] font-normal font-['Inter',sans-serif] whitespace-nowrap bg-white text-black">
-      {children}
-    </span>
-  );
-}
+import MotionImage from "./MotionImage";
+import DesktopHeroImage from "./DesktopHeroImage";
+import TypingSteps from "./TypingSteps";
 
 export default function AIPrompts() {
   return (
     <section className="pt-6 pb-12 md:pt-24 md:pb-16 relative">
 
       {/* Mobile swirl 1 — right edge */}
-      <img
+      <MotionImage
         src="/landing-assets/swirl-aiprompts-mobile.svg"
         alt=""
         width={33}
@@ -35,7 +17,7 @@ export default function AIPrompts() {
       />
 
       {/* Mobile swirl 2 — centre, with loop */}
-      <img
+      <MotionImage
         src="/landing-assets/swirl-aiprompts-mobile-2.svg"
         alt=""
         width={135}
@@ -57,7 +39,7 @@ export default function AIPrompts() {
           <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">users</p>
         </div>
         {/* Section-local dotted swirl — figma 261:738 */}
-        <img
+        <MotionImage
           src="/landing-assets/aiprompts-swirl.svg"
           alt=""
           width={293}
@@ -106,8 +88,9 @@ export default function AIPrompts() {
           </div>
           <div className="xl:relative">
             {/* xl: section-local dotted swirl — figma 137:2960 */}
-            <img
+            <DesktopHeroImage
               src="/landing-assets/aiprompts-swirl.svg"
+              motionSrc="/landing-assets/aiprompts-swirl-motion.svg"
               alt=""
               width={343}
               height={335}
@@ -137,67 +120,7 @@ export default function AIPrompts() {
           </div>
         </div>
 
-        {/* Constrained block (figma 1180px) — centered horizontally */}
-        <div className="md:max-w-[1180px] md:mx-auto">
-
-        {/* Comparison boxes — different heights (Typed short, Speaking tall) per figma */}
-        <div className="relative z-20 flex flex-col md:flex-row md:items-start gap-5 mb-5">
-
-          {/* Typed prompt box (BL square, tail at BL, beige) */}
-          <div className="relative flex-1 bg-[#bfb9ac] rounded-[20px] p-6 md:p-8 md:min-h-[160px] max-[499px]:mr-[50px] min-[500px]:mr-[100px] md:mr-0">
-            <img src="/landing-assets/card-tail.svg" alt="" width={25} height={16} className="absolute bottom-0 -left-[10px] pointer-events-none" />
-            <div className="flex items-center gap-3 mb-5">
-              <SensayDot cutoutColor="#bfb9ac" pulse={false} solid />
-              <p className="font-['Inter',sans-serif] font-bold text-[16px] leading-[28px] uppercase text-white">Typed prompt</p>
-            </div>
-            <div className="flex flex-wrap gap-x-0 gap-y-[2px]">
-              {TYPED_CHIPS.map((w) => (
-                <Chip key={w}>{w}</Chip>
-              ))}
-            </div>
-          </div>
-
-          {/* Speaking with Sensay box (BR square, tail at BR, orange + white logo top-right) */}
-          <div className="relative flex-1 bg-[#FF4122] rounded-[20px] p-6 md:p-8 md:min-h-[300px] max-[499px]:ml-[50px] min-[500px]:ml-[100px] md:ml-0">
-            <img src="/landing-assets/card-tail-orange.svg" alt="" width={25} height={16} className="absolute bottom-0 -right-[10px] pointer-events-none -scale-x-100" />
-            <AnimatedSensayLogoHover width={41} height={40} className="absolute top-5 right-5 md:top-6 md:right-6" />
-            <div className="flex items-center gap-3 mb-5 max-[499px]:pr-[44px]">
-              <SensayDot cutoutColor="#FF4122" />
-              <p className="font-['Inter',sans-serif] font-bold text-[16px] leading-[28px] uppercase text-white">Spoken → cleaned by Sensay</p>
-            </div>
-            <div className="flex flex-wrap gap-y-[2px]">
-              {SPOKEN_CHIPS.map((w) => (
-                <Chip key={w}>{w}</Chip>
-              ))}
-            </div>
-            <div className="flex flex-wrap gap-y-[2px] mt-4">
-              {SPOKEN_CHIPS_KEEP.map((w) => (
-                <Chip key={w}>{w}</Chip>
-              ))}
-            </div>
-          </div>
-
-        </div>
-
-        {/* Mobile "same thought" — organic dashed circle with bell + text */}
-        <div className="md:hidden relative mx-auto" style={{ width: 293, height: 287 }}>
-          <img src="/landing-assets/samethought-circle.svg" alt="" width={293} height={287} className="absolute inset-0 pointer-events-none" aria-hidden="true" />
-          <img src="/landing-assets/samethought-bell.svg" alt="" width={55} height={55} className="absolute" style={{ left: 119, top: 19 }} />
-          <p className="absolute font-['Inter',sans-serif] text-[15px] leading-[25px] uppercase text-[#2f2f2f] font-medium" style={{ left: 49, top: 83, width: 195 }}>
-            Same thought. One took 3 seconds to type. The other took 4 seconds to say — <span className="font-bold">and got a much better answer.</span>
-          </p>
-        </div>
-
-        {/* Footer card — dark, all 4 rounded corners, tail at BL — tablet+ only */}
-        <div className="hidden md:flex relative z-20 bg-[#2f2f2f] rounded-[20px] px-6 md:px-8 py-5 md:py-6 items-center gap-5">
-          <img src="/landing-assets/card-tail-dark.svg" alt="" width={25} height={16} className="absolute bottom-0 -left-[10px] pointer-events-none" />
-          <img src="/landing-assets/icon-bell.svg" alt="" width={40} height={40} className="shrink-0 block" />
-          <p className="font-['Inter',sans-serif] text-[15px] leading-[25px] uppercase text-[#E3DAD0] font-medium">
-            Same thought. One took 3 seconds to type.<br />The other took 4 seconds to say — <span className="font-bold">and got a much better answer.</span>
-          </p>
-        </div>
-
-        </div>
+        <TypingSteps />
 
       </div>
     </section>

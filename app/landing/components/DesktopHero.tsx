@@ -14,9 +14,9 @@ export default function DesktopHero() {
         <div className={styles.heroCopy}>
           <div className={styles.badge}>
             <div className={styles.badgePaint} aria-hidden="true">
-              <div><DesktopHeroImage src={`${assets}/badge-stroke.svg`} alt="" width={402.6} height={49.2755} /></div>
+              <div><DesktopHeroImage src={`${assets}/badge-stroke.svg`} motionSrc={`${assets}/badge-stroke-motion.svg`} alt="" width={380.8} height={49.2755} /></div>
             </div>
-            <p>Voice dictation <span>for Mac / Windows</span></p>
+            <p>Voice dictation for <span>AI</span> prompting</p>
           </div>
           <h1 id="hero-title" className={styles.title}>
             <span>Just</span> <span>say</span> <span>it.</span>
@@ -34,7 +34,12 @@ export default function DesktopHero() {
         </div>
 
         <div className={styles.sectionLine}>
-          <DesktopHeroImage src={`${assets}/section-line.svg`} width={727.404} height={2085} alt="" aria-hidden="true" />
+          <DesktopHeroImage
+            src={`${assets}/section-line.svg`}
+            motionSrc={`${assets}/section-line-motion-compact.svg`}
+            wideMotionSrc={`${assets}/section-line-motion-wide.svg`}
+            width={727.404} height={2085} alt="" aria-hidden="true"
+          />
           {/* Trace back from the first half-dash in section-line.svg to the laptop.
               Each path spans a half-dash plus whole 24px periods. */}
           <svg className={styles.laptopReturn} width="100%" height="240" aria-hidden="true"

@@ -4,6 +4,7 @@ import HeroMicBtn from './HeroMicBtn';
 import HeroSeeHow from './HeroSeeHow';
 import BetaStamp from './BetaStamp';
 import DesktopHero from './DesktopHero';
+import MotionImage from "./MotionImage";
 
 export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: string }) {
   return (
@@ -52,7 +53,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
 
             <a href="#start-for-free" className="relative max-[499px]:block min-[500px]:inline-block bg-coral border border-coral text-white font-bold text-sm uppercase rounded-xl px-8 py-4 text-center mb-4 hover:bg-white hover:text-coral transition-colors duration-200">
               Start free — no signup
-              <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Private beta</BetaStamp>
+              <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
             </a>
             <HeroSeeHow className="block text-sm font-bold uppercase text-black/60 text-center" />
           </div>
@@ -69,7 +70,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
           {/* iPhone — 20px below separator */}
           <div className="relative z-30 mx-auto w-[338px] max-[359px]:w-[270px] min-[500px]:w-[375px]" style={{ marginTop: "20px" }}>
             <img src="/hero-iphone.png" alt="Sensay app" className="w-[320px] max-[359px]:w-[256px] ml-[18px] max-[359px]:ml-[14px]" />
-            <img src="/phone-text-and-white-logo.svg" alt="" className="absolute left-[63px] max-[359px]:left-[50px] top-[94px] max-[359px]:top-[75px] w-[230px] max-[359px]:w-[184px]" />
+            <MotionImage src="/phone-text-and-white-logo.svg" alt="" className="absolute left-[63px] max-[359px]:left-[50px] top-[94px] max-[359px]:top-[75px] w-[230px] max-[359px]:w-[184px]" />
           </div>
 
         </div>
@@ -80,7 +81,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
         {/* Separator — iPhone bottom sits on this line */}
         <div className="absolute top-0 left-0 right-0 h-px bg-white" />
         <div className="absolute z-10" style={{ left: '50%', transform: 'translateX(-50%)', top: 7, width: 263, height: 263 }}>
-          <img src="/hero-loved-circle-mobile.svg" alt="" width={263} height={263} className="w-full h-full" />
+          <MotionImage src="/hero-loved-circle-mobile.svg" alt="" width={263} height={263} className="w-full h-full" />
           <div className="absolute inset-0 flex flex-col items-center justify-center" style={{ transform: 'rotate(-5deg)' }}>
             <img src="/loved-avatars.svg" alt="" style={{ width: 59 }} className="mb-1" />
             <p className="text-center uppercase whitespace-nowrap font-['Inter',sans-serif] font-medium text-[14px] leading-[28px]">
@@ -88,7 +89,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               <br />people already
             </p>
           </div>
-          <img
+          <MotionImage
             src="/hero-loved-line-mobile.svg"
             alt=""
             width={91}
@@ -147,11 +148,11 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             {/* iPhone */}
             <div className="absolute z-10" style={{ left: "59px", top: "505px", width: "310px" }}>
               <img src="/hero-iphone.png" alt="Sensay app" className="w-full" />
-              <img src="/phone-text-and-white-logo.svg" alt="" className="absolute" style={{ left: "14%", top: "27%", width: "72%" }} />
+              <MotionImage src="/phone-text-and-white-logo.svg" alt="" className="absolute" style={{ left: "14%", top: "27%", width: "72%" }} />
             </div>
 
             {/* Dashed connector */}
-            <img
+            <MotionImage
               src="/hero-dashed-1-tablet.svg"
               alt=""
               className="absolute z-10 pointer-events-none"
@@ -183,14 +184,14 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               style={{ left: "80px", top: "50px", width: "280px", height: "50px" }}
             >
               Start free — no signup
-              <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Private beta</BetaStamp>
+              <BetaStamp size="sticker" delayMs={900} className="absolute -top-5 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
             </a>
             <HeroSeeHow
               className="absolute font-bold text-[18px] leading-[28px] uppercase text-black/60"
               style={{ left: "165px", top: "115px" }}
             />
             <div className="absolute" style={{ right: "113px", top: "32px", width: "312px" }}>
-              <img src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
+              <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
               <div className="absolute flex flex-col items-center" style={{ top: "4.5%", left: "63%", transform: "translateX(-50%)" }}>
                 <img src="/loved-avatars.svg" alt="" className="mb-1" style={{ width: "59px" }} />
                 <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: "14px", lineHeight: "28px" }}>
@@ -246,10 +247,10 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
 
             <div className="absolute z-[15]" style={{ left: "124px", top: "505px", width: "310px" }}>
               <img src="/hero-iphone.png" alt="Sensay app" className="w-full" />
-              <img src="/phone-text-and-white-logo.svg" alt="" className="absolute" style={{ left: "14%", top: "27%", width: "72%" }} />
+              <MotionImage src="/phone-text-and-white-logo.svg" alt="" className="absolute" style={{ left: "14%", top: "27%", width: "72%" }} />
             </div>
 
-            <img
+            <MotionImage
               src="/hero-dashed-1-tablet.svg"
               alt=""
               className="absolute z-10 pointer-events-none"
@@ -278,14 +279,14 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               style={{ left: "101px", top: "50px", width: "353px", height: "50px" }}
             >
               Start free — no signup
-              <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Private beta</BetaStamp>
+              <BetaStamp size="sticker" delayMs={900} className="absolute -top-5 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
             </a>
             <HeroSeeHow
               className="absolute font-bold text-[18px] leading-[28px] uppercase text-black/60"
               style={{ left: "208px", top: "115px" }}
             />
             <div className="absolute" style={{ right: "142px", top: "32px", width: "312px" }}>
-              <img src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
+              <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
               <div className="absolute flex flex-col items-center" style={{ top: "4.5%", left: "63%", transform: "translateX(-50%)" }}>
                 <img src="/loved-avatars.svg" alt="" className="mb-1" style={{ width: "74px" }} />
                 <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: "14px", lineHeight: "28px" }}>

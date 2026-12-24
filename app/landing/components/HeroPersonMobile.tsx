@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import MotionImage from "./MotionImage";
 
 const IDLE_TIMEOUT = 60_000;
 
@@ -93,7 +94,7 @@ export default function HeroPersonMobile({ src = '/video/last.webm' }: { src?: s
           <source src={src} type={src.endsWith('.webm') ? 'video/webm' : 'video/mp4'} />
         </video>
       </div>
-      <img
+      <MotionImage
         src="/hero-dashed-mobile.svg"
         alt=""
         className="absolute z-20 w-[204px] max-[359px]:w-[163px] top-[5px] max-[359px]:top-[4px] left-[100px] max-[359px]:left-[71px]"
