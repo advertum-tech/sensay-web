@@ -12,7 +12,8 @@ export const dynamic = "error";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...getStories(), ...getDemos()].map(({ slug }) => ({ slug }));
+  const slugs = new Set([...getStories(), ...getDemos()].map(item => item.slug));
+  return Array.from(slugs, slug => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
