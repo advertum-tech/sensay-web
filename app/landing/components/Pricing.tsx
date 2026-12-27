@@ -4,7 +4,7 @@ import { useState, useRef } from "react";
 import {
   LuSparkles,
   LuMessageSquare, LuStickyNote, LuMail,
-  LuFileText, LuMic, LuFileAudio, LuInfinity,
+  LuFileText, LuMic, LuFileAudio,
 } from "react-icons/lu";
 import { SiApple } from "react-icons/si";
 import { FaWindows, FaAppStoreIos, FaAndroid, FaLinux } from "react-icons/fa";
@@ -19,33 +19,30 @@ import { locale } from "@/app/locales";
 import PrimaryDownload from "./PrimaryDownload";
 import DownloadPicker from "@/app/components/DownloadPicker";
 
-// Card content: weekly word limit sits right under the price; the closing block
-// is concrete use cases (who/what it's for) with small Lucide icons.
-const PLAN_FREE = {
-  limit: "7,000",
-  unit: "words / week",
+// Each card is a way to use the app, not a plan, so it shows no plan name or
+// word limit. The list is concrete use cases with small Lucide icons.
+const CARD_LITTLE = {
+  name: "A little",
   uses: [
     { Icon: LuMessageSquare, label: "Quick chat replies" },
     { Icon: LuStickyNote, label: "Notes to self" },
     { Icon: LuMail, label: "The odd email" },
   ],
 };
-const PLAN_PRO = {
-  limit: "30,000",
-  unit: "words / week",
+const CARD_LOT = {
+  name: "A lot",
   uses: [
     { Icon: LuMail, label: "Long emails, all day" },
     { Icon: LuFileText, label: "Docs & reports" },
     { Icon: LuSparkles, label: "AI prompts & chats" },
   ],
 };
-const PLAN_MAX = {
-  limit: "Unlimited",
-  unit: "words / week",
+const CARD_ALL_DAY = {
+  name: "All day",
   uses: [
     { Icon: LuMic, label: "All-day dictation" },
     { Icon: LuFileAudio, label: "Meeting transcripts" },
-    { Icon: LuInfinity, label: "No weekly cap" },
+    { Icon: LuFileText, label: "Long first drafts" },
   ],
 };
 
@@ -80,7 +77,7 @@ export default function Pricing() {
           className="absolute origin-top-left font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium"
           style={{ left: 492, top: 102, width: 200, transform: 'rotate(-5deg)' }}
         >
-          <span className="font-bold">Pick how much you talk. </span><span>The right plan clicks once you start.</span>
+          <span className="font-bold">Talk a little or all day. </span><span>There’s no plan to pick.</span>
         </p>
       </div>
 
@@ -105,37 +102,37 @@ export default function Pricing() {
 
           {/* Mobile-only supplement (tablet supplement lives in 834-wrapper above) */}
           <p className="mt-4 font-['Inter',sans-serif] uppercase text-[16px] leading-[28px] text-black max-[499px]:max-w-[193px] md:hidden">
-            <span className="font-bold">Pick how much you talk. </span><span className="font-medium">The right plan clicks once you start.</span>
+            <span className="font-bold">Talk a little or all day. </span><span className="font-medium">There’s no plan to pick.</span>
           </p>
 
           <p
             className="hidden xl:block xl:absolute font-['Inter',sans-serif] xl:text-[16px] xl:leading-[28px] xl:uppercase xl:text-black xl:font-medium xl:origin-top-left xl:right-[215px] min-[1500px]:!right-[278px]"
             style={{ top: -20, width: 200, transform: 'rotate(-5deg)' }}
           >
-            <span className="font-bold">Pick how much you talk.</span> The right plan clicks once you start.
+            <span className="font-bold">Talk a little or all day.</span> There’s no plan to pick.
           </p>
         </div>
 
-        {/* 3 price cards — constrained 1180px sub-grid centered */}
+        {/* 3 usage cards — constrained 1180px sub-grid centered */}
         <div className="md:max-w-[1180px] md:mx-auto">
 
-          {/* Every plan is free, so the billing toggle gives way to this label. */}
+          {/* The app is free for now, so the billing toggle gives way to this label. */}
           <div className="mb-5 flex justify-center md:justify-end">
             <span className="inline-flex items-center h-[36px] px-4 rounded-[20px] bg-[#FF4122] text-white font-['Inter',sans-serif] font-bold text-[13px] uppercase">
-              All plans are currently free
+              Free for a limited time
             </span>
           </div>
 
           <div className="flex flex-col md:flex-row gap-5">
 
-            {/* FREE */}
+            {/* A LITTLE */}
             <div
               className="relative flex-1 bg-[#fcfbfa] rounded-[20px] p-6 md:p-8 flex flex-col"
               onMouseEnter={() => freeAnimRef.current?.start()}
               onMouseLeave={() => freeAnimRef.current?.stop()}
             >
-              <span className="absolute top-6 right-6 md:top-8 md:right-8 inline-flex items-center bg-[#FF4122] text-white font-['Inter',sans-serif] font-bold text-[16px] uppercase rounded-[20px] px-5 h-[40px]">
-                FREE
+              <span className="absolute top-6 right-6 md:top-8 md:right-8 inline-flex items-center bg-[#FF4122] text-white font-['Inter',sans-serif] font-bold text-[16px] uppercase rounded-[20px] px-5 h-[40px] md:max-lg:text-[12px] md:max-lg:px-2.5 md:max-lg:h-[28px]">
+                {CARD_LITTLE.name}
               </span>
               <div className="flex-1 flex flex-col min-[500px]:max-md:flex-row min-[500px]:max-md:gap-6">
                 <div className="min-[500px]:max-md:basis-[45%] min-[500px]:max-md:shrink-0">
@@ -146,7 +143,7 @@ export default function Pricing() {
                 </div>
                 <div className="min-[500px]:max-md:basis-[55%] min-[500px]:max-md:items-end flex-1 flex">
                   <ul className="flex-1 flex flex-col gap-3 min-[500px]:max-md:pb-1.5">
-                    {PLAN_FREE.uses.map(({ Icon, label }) => (
+                    {CARD_LITTLE.uses.map(({ Icon, label }) => (
                       <li key={label} className="flex items-center gap-3 font-['Inter',sans-serif] text-[15px] leading-[24px] text-black/75">
                         <Icon size={18} className="shrink-0 text-black/40" />
                         <span>{label}</span>
@@ -155,27 +152,16 @@ export default function Pricing() {
                   </ul>
                 </div>
               </div>
-              <div className="mt-5 md:mt-7 -mx-6 md:-mx-8 border-t-[4px] border-dotted border-sand" />
-              <p className="mt-5 md:mt-7 flex items-baseline gap-1.5">
-                <span className="font-bold text-[22px] leading-none text-black">{PLAN_FREE.limit}</span>
-                <span className="text-[14px] lowercase text-black/45">{PLAN_FREE.unit}</span>
-              </p>
             </div>
 
-            {/* PRO */}
+            {/* A LOT */}
             <div
               className="relative flex-1 bg-[#2f2f2f] rounded-[20px] p-6 md:p-8 flex flex-col"
               onMouseEnter={() => proAnimRef.current?.start()}
               onMouseLeave={() => proAnimRef.current?.stop()}
             >
-              <div className="absolute -top-[14px] inset-x-0 flex justify-center pointer-events-none">
-                <span className="pointer-events-auto whitespace-nowrap relative inline-flex items-center justify-center bg-[#FF4122] text-white font-['Inter',sans-serif] font-bold text-[11px] leading-none uppercase rounded-full px-7 h-[28px]">
-                  <LuSparkles size={11} className="absolute left-3 top-1/2 -translate-y-1/2" />
-                  <span className="translate-y-[1px]">Popular</span>
-                </span>
-              </div>
-              <span className="absolute top-6 right-6 md:top-8 md:right-8 inline-flex items-center bg-[#c3beac] text-[#FF4122] font-['Inter',sans-serif] font-bold text-[16px] uppercase rounded-[20px] px-5 h-[40px]">
-                PRO
+              <span className="absolute top-6 right-6 md:top-8 md:right-8 inline-flex items-center bg-[#c3beac] text-[#FF4122] font-['Inter',sans-serif] font-bold text-[16px] uppercase rounded-[20px] px-5 h-[40px] md:max-lg:text-[12px] md:max-lg:px-2.5 md:max-lg:h-[28px]">
+                {CARD_LOT.name}
               </span>
               <div className="flex-1 flex flex-col min-[500px]:max-md:flex-row min-[500px]:max-md:gap-6">
                 <div className="min-[500px]:max-md:basis-[45%] min-[500px]:max-md:shrink-0">
@@ -186,7 +172,7 @@ export default function Pricing() {
                 </div>
                 <div className="min-[500px]:max-md:basis-[55%] min-[500px]:max-md:items-end flex-1 flex">
                   <ul className="flex-1 flex flex-col gap-3 min-[500px]:max-md:pb-1.5">
-                    {PLAN_PRO.uses.map(({ Icon, label }) => (
+                    {CARD_LOT.uses.map(({ Icon, label }) => (
                       <li key={label} className="flex items-center gap-3 font-['Inter',sans-serif] text-[15px] leading-[24px] text-[#ded8cc]">
                         <Icon size={18} className="shrink-0 text-[#FF4122]" />
                         <span>{label}</span>
@@ -195,21 +181,16 @@ export default function Pricing() {
                   </ul>
                 </div>
               </div>
-              <div className="mt-5 md:mt-7 -mx-6 md:-mx-8 border-t-[4px] border-dotted border-white/25" />
-              <p className="mt-5 md:mt-7 flex items-baseline gap-1.5">
-                <span className="font-bold text-[22px] leading-none text-white">{PLAN_PRO.limit}</span>
-                <span className="text-[14px] lowercase text-white/45">{PLAN_PRO.unit}</span>
-              </p>
             </div>
 
-            {/* MAX */}
+            {/* ALL DAY */}
             <div
               className="relative flex-1 bg-[#bfb9ac] rounded-[20px] p-6 md:p-8 flex flex-col"
               onMouseEnter={() => maxAnimRef.current?.start()}
               onMouseLeave={() => maxAnimRef.current?.stop()}
             >
-              <span className="absolute top-6 right-6 md:top-8 md:right-8 inline-flex items-center bg-[#79736d] text-[#e3dad0] font-['Inter',sans-serif] font-bold text-[16px] uppercase rounded-[20px] px-5 h-[40px]">
-                MAX
+              <span className="absolute top-6 right-6 md:top-8 md:right-8 inline-flex items-center bg-[#79736d] text-[#e3dad0] font-['Inter',sans-serif] font-bold text-[16px] uppercase rounded-[20px] px-5 h-[40px] md:max-lg:text-[12px] md:max-lg:px-2.5 md:max-lg:h-[28px]">
+                {CARD_ALL_DAY.name}
               </span>
               <div className="flex-1 flex flex-col min-[500px]:max-md:flex-row min-[500px]:max-md:gap-6">
                 <div className="min-[500px]:max-md:basis-[45%] min-[500px]:max-md:shrink-0">
@@ -220,7 +201,7 @@ export default function Pricing() {
                 </div>
                 <div className="min-[500px]:max-md:basis-[55%] min-[500px]:max-md:items-end flex-1 flex">
                   <ul className="flex-1 flex flex-col gap-3 min-[500px]:max-md:pb-1.5">
-                    {PLAN_MAX.uses.map(({ Icon, label }) => (
+                    {CARD_ALL_DAY.uses.map(({ Icon, label }) => (
                       <li key={label} className="flex items-center gap-3 font-['Inter',sans-serif] text-[15px] leading-[24px] text-black/75">
                         <Icon size={18} className="shrink-0 text-black/40" />
                         <span>{label}</span>
@@ -229,16 +210,11 @@ export default function Pricing() {
                   </ul>
                 </div>
               </div>
-              <div className="mt-5 md:mt-7 -mx-6 md:-mx-8 border-t-[4px] border-dotted border-black/20" />
-              <p className="mt-5 md:mt-7 flex items-baseline gap-1.5">
-                <span className="font-bold text-[22px] leading-none text-black">{PLAN_MAX.limit}</span>
-                <span className="text-[14px] lowercase text-black/50">{PLAN_MAX.unit}</span>
-              </p>
             </div>
 
           </div>
 
-          {/* Foundation CTA — one shared button for every plan (same intent as the header CTA),
+          {/* Foundation CTA — one shared button for every card (same intent as the header CTA),
               sitting as the base the cards rest on. No per-card purchase button. */}
           <div className="mt-5">
             <PrimaryDownload platform={platform} location="pricing_button" openPicker={handleOtherPlatforms} />

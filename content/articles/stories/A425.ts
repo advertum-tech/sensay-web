@@ -4,6 +4,7 @@ export const story425: StorySource = {
   id: "A425",
   status: "published",
   publishedAt: "2026-12-20T16:24:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Choosing an app",
   headline: ["MacWhisper alternatives", "for dictation and audio files"],
   summary: "First decide which MacWhisper job you need to replace. For a new sentence typed at your cursor, Superwhisper’s free plan dictates with local Whisper models on macOS 14 or later. For a recording you already have, Superwhisper needs Pro, while MacWhisper takes the file by drag and drop and exports subtitles and documents. Plans and limits checked December 20, 2026.",
@@ -111,7 +112,7 @@ export const story425: StorySource = {
           label: "Free plan",
           outro: " includes unlimited dictation with local Whisper models, custom vocabulary and up to two modes without AI processing. New users also get 3,000 words of Pro features before the app falls back to Free."
         },
-        "If you only need dictation and don’t mind a hosted speech service, Sensay is another option on macOS 13 or later. Click in the note, hold the recording shortcut, say the sentence and release. The text lands at the cursor. Sensay sends the recording to a speech service over the network and doesn’t transcribe files, so it replaces only this half of MacWhisper. It’s free during the private beta.",
+        "If you only need dictation and don’t mind a hosted speech service, Sensay is another option on macOS 13 or later. Click in the note, hold the recording shortcut, say the sentence and release. The text lands at the cursor. Sensay sends the recording to a speech service over the network and doesn’t transcribe files, so it replaces only this half of MacWhisper. It’s free for a limited time, with no account to create.",
         {
           intro: "For more Superwhisper replacements across Windows, Mac and Linux, see",
           storyId: "A036",

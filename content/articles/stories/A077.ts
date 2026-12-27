@@ -4,7 +4,7 @@ export const story077: StorySource = {
   id: "A077",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-21T15:13:11Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Mac budget",
   headline: [
     "Free dictation for",
@@ -34,10 +34,10 @@ export const story077: StorySource = {
         values: ["Hold the recording shortcut, speak and release.", "Check your allowance against 2,100 words plus retries."],
       },
       {
-        label: "Sensay beta",
+        label: "Sensay",
         values: [
-          "Hold to record on macOS 13+.",
-          "Free lists 7,000 words a week, so 2,100 leaves 4,900. Check how retries count. Needs internet. Free in beta.",
+          "Hold to record on macOS 13+. No account needed.",
+          "Free for a limited time. Check that the offer still stands. Needs internet.",
         ],
       },
     ]
@@ -56,10 +56,10 @@ export const story077: StorySource = {
           outro: " had a weekly allowance. After the trial, sign in on your Mac and look for your plan and weekly usage in Settings. Use the number your account shows. If it showed exactly 2,100 words, there would be no room for an extra 50-word note. Your own speaking sample gives a better estimate than a fixed conversion from minutes."
         },
         {
-          intro: "Sensay Free has a fixed weekly figure. As of December 21, 2026,",
-          link: "https://www.sensay.app/#start-for-free",
-          label: "the Sensay plan list",
-          outro: " shows 7,000 words a week on Free. Your 2,100 words fit, with 4,900 left for retries and extra notes. The same list says every plan is free during the private beta and prices will be announced at launch, so treat 7,000 as a beta figure. The page doesn’t say how retries are counted. Check the counter in the app after a week of notes."
+          intro: "With Sensay, the question is how long the offer lasts. As of December 27, 2026,",
+          link: "https://www.sensay.app/",
+          label: "the Sensay home page",
+          outro: " says the app is free for a limited time and gives no end date. There’s no account to create. Check the page again before you move a daily habit of 42 notes a week into it."
         }
       ]
     },
@@ -89,7 +89,7 @@ export const story077: StorySource = {
           intro: "If you’d rather release a key to end each note, try",
           link: "https://www.sensay.app/facts",
           label: "Sensay on a compatible Mac",
-          outro: ". Use macOS 13 or later on Intel or Apple silicon and stay online for hosted recognition. The private beta requires no card. Recheck access after the beta before relying on it for regular notes.",
+          outro: ". Use macOS 13 or later on Intel or Apple silicon and stay online for hosted recognition. Download it, allow the microphone and Accessibility, and try the rehearsal room line in a third note.",
         }
       ]
     },

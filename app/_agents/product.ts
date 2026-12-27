@@ -3,7 +3,7 @@ import { buildVersions, downloadUrls, linuxDownloads } from "@/app/utils/downloa
 
 export const origin = en.metadata.url;
 export const productSummary = "Sensay is a desktop dictation app for macOS, Windows and Linux. Speak into your microphone to enter text at the cursor.";
-export const beta = "Sensay is free during the private beta. No payment card is required.";
+export const beta = "Sensay is free for a limited time. No account or payment card is required.";
 
 export const facts = [
   ["How do I dictate?", "Click in a text field, hold the recording shortcut, speak and release. Review the text before sending. Start with a short sentence in a blank note."],

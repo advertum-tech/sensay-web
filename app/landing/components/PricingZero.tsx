@@ -12,7 +12,7 @@ type Tone = "light" | "dark";
 const QUIPS: Record<Plan, ReactNode> = {
   free: <>Free.<br />Of course.</>,
   pro: <>Also free.<br />Seriously.</>,
-  max: <>Unlimited, for zero.<br />We checked twice.</>,
+  max: <>Still free.<br />We checked twice.</>,
 };
 
 // Max spins longer than Pro, so it is the last one to stop.

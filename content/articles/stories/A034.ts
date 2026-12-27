@@ -4,7 +4,7 @@ export const flowAlternatives: StorySource = {
   id: "A034",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-19T20:27:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Choosing an app",
   headline: ["Wispr Flow alternatives", "for Mac, Windows and Linux"],
   summary: "For Windows x64 and Ubuntu ARM64, try Sensay if hosted recognition works for you or Handy for an on-device model. Wispr Flow lists only x86_64 for Linux. On macOS 15 or later, FluidVoice offers local dictation for personal use at no charge.",
@@ -79,7 +79,7 @@ export const flowAlternatives: StorySource = {
       {
         label: "Sensay",
         values: [
-          "macOS 13+, Windows 10/11 x64, Linux x86_64 and ARM64. Free tier lists 7,000 words a week during private beta.",
+          "macOS 13+, Windows 10/11 x64, Linux x86_64 and ARM64. Free for a limited time, no account needed.",
           "Hosted recognition sends audio over the network. Hold the shortcut and release to insert at the cursor.",
         ],
       },
@@ -138,7 +138,7 @@ export const flowAlternatives: StorySource = {
         { intro: "If a hosted speech service is acceptable, the", link: "https://www.sensay.app/download", label: "Sensay downloads", outro: " include a Windows x64 EXE and an Ubuntu ARM64 DEB. Check your organization’s rules for apps and hosted audio." },
         { intro: "On Windows, follow the", storyId: "A078", label: "installer checks", outro: " and stop if you can’t verify the publisher." },
         { intro: "With", link: "https://www.sensay.app/facts", label: "Sensay’s hosted recognition", outro: ", the recording goes to a speech service over the network. The Local setting on Mac and Linux requires a speech server you run and can reach." },
-        { intro: "The", link: "https://www.sensay.app/", label: "Sensay plan list", outro: " shows 7,000 words per week on Free. The 2,050-word example fits with 4,950 words left if you start with the full allowance. All plans are free during the private beta. Recheck the terms when it ends." },
+        { intro: "As of December 27, 2026, the", link: "https://www.sensay.app/", label: "Sensay home page", outro: " says the app is free for a limited time and needs no account, so there’s nothing to sign in to at either desk. It gives no end date. Recheck the offer before you settle on one app for both computers." },
         { intro: "If audio needs to stay on each computer, check", link: "https://handy.computer/download", label: "Handy’s Windows x64 and Linux ARM builds", outro: ". Look for the Ubuntu file ending in _arm64.deb. Download a suitable speech model on both machines and start with plain local transcription." },
         { intro: "Handy is an open-source option. Check the", storyId: "A112", label: "app and model licenses", outro: " separately." },
         { intro: "If you want local cleanup on the Windows laptop and a matching Linux app,", link: "https://spokenly.app/linux", label: "Spokenly for Linux", outro: " lists an ARM64 DEB for Ubuntu 24.04 or later. Its AppImage is x86_64 only." },

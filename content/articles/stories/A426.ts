@@ -4,6 +4,7 @@ export const story426: StorySource = {
   id: "A426",
   status: "published",
   publishedAt: "2026-12-20T17:04:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Accessibility",
   headline: ["Draft and edit by voice", "with dysgraphia"],
   summary: "Make a three-word plan, dictate one sentence for each word, then have the computer read the paragraph back and fix only the word that sounds wrong. On a Mac, Voice Control replaces a word when you say “Replace screen with green.” On Windows 11, voice access corrects it from a numbered list or letter by letter. Undo with Command-Z or Ctrl+Z, or say “Undo that” in voice access. Commands checked in Apple and Microsoft documentation on December 20, 2026.",
@@ -36,7 +37,7 @@ export const story426: StorySource = {
           label: "Apple’s Dictation guide",
           outro: ". On Windows, select a text field and press the Windows logo key + H. Voice typing needs an internet connection.",
         },
-        "Sensay is another way to do this step on macOS 13 or later, Windows 10 and 11, and Linux. Click in the note, hold the recording shortcut, say one sentence and release. The text lands at the cursor. Sensay sends the recording to a speech service over the network, and it’s free during the private beta. It has no voice commands, so fixing and undoing happen with the tools in the next two chapters.",
+        "Sensay is another way to do this step on macOS 13 or later, Windows 10 and 11, and Linux. Click in the note, hold the recording shortcut, say one sentence and release. The text lands at the cursor. Sensay sends the recording to a speech service over the network. It’s free for a limited time and needs no account. It has no voice commands, so fixing and undoing happen with the tools in the next two chapters.",
         {
           intro: "Sensay needs you to hold a key for the whole sentence. If holding a combination is hard, read",
           storyId: "A328",

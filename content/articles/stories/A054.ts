@@ -4,7 +4,7 @@ export const story054: StorySource = {
   id: "A054",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-20T17:08:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Replacing Dragon",
   headline: [
     "Replacing Dragon",
@@ -63,7 +63,7 @@ export const story054: StorySource = {
           intro: "If a held key suits you,",
           link: "https://www.sensay.app/facts",
           label: "Sensay",
-          outro: " can enter a dictated note on a supported desktop. It is free during the private beta. Treat spoken window control and importing Dragon vocabulary as separate requirements."
+          outro: " can enter a dictated note on a supported desktop. It is free for a limited time and needs no account. Treat spoken window control and importing Dragon vocabulary as separate requirements."
         }
       ]
     },
@@ -109,7 +109,7 @@ export const story054: StorySource = {
           label: "voice access command list",
           outro: ". Voice access is part of Windows 11, so this whole check costs nothing extra."
         },
-        "Sensay covers only step 1 and the dictation in steps 3 and 4. It has no vocabulary and no voice commands, so a wrong Keldren is fixed by hand every time, and the window switch happens with your mouse or keyboard. Count those as manual actions. Sensay is free during the private beta.",
+        "Sensay covers only step 1 and the dictation in steps 3 and 4. It has no vocabulary and no voice commands, so a wrong Keldren is fixed by hand every time, and the window switch happens with your mouse or keyboard. Count those as manual actions. Running these steps in Sensay costs nothing while its limited-time free offer lasts.",
         {
           intro: "On a Mac, run the same four steps with Voice Control and check",
           link: "https://support.apple.com/en-mz/guide/mac-help/mchl3eb7b79a/mac",

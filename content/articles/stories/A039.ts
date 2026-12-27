@@ -4,7 +4,7 @@ export const story039: StorySource = {
   id: "A039",
   status: "published",
   publishedAt: "2026-12-14T19:32:59Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Mac alternatives",
   headline: [
     "When to replace",
@@ -34,7 +34,7 @@ export const story039: StorySource = {
           intro: "Check the computer first.",
           link: "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements",
           label: "Wispr’s device guide",
-          outro: " lists macOS 12 or later on Intel and Apple silicon. Sensay supports those processors from macOS 13. Plan on a connection for Flow and for Sensay’s hosted recognition. Sensay is free during private beta."
+          outro: " lists macOS 12 or later on Intel and Apple silicon. Sensay supports those processors from macOS 13. Plan on a connection for Flow and for Sensay’s hosted recognition. Sensay is free for a limited time, with no account to create."
         },
         {
           intro: "If a week of catalog work could exceed your",

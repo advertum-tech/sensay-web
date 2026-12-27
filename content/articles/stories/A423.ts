@@ -4,6 +4,7 @@ export const story423: StorySource = {
   id: "A423",
   status: "published",
   publishedAt: "2026-12-19T20:26:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Choosing for a team",
   headline: ["Dictation software", "for a three-person office"],
   summary: "For three people on Mac, Windows and Linux, Wispr Flow Pro and Typeless Pro both cost $432 a year on annual billing (US list prices on December 19, 2026). Monthly, Flow is $45 and Typeless $90. Both send audio to the cloud, and each person still needs edit rights in the shared document. One person can start on a free plan; move to a team plan when you need one bill and control over who has access.",
@@ -152,10 +153,10 @@ export const story423: StorySource = {
         },
         "Wispr doesn’t publish a fixed Free number. You see it only after installing Flow, so you can’t compare it with Typeless’s 2,000 words in advance.",
         {
-          intro: "Sensay is another free option for one person while its",
+          intro: "Sensay is another option for one person. As of December 27, 2026, it’s",
           link: "https://www.sensay.app/",
-          label: "private beta",
-          outro: " lasts: Free lists 7,000 words a week and needs no card. It runs on macOS 13 or later, Windows 10 and 11 on x64, and Linux on x86_64 and ARM64. It sends recordings to a hosted speech service and inserts text at the cursor without a style rewrite. Recheck the terms when the beta ends."
+          label: "free for a limited time",
+          outro: ", with no account or card. It runs on macOS 13 or later, Windows 10 and 11 on x64, and Linux on x86_64 and ARM64. It sends recordings to a hosted speech service and inserts text at the cursor without a style rewrite. Recheck the offer before Ana’s client emails depend on it."
         },
         { figure: {
           type: "decision-tree", title: "Free accounts or a team plan?",

@@ -4,7 +4,7 @@ export const crossPlatform: StorySource = {
   id: "A038",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-16T18:52:37Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Cross-platform apps",
   headline: ["Dictation apps for Mac,", "Windows and Linux"],
   summary: "Sensay and Handy list downloads for Mac, Windows and Linux. If one machine runs Windows on ARM, start with Handy’s ARM64 installer. Sensay lists only x64 for Windows.",
@@ -61,7 +61,7 @@ export const crossPlatform: StorySource = {
       body: [
         "Replace just the Windows laptop with an ARM64 machine. That breaks the three-way match for Sensay’s listed builds. Handy lists a native Windows ARM64 installer, an Apple silicon DMG and an ARM64 DEB.",
         { intro: "If you need one tool across all three, that gives you another candidate to check with IT. Review the system requirements and", link: "https://handy.computer/docs", label: "Handy’s model setup", outro: " on each machine. Leave room for a local speech model and check microphone and insertion permissions on each desktop." },
-        "If you need to use all three computers without a subscription, check how long the free offer lasts too. Handy is open source and free. Sensay’s current offer covers its private beta.",
+        "If you need to use all three computers without a subscription, check how long the free offer lasts too. Handy is open source and free. Sensay is free for a limited time and needs no account on any of the three. Recheck its offer before you set up the last machine.",
       ],
     },
     {

@@ -4,7 +4,7 @@ export const story377: StorySource = {
   id: "A377",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-21T15:10:34Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Desktop writing",
   headline: [
     "Choosing speech to text",
@@ -42,7 +42,7 @@ export const story377: StorySource = {
         label: "Sensay",
         values: [
           "Mac, Windows x64 and Linux. Hold to speak, release to insert.",
-          "Hosted mode needs internet. Free during beta."
+          "Hosted mode needs internet. Free for a limited time."
         ]
       }
     ]
@@ -69,7 +69,7 @@ export const story377: StorySource = {
           intro: "For",
           link: "https://www.sensay.app/facts",
           label: "Sensay",
-          outro: ", check your machine first. The desktop builds cover macOS 13 or later, x64 Windows 10 and 11, and x86_64 or ARM64 Linux. In hosted mode you send audio over the network. Hold your recording key and release it when the sentence ends. Sensay is free during the private beta."
+          outro: ", check your machine first. The desktop builds cover macOS 13 or later, x64 Windows 10 and 11, and x86_64 or ARM64 Linux. In hosted mode you send audio over the network. Hold your recording key and release it when the sentence ends. Sensay is free for a limited time and needs no account."
         },
         {
           intro: "Here’s how that check picks a file. Suppose your laptop runs Ubuntu. Open a terminal and run uname -m. If it prints aarch64, your processor is ARM64. On the",

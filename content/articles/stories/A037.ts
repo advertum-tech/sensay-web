@@ -4,10 +4,10 @@ export const freePlans: StorySource = {
   id: "A037",
   status: "published",
   publishedAt: "2026-12-14T18:47:42Z",
-  updatedAt: "2026-12-19T20:18:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Free dictation software",
   headline: ["Free dictation software", "after the trial ends"],
-  summary: "For free dictation after a trial, start with Win + H, Mac Dictation or a local model in Handy. None of them rewrites your text with AI unless you set that up. Wispr Flow Free edits by default but drops back to a weekly allowance after the trial. Sensay is free during private beta. Conditions checked December 19, 2026.",
+  summary: "For free dictation after a trial, start with Win + H, Mac Dictation or a local model in Handy. None of them rewrites your text with AI unless you set that up. Wispr Flow Free edits by default but drops back to a weekly allowance after the trial. Sensay is free for a limited time and needs no account. Conditions checked December 19, 2026, and Sensay’s on December 27.",
   cover: {
     type: "comparison",
     title: "What can you use in week six?",
@@ -45,8 +45,8 @@ export const freePlans: StorySource = {
       {
         label: "Sensay",
         values: [
-          "Hosted recognition over the network. Free allows 7,000 dictated words a week during private beta. No card.",
-          "No AI rewrite. Recheck the terms when the beta ends.",
+          "Mac, Windows and Linux. Hosted recognition over the network. No account or card.",
+          "No AI rewrite. Free for a limited time, so recheck the offer before week six.",
         ],
       },
     ],
@@ -60,7 +60,7 @@ export const freePlans: StorySource = {
         "Imagine an offer for a seven-day trial. You start on Thursday and finish the first booklet on Friday. The trial will be over before the second concert. A successful first draft tells you very little about the other five.",
         "Check the plan and billing screen before accepting an offer. Write down when the trial ends, whether a charge is scheduled and how to cancel if required. Find out which features you’ll keep without paying. If you can’t establish that, leave the trial out of your six-week plan.",
         "Separate two things in week six. Recognition turns your voice into words. AI editing then changes those words: it removes fillers, fixes grammar or rewords. Some free options give you only the first. Wispr Flow gives you both, within a weekly allowance.",
-        "We checked publisher documentation and plan pages on December 19, 2026. We didn’t run these apps before or after a trial. A weekly allowance can matter more than the length of a trial. Look at the week with the longest program.",
+        "We checked publisher documentation and plan pages on December 19, 2026, and Sensay’s terms on December 27. We didn’t run these apps before or after a trial. A weekly allowance can matter more than the length of a trial. Look at the week with the longest program.",
       ],
     },
     {
@@ -131,7 +131,7 @@ export const freePlans: StorySource = {
           outro: ", which lists Italian among 25 languages. It detects the language automatically, so there’s no language setting to change. It writes numbers as words, so expect “tre”, not “3”."
         },
         "Check three things in the result: “lunedì” ends in ì with the accent, “tre” is there, and the sentence ends with a full stop. A missing accent is a small fix in one line. Across six booklets of Italian names and titles, count how often you’d make it.",
-        "We checked these steps in publisher documentation only. We didn’t dictate the line in any of these apps, during or after a trial. Sensay’s public pages we checked don’t list supported languages, so run the Italian line before you rely on it for Italian."
+        "We checked these steps in publisher documentation only. We didn’t dictate the line in any of these apps, during or after a trial. Sensay’s home page says it supports 50+ languages but doesn’t name Italian among its examples, so run the Italian line before you rely on it."
       ]
     },
     {
@@ -143,13 +143,13 @@ export const freePlans: StorySource = {
         { intro: "If you aren’t sure which file fits your computer, use the", storyId: "A038", label: "package guide for Mac, Windows and Linux", outro: "." },
         { intro: "On first launch, Handy asks you to pick a model to download. Then click into the document and press the shortcut. The", link: "https://handy.computer/docs", label: "getting started guide", outro: " lists Option + Space, a Mac key. On Windows or Linux, open Handy’s settings, check the Transcribe shortcut and click it to set your own key combination. Speak, press the shortcut again, and the text is pasted at the cursor." },
         { intro: "Handy doesn’t rewrite your words unless you turn on", link: "https://handy.computer/docs/post-processing", label: "post-processing", outro: " and add a provider, an API key, a model and a prompt. Transcribe a few names from the program first. If you spend the evening correcting them, you have a reason to keep looking." },
-        { intro: "If you want to try holding a shortcut to dictate into your editor,", link: "https://www.sensay.app/download", label: "Sensay", outro: " is free during its private beta and requires no card. It runs on macOS 13 or later, Windows 10 and 11 on x64, and Linux. Pick your package with the same guide." },
+        { intro: "If you want to try holding a shortcut to dictate into your editor,", link: "https://www.sensay.app/download", label: "Sensay", outro: " is a direct download with no account to create and no card to enter. It runs on macOS 13 or later, Windows 10 and 11 on x64, and Linux. Pick your package with the same guide." },
         "After installing Sensay, allow microphone access and the permissions needed for insertion. Click below the concert title, hold the recording shortcut, say “The doors open at six” and release. The text appears at the cursor without an AI rewrite.",
         {
           intro: "The",
-          link: "https://www.sensay.app/#start-for-free",
-          label: "Sensay plan list",
-          outro: " shows 7,000 dictated words per week on Free, 30,000 on Pro and no weekly cap on Max. Hosted recognition means the recording goes to a speech service over the network. All plans are free during the private beta. Keep another option for the remaining booklets unless the terms still cover your full run.",
+          link: "https://www.sensay.app/",
+          label: "Sensay home page",
+          outro: " says the app is free for a limited time and gives no end date. Hosted recognition means the recording goes to a speech service over the network. Keep another option ready for the remaining booklets in case the offer ends before your sixth Friday.",
         },
       ],
     },

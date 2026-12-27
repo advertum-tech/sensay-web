@@ -4,7 +4,7 @@ export const story238: StorySource = {
   id: "A238",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-19T20:12:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "AI cleanup",
   headline: [
     "What AI dictation",
@@ -64,7 +64,7 @@ export const story238: StorySource = {
           intro: "Sensay’s",
           link: "https://www.sensay.app/facts",
           label: "hosted recognition",
-          outro: " sends the recording to a speech service over the network. It’s free during the private beta."
+          outro: " sends the recording to a speech service over the network. It’s free for a limited time, with no account to create."
         },
         "Light. Flow uses Light when no level is set. It removes filler words and fixes grammar. A new Superwhisper install starts with one mode that uses the Message preset. Message removes speech artifacts and filler words and fixes grammar and punctuation.",
         "Neither page says whether “one hundred eighty dollars, no” counts as an artifact. That’s what you’re checking. You may get $108 alone, both amounts, or $180.",

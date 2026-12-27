@@ -16,7 +16,7 @@ const ITEMS: Item[] = [
   },
   {
     q: "What languages does it support?",
-    a: "50+ languages including English, Spanish, French, German, Portuguese, Russian, Arabic, Japanese, and more. The free tier covers all major languages.",
+    a: "50+ languages including English, Spanish, French, German, Portuguese, Russian, Arabic, Japanese, and more.",
   },
   {
     q: "Is my voice recorded or stored?",

@@ -4,7 +4,7 @@ export const email: StorySource = {
   id: "A028",
   status: "published",
   publishedAt: "2026-12-14T17:16:10Z",
-  updatedAt: "2026-12-20T16:26:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Everyday writing",
   headline: ["How to dictate", "an email"],
   summary: "Dictate your email in three parts. Say why you’re writing, give one useful detail and ask for a specific reply. For the tool, use Outlook’s Dictate if you have Microsoft 365, your computer’s dictation in Gmail, or one desktop app that types into both. Save the reply in Drafts, reopen it and check names and dates before sending.",
@@ -55,7 +55,7 @@ export const email: StorySource = {
           label: "dictating emails in Gmail",
           outro: "."
         },
-        "If you’d rather use one shortcut you hold while speaking, a desktop app that types into any text field also covers both clients. Sensay works on macOS, Windows and Linux. Click in the email body, hold the recording shortcut, speak and release. The text lands at the cursor in Gmail, Outlook or a plain note. Sensay sends the recording to a speech service over the network, so check your company’s rules for work email. The same applies to Outlook’s Dictate and Windows voice typing, which also need an internet connection. Sensay is free during the private beta.",
+        "If you’d rather use one shortcut you hold while speaking, a desktop app that types into any text field also covers both clients. Sensay works on macOS, Windows and Linux. Click in the email body, hold the recording shortcut, speak and release. The text lands at the cursor in Gmail, Outlook or a plain note. Sensay sends the recording to a speech service over the network, so check your company’s rules for work email. The same applies to Outlook’s Dictate and Windows voice typing, which also need an internet connection. Sensay is free for a limited time and doesn’t ask you to create an account.",
         {
           intro: "If you’re weighing two paid apps for daily replies, compare",
           storyId: "A414",

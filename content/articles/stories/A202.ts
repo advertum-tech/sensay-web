@@ -4,7 +4,7 @@ export const story202: StorySource = {
   id: "A202",
   status: "published",
   publishedAt: "2026-12-15T17:54:06Z",
-  updatedAt: "2026-12-20T16:23:00Z",
+  updatedAt: "2026-12-27T19:40:15Z",
   topic: "Writing fiction",
   headline: [
     "Dictation for writers",
@@ -93,7 +93,7 @@ export const story202: StorySource = {
           label: "Linux builds",
           outro: " for x86-64 and ARM, which need Wayland and systemd. Its Vocabulary guide doesn’t say which desktop builds include the feature, so look for the Vocabulary page in your copy before you plan the test around it."
         },
-        "If you want a baseline count on Windows x64 or Linux before adding any word list, Sensay works on macOS, Windows and Linux. Click in the chapter copy, hold the recording shortcut, say the first line and release. The text lands at your cursor. The private beta is free.",
+        "If you want a baseline count on Windows x64 or Linux before adding any word list, Sensay works on macOS, Windows and Linux. Click in the chapter copy, hold the recording shortcut, say the first line and release. The text lands at your cursor. Sensay is free for a limited time and needs no account.",
         "We checked these publisher pages on December 20, 2026. We didn’t run the apps on your two lines, so the counts in the next chapters are yours to fill in."
       ]
     },
