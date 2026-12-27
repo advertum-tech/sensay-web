@@ -1,8 +1,8 @@
 import HeroPerson from './HeroPerson';
 import HeroPersonMobile from './HeroPersonMobile';
 import HeroMicBtn from './HeroMicBtn';
-import HeroSeeHow from './HeroSeeHow';
-import BetaStamp from './BetaStamp';
+import HeroBadge from './HeroBadge';
+import HeroCta from './HeroCta';
 import DesktopHero from './DesktopHero';
 import MotionImage from "./MotionImage";
 
@@ -15,25 +15,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
         <div className="relative max-[499px]:left-1/2 max-[499px]:-translate-x-1/2 max-[499px]:w-[375px] max-[359px]:left-0 max-[359px]:translate-x-0 max-[359px]:w-full">
 
           <div className="px-5 pt-8 min-[500px]:flex min-[500px]:flex-col min-[500px]:items-center">
-            {/* ≤499px: two stacked tags */}
-            <div className="min-[500px]:hidden mb-5">
-              <div className="relative w-fit" style={{ marginLeft: "50px", top: "6px" }}>
-                <img src="/voice-dictation-bg-tablet-mobile.svg" alt="" width={155} height={56} className="absolute left-0 -top-[3px] pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[5deg] whitespace-nowrap">Voice dictation</p>
-              </div>
-              <div className="relative w-fit ml-[150px] max-[359px]:ml-[110px]" style={{ top: "-4px" }}>
-                <img src="/works-in-any-app-bg-tablet-mobile.svg" alt="" width={176} height={52} className="absolute left-0 -top-[3px] pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[5deg] whitespace-nowrap">works in any app</p>
-              </div>
-            </div>
-
-            {/* 500–767px: single-line tag, centered, ~20% smaller than desktop */}
-            <div className="hidden min-[500px]:block mb-8">
-              <div className="relative w-fit">
-                <img src="/voice-dictation-works-in-any-app-bg-desktop.svg" alt="" width={320} className="absolute left-0 pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[3deg] whitespace-nowrap">Voice dictation · works in any app</p>
-              </div>
-            </div>
+            <HeroBadge className="mx-auto mt-3 mb-12" />
 
             {/* ≤499px: two-line heading */}
             <div className="min-[500px]:hidden font-['Inter',_sans-serif] font-bold uppercase mb-5 text-center">
@@ -51,19 +33,11 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               <strong className="font-bold">No typing. No switching apps.</strong>
             </p>
 
-            <a href="#start-for-free" className="relative max-[499px]:block min-[500px]:inline-block bg-coral border border-coral text-white font-bold text-sm uppercase rounded-xl px-8 py-4 text-center mb-4 hover:bg-white hover:text-coral transition-colors duration-200">
-              Download free
-              <BetaStamp size="sticker" delayMs={900} className="absolute -top-3 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
-            </a>
-            <p className="mb-3 text-balance text-center font-['Inter',_sans-serif] text-[16px] font-bold uppercase leading-[24px] text-black">
-              No account. No email. No Google login.
-              <span className="block font-medium">Really. Just install and talk.</span>
-            </p>
-            <HeroSeeHow className="block text-sm font-bold uppercase text-black/60 text-center" />
+            <HeroCta />
           </div>
 
           {/* Bubble */}
-          <img src="/hero-bubble-tablet-mobile-2x.png" alt="" className="relative z-10 block mx-auto w-[375px] max-[359px]:w-[300px]" style={{ marginTop: "-30px" }} />
+          <img src="/hero-bubble-tablet-mobile-2x.png" alt="" className="relative z-10 pointer-events-none block mx-auto w-[375px] max-[359px]:w-[300px]" style={{ marginTop: "-30px" }} />
 
           {/* Person + overlays */}
           <HeroPersonMobile src={videoSrc} />
@@ -125,15 +99,8 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             />
 
             {/* Voice dictation tag */}
-            <div className="absolute z-10" style={{ left: "476px", top: "54px" }}>
-              <div className="relative w-fit">
-                <img src="/voice-dictation-bg-tablet-mobile.svg" alt="" width={155} height={56} className="absolute left-0 -top-[3px] pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[5deg] whitespace-nowrap">Voice dictation</p>
-              </div>
-              <div className="relative w-fit ml-[55px]">
-                <img src="/works-in-any-app-bg-tablet-mobile.svg" alt="" width={176} height={52} className="absolute left-0 -top-[3px] pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[5deg] whitespace-nowrap">works in any app</p>
-              </div>
+            <div className="absolute z-10" style={{ left: "420px", top: "78px" }}>
+              <HeroBadge />
             </div>
 
             {/* Headline */}
@@ -182,25 +149,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
         {/* CTA + Loved badge */}
         <div className="relative" style={{ height: "256px" }}>
           <div className="absolute top-0 left-1/2 -translate-x-1/2" style={{ width: "834px" }}>
-            <a
-              href="#start-for-free"
-              className="absolute flex items-center justify-center bg-coral border border-coral text-white font-bold text-base uppercase rounded-xl hover:bg-white hover:text-coral transition-colors duration-200"
-              style={{ left: "80px", top: "50px", width: "280px", height: "50px" }}
-            >
-              Download free
-              <BetaStamp size="sticker" delayMs={900} className="absolute -top-5 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
-            </a>
-            <p
-              className="absolute text-balance text-center font-['Inter',_sans-serif] text-[16px] font-bold uppercase leading-[24px] text-black"
-              style={{ left: "80px", top: "114px", width: "280px" }}
-            >
-              No account. No email. No Google login.
-              <span className="block font-medium">Really. Just install and talk.</span>
-            </p>
-            <HeroSeeHow
-              className="absolute font-bold text-[18px] leading-[28px] uppercase text-black/60"
-              style={{ left: "165px", top: "200px" }}
-            />
+            <HeroCta style={{ left: "80px", top: "50px" }} />
             <div className="absolute" style={{ right: "113px", top: "32px", width: "312px" }}>
               <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
               <div className="absolute flex flex-col items-center" style={{ top: "4.5%", left: "63%", transform: "translateX(-50%)" }}>
@@ -234,15 +183,8 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
               style={{ left: "473px", top: "48px", width: "494px" }}
             />
 
-            <div className="absolute z-10" style={{ left: "599px", top: "54px" }}>
-              <div className="relative w-fit">
-                <img src="/voice-dictation-bg-tablet-mobile.svg" alt="" width={155} height={56} className="absolute left-0 -top-[3px] pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[5deg] whitespace-nowrap">Voice dictation</p>
-              </div>
-              <div className="relative w-fit ml-[55px]">
-                <img src="/works-in-any-app-bg-tablet-mobile.svg" alt="" width={176} height={52} className="absolute left-0 -top-[3px] pointer-events-none max-w-none" />
-                <p className="relative font-['Inter',_sans-serif] font-bold text-[16px] uppercase text-stone-500 -rotate-[5deg] whitespace-nowrap">works in any app</p>
-              </div>
+            <div className="absolute z-10" style={{ left: "549px", top: "78px" }}>
+              <HeroBadge />
             </div>
 
             <div className="absolute z-10 font-['Inter',_sans-serif] font-bold uppercase" style={{ left: "102px", top: "64px" }}>
@@ -284,25 +226,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
 
         <div className="relative" style={{ height: "256px" }}>
           <div className="absolute top-0 left-1/2 -translate-x-1/2" style={{ width: "1050px" }}>
-            <a
-              href="#start-for-free"
-              className="absolute flex items-center justify-center bg-coral border border-coral text-white font-bold text-base uppercase rounded-xl hover:bg-white hover:text-coral transition-colors duration-200"
-              style={{ left: "101px", top: "50px", width: "353px", height: "50px" }}
-            >
-              Download free
-              <BetaStamp size="sticker" delayMs={900} className="absolute -top-5 -right-3 rotate-[8deg]">Free for a limited time</BetaStamp>
-            </a>
-            <p
-              className="absolute text-balance text-center font-['Inter',_sans-serif] text-[16px] font-bold uppercase leading-[24px] text-black"
-              style={{ left: "101px", top: "114px", width: "353px" }}
-            >
-              No account. No email. No Google login.
-              <span className="block font-medium">Really. Just install and talk.</span>
-            </p>
-            <HeroSeeHow
-              className="absolute font-bold text-[18px] leading-[28px] uppercase text-black/60"
-              style={{ left: "208px", top: "200px" }}
-            />
+            <HeroCta style={{ left: "101px", top: "50px" }} />
             <div className="absolute" style={{ right: "142px", top: "32px", width: "312px" }}>
               <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
               <div className="absolute flex flex-col items-center" style={{ top: "4.5%", left: "63%", transform: "translateX(-50%)" }}>

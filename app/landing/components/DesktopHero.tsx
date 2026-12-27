@@ -1,5 +1,5 @@
-import DesktopHeroDownload from "./DesktopHeroDownload";
-import DesktopHeroSeeHow from "./DesktopHeroSeeHow";
+import HeroBadge from "./HeroBadge";
+import HeroCta from "./HeroCta";
 import DesktopHeroImage from "./DesktopHeroImage";
 import DictationBubble from "./DictationBubble";
 import DesktopPersonColor from "./DesktopPersonColor";
@@ -13,17 +13,11 @@ export default function DesktopHero() {
       <DesktopPersonColor />
       <div className={styles.hero} aria-labelledby="hero-title">
         <div className={styles.heroCopy}>
-          <div className={styles.badge}>
-            <div className={styles.badgePaint} aria-hidden="true">
-              <div><DesktopHeroImage src={`${assets}/badge-stroke.svg`} motionSrc={`${assets}/badge-stroke-motion.svg`} alt="" width={380.8} height={49.2755} /></div>
-            </div>
-            <p>Voice dictation for <span>AI</span> prompting</p>
-          </div>
+          <HeroBadge className={styles.badge} />
           <h1 id="hero-title" className={styles.title}>
             <span>Just</span> <span>say</span> <span>it.</span>
           </h1>
-          <DesktopHeroDownload buttonClass={styles.startButton} noteClass={styles.noAccount} />
-          <DesktopHeroSeeHow className={styles.seeHow} />
+          <HeroCta className={styles.cta} />
         </div>
 
         <DictationBubble assets={assets} />
