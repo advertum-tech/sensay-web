@@ -36,14 +36,14 @@ export default function UseCases() {
   return (
     <section className="pt-[100px] pb-6 md:pt-2 md:pb-28 md:-mt-[50px] xl:bg-transparent xl:py-0 xl:mt-0 relative z-[1]">
 
-      {/* Mobile connector swirl — bridges SpeedStat and UseCases */}
+      {/* Mobile connector swirl — bridges HowItWorks and UseCases */}
       <MotionImage
         src="/landing-assets/connector-swirl-mobile.svg"
         alt=""
         width={22}
-        height={110}
+        height={130}
         className="md:hidden absolute pointer-events-none"
-        style={{ left: 100, top: -10 }}
+        style={{ left: 100, top: -30 }}
         aria-hidden="true"
       />
 
@@ -170,10 +170,10 @@ export default function UseCases() {
             data-figma-node="261:204"
             src="/landing-assets/usecases-swirl-top-tablet.svg"
             alt=""
-            width={17}
-            height={168}
-            className="absolute min-[500px]:left-[547px] min-[500px]:top-[-103px] lg:left-[597px] lg:top-[-103px] origin-center"
-            style={{ transform: 'rotate(-10deg)' }}
+            width={30}
+            height={218}
+            className="absolute min-[500px]:left-[534px] min-[500px]:top-[-153px] lg:left-[584px] lg:top-[-153px]"
+            style={{ transform: 'rotate(-10deg)', transformOrigin: '21.5px 134px' }}
             aria-hidden="true"
           />
         </div>

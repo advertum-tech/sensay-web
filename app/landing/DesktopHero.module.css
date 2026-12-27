@@ -64,7 +64,7 @@
 .captionPaint img { position: absolute; top: -22.477px; left: 0; width: 208.699px; height: 45.3807px; max-width: none; }
 .divider { position: absolute; bottom: 0; left: clamp(30px, 10cqw - 98px, 70px); width: clamp(1220px, 76.5cqw + 240.8px, 1526px); height: 1px; pointer-events: none; }
 .sectionLine { position: absolute; top: 541px; right: 5px; width: 727.404px; pointer-events: none; }
-.sectionLine > picture > img { display: block; width: 100%; height: 2085px; }
+.sectionLine > picture > img { display: block; width: 100%; height: 2330px; }
 .laptopReturn { position: absolute; top: 0; left: 0; overflow: visible; }
 .wideArc { display: none; }
 

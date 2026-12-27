@@ -1,18 +1,11 @@
 export default function HowItWorks() {
   return (
-    <section className="pt-[21px] pb-10 md:pt-4 md:pb-12 xl:pt-24 relative">
+    <section className="pt-10 pb-5 md:pt-12 md:pb-28 xl:pt-24 relative">
 
       <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
         <p
-          className="
-          {/*bg-amber-400 */}
-          absolute font-['Inter',sans-serif] text-[16px] leading-[28px]
-
-          uppercase text-black font-medium origin-top-left
-
-          md:right-[154px] lg:right-[73px] md:top-[45px] lg:top-[45px]"
-
-          style={{ width: 220, transform: 'rotate(5deg)' }}
+          className="absolute font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium origin-top-left md:right-[107px] md:top-[145px] lg:right-[47px] lg:top-[155px]"
+          style={{ width: 205, transform: 'rotate(5deg)' }}
         >
           <span className="font-bold">No account. No email.</span> You already know how to use it.
         </p>
@@ -28,6 +21,13 @@ export default function HowItWorks() {
           {/* Mobile-only supplement (normal flow) */}
           <p className="mt-4 font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase font-medium text-black max-w-[230px] md:hidden">
             <span className="font-bold">No account. No email.</span><br />You already know how to use it.
+          </p>
+          {/* Desktop supplement: sits inside the lower loop of the dashed line */}
+          <p
+            className="hidden xl:block absolute font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium origin-top-left"
+            style={{ top: 149, right: 215, width: 280, transform: 'rotate(-6deg)' }}
+          >
+            <span className="font-bold">No account.<br />No email.</span><br />You already know<br />how to use it.
           </p>
         </div>
 

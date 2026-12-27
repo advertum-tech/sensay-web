@@ -33,7 +33,7 @@ export default function DesktopHero() {
             src={`${assets}/section-line.svg`}
             motionSrc={`${assets}/section-line-motion-compact.svg`}
             wideMotionSrc={`${assets}/section-line-motion-wide.svg`}
-            width={727.404} height={2085} alt="" aria-hidden="true"
+            width={727.404} height={2330} alt="" aria-hidden="true"
           />
           {/* Trace back from the first half-dash in section-line.svg to the laptop.
               Each path spans a half-dash plus whole 24px periods. */}
@@ -45,7 +45,7 @@ export default function DesktopHero() {
               d="M570.779 3 C439 -1.7 311 72 210 125 C16 226 -120 247 -208 215 C-290 186 -312 95 -258.6 52" />
           </svg>
           <p className={styles.loopCaption}>
-            <span>No account. No email.</span><br />You already know how to use it.
+            <span>Your thoughts don&apos;t slow down for your fingers.</span><br />Neither should your messages.
           </p>
         </div>
       </div>

@@ -71,7 +71,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             src="/hero-loved-line-mobile.svg"
             alt=""
             width={91}
-            height={728}
+            height={645}
             className="absolute pointer-events-none"
             style={{ left: 195, top: 208, zIndex: 0 }}
             aria-hidden="true"
@@ -152,7 +152,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             <HeroCta style={{ left: "80px", top: "50px" }} />
             <div className="absolute" style={{ right: "113px", top: "32px", width: "312px" }}>
               <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
-              <div className="absolute flex flex-col items-center" style={{ top: "4.5%", left: "63%", transform: "translateX(-50%)" }}>
+              <div className="absolute flex flex-col items-center" style={{ top: "22px", left: "63%", transform: "translateX(-50%)" }}>
                 <img src="/loved-avatars.svg" alt="" className="mb-1" style={{ width: "59px" }} />
                 <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: "14px", lineHeight: "28px" }}>
                   Loved by <strong className="font-bold">100+</strong>
@@ -229,7 +229,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             <HeroCta style={{ left: "101px", top: "50px" }} />
             <div className="absolute" style={{ right: "142px", top: "32px", width: "312px" }}>
               <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
-              <div className="absolute flex flex-col items-center" style={{ top: "4.5%", left: "63%", transform: "translateX(-50%)" }}>
+              <div className="absolute flex flex-col items-center" style={{ top: "22px", left: "63%", transform: "translateX(-50%)" }}>
                 <img src="/loved-avatars.svg" alt="" className="mb-1" style={{ width: "74px" }} />
                 <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: "14px", lineHeight: "28px" }}>
                   Loved by <strong className="font-bold">100+</strong>

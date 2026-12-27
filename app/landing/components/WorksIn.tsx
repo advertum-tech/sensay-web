@@ -49,18 +49,18 @@ export default function WorksIn() {
   return (
     <section className="pt-10 pb-10 md:pt-12 md:pb-12 relative">
 
-      {/* Mobile swirl top — short segment peeking from under "Text appears" card */}
+      {/* Mobile swirl top — joins the "Same thought" circle above to the heading */}
       <MotionImage
         src="/landing-assets/worksIn-swirl-mobile-top.svg"
         alt=""
-        width={206}
-        height={1057}
+        width={22}
+        height={92}
         className="md:hidden absolute pointer-events-none"
-        style={{ left: 133, top: -70 }}
+        style={{ left: "calc(50% - 88px)", top: -62 }}
         aria-hidden="true"
       />
 
-      {/* TABLET swirl — pixel-perfect 834px wrapper (like Hero md/lg). Swirl natural size 336x942, starts under HowItWorks last card and extends down through SpeedStat */}
+      {/* TABLET swirl — pixel-perfect 834px wrapper (like Hero md/lg). Swirl natural size 336x942, starts under the dark SpeedStat bar and extends down through HowItWorks */}
       <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
         <MotionImage
           src="/landing-assets/works-in-swirl.svg"

@@ -17,9 +17,9 @@ export default function LandingPage({ videoSrc }: { videoSrc: string }) {
       <LandingHeader />
 
       <Hero videoSrc={videoSrc} />
-      <HowItWorks />
-      <WorksIn />
       <SpeedStat />
+      <WorksIn />
+      <HowItWorks />
       <UseCases />
       <AIPrompts />
       <Testimonials />
