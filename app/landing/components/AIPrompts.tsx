@@ -2,6 +2,8 @@ import MotionImage from "./MotionImage";
 import DesktopHeroImage from "./DesktopHeroImage";
 import TypingSteps from "./TypingSteps";
 
+// The badge strokes shed crumbs like the hero badge. Their moving SVGs have 30 extra units below
+// the stroke for the falling crumbs, hence the taller motion-safe heights.
 export default function AIPrompts() {
   return (
     <section className="pt-6 pb-12 md:pt-24 md:pb-16 relative">
@@ -30,12 +32,12 @@ export default function AIPrompts() {
       <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
         {/* For AI power badge — figma 261:526 */}
         <div className="absolute origin-top-left" style={{ left: 80, top: 31, transform: 'rotate(-5deg)' }}>
-          <img src="/landing-assets/for-ai-power-bg-desktop.svg" alt="" width={135} height={41} className="absolute pointer-events-none max-w-none -scale-x-100" style={{ left: -6, top: -2 }} />
-          <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">For AI power</p>
+          <MotionImage src="/landing-assets/for-ai-power-bg-desktop.svg" alt="" width={135} height={41} className="absolute pointer-events-none max-w-none h-[41px] motion-safe:h-[68.2px] -scale-x-100" style={{ left: -6, top: -2 }} />
+          <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">For <span className="text-coral">AI</span> power</p>
         </div>
         {/* users badge — figma 261:529 */}
         <div className="absolute origin-top-left" style={{ left: 173, top: 44, transform: 'rotate(-5deg)' }}>
-          <img src="/landing-assets/users-bg-desktop.svg" alt="" width={68} height={41} className="absolute pointer-events-none max-w-none -scale-x-100" style={{ left: -3, top: -2 }} />
+          <MotionImage src="/landing-assets/users-bg-desktop.svg" alt="" width={68} height={41} className="absolute pointer-events-none max-w-none h-[41px] motion-safe:h-[68.3px] -scale-x-100" style={{ left: -3, top: -2 }} />
           <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">users</p>
         </div>
         {/* Section-local dotted swirl — figma 261:738 */}
@@ -64,11 +66,11 @@ export default function AIPrompts() {
           {/* Mobile "For AI power users" badge */}
           <div className="md:hidden relative w-[170px] h-[55px] mb-4">
             <div className="absolute origin-top-left" style={{ left: 0, top: 0, transform: 'rotate(-5deg)' }}>
-              <img src="/landing-assets/for-ai-power-bg-desktop.svg" alt="" width={135} height={41} className="absolute pointer-events-none max-w-none -scale-x-100" style={{ left: -6, top: -2 }} />
-              <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">For AI power</p>
+              <MotionImage src="/landing-assets/for-ai-power-bg-desktop.svg" alt="" width={135} height={41} className="absolute pointer-events-none max-w-none h-[41px] motion-safe:h-[68.2px] -scale-x-100" style={{ left: -6, top: -2 }} />
+              <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">For <span className="text-coral">AI</span> power</p>
             </div>
             <div className="absolute origin-top-left" style={{ left: 90, top: 13, transform: 'rotate(-5deg)' }}>
-              <img src="/landing-assets/users-bg-desktop.svg" alt="" width={68} height={41} className="absolute pointer-events-none max-w-none -scale-x-100" style={{ left: -3, top: -2 }} />
+              <MotionImage src="/landing-assets/users-bg-desktop.svg" alt="" width={68} height={41} className="absolute pointer-events-none max-w-none h-[41px] motion-safe:h-[68.3px] -scale-x-100" style={{ left: -3, top: -2 }} />
               <p className="relative font-['Inter',sans-serif] font-bold text-[16px] uppercase text-[#79736d] whitespace-nowrap">users</p>
             </div>
           </div>
@@ -77,12 +79,12 @@ export default function AIPrompts() {
           <div className="hidden xl:block xl:relative xl:w-[260px] xl:h-[80px] xl:mb-2">
             {/* For AI power */}
             <div className="absolute origin-top-left" style={{ left: 0, top: 0, transform: 'rotate(-5deg)' }}>
-              <img src="/landing-assets/for-ai-power-bg-desktop.svg" alt="" width={162} height={50} className="absolute pointer-events-none max-w-none -scale-x-100" style={{ left: -7, top: -2 }} />
-              <p className="relative font-['Inter',sans-serif] font-bold text-[16px] xl:text-[20px] uppercase text-[#79736d] whitespace-nowrap">For AI power</p>
+              <MotionImage src="/landing-assets/for-ai-power-bg-desktop.svg" alt="" width={162} height={50} className="absolute pointer-events-none max-w-none h-[50px] motion-safe:h-[83.2px] -scale-x-100" style={{ left: -7, top: -2 }} />
+              <p className="relative font-['Inter',sans-serif] font-bold text-[16px] xl:text-[20px] uppercase text-[#79736d] whitespace-nowrap">For <span className="text-coral">AI</span> power</p>
             </div>
             {/* users — slightly right and below */}
             <div className="absolute origin-top-left" style={{ left: 115, top: 13, transform: 'rotate(-5deg)' }}>
-              <img src="/landing-assets/users-bg-desktop.svg" alt="" width={85} height={50} className="absolute pointer-events-none max-w-none -scale-x-100" style={{ left: -4, top: -2 }} />
+              <MotionImage src="/landing-assets/users-bg-desktop.svg" alt="" width={85} height={50} className="absolute pointer-events-none max-w-none h-[50px] motion-safe:h-[83.2px] -scale-x-100" style={{ left: -4, top: -2 }} />
               <p className="relative font-['Inter',sans-serif] font-bold text-[16px] xl:text-[20px] uppercase text-[#79736d] whitespace-nowrap">users</p>
             </div>
           </div>
