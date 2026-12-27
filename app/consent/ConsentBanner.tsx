@@ -57,7 +57,7 @@ export default function ConsentBanner() {
     <>
       <div aria-hidden="true" style={{ height: reserved }} />
       {/* ph-no-capture: clicks on the bar are never sent to analytics.
-          z-index: above page content and the floating button of /old-landing (1000), below dialogs (9999). */}
+          z-index: above page content, below dialogs (9999). */}
       <div
         ref={bar}
         role="region"
@@ -70,7 +70,7 @@ export default function ConsentBanner() {
         <p className="text-[13px] leading-5 md:flex-1 md:text-[14px] md:leading-[22px]">
           We use analytics cookies to see how people use this site. They stay off unless you accept.
           You can change your choice anytime in Cookie settings.{" "}
-          <Link href="/privacy" className="whitespace-nowrap underline underline-offset-[3px] hover:text-white">Privacy Policy</Link>
+          <Link href="/privacy-policy" className="whitespace-nowrap underline underline-offset-[3px] hover:text-white">Privacy Policy</Link>
           {consent.settingsOpen && record && (
             <span className="mt-1 block text-[#bfb9ac]">
               Current choice: {record.choice === "granted" ? "accepted" : "rejected"} on {dateFormat.format(new Date(record.decidedAt))}.

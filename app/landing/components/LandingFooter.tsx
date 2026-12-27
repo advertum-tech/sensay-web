@@ -21,10 +21,14 @@ export default function LandingFooter({ attached = false }: { attached?: boolean
         <span className="font-bold">Sensay</span><span className="font-medium"> — voice dictation AI &nbsp;·&nbsp; Developed by </span><a href="https://advertum.com" target="_blank" rel="noopener noreferrer" className="font-medium hover:underline">Advertum</a>
       </p>
 
-      {/* Privacy policy and consent settings — English site only */}
+      {/* Legal pages and consent settings — English site only */}
       {CONSENT_REQUIRED && (
         <p className="text-center font-['Inter',sans-serif] text-[13px] font-medium leading-[28px] uppercase text-[#bfb9ac] mb-6 md:mb-8">
-          <Link href="/privacy" className="underline underline-offset-4 hover:text-white">Privacy Policy</Link>
+          <Link href="/privacy-policy" className="whitespace-nowrap underline underline-offset-4 hover:text-white">Privacy Policy</Link>
+          {" "}&nbsp;·&nbsp;{" "}
+          <Link href="/terms-of-service" className="whitespace-nowrap underline underline-offset-4 hover:text-white">Terms of Service</Link>
+          {" "}&nbsp;·&nbsp;{" "}
+          <Link href="/cookie-policy" className="whitespace-nowrap underline underline-offset-4 hover:text-white">Cookie Policy</Link>
           {" "}&nbsp;·&nbsp;{" "}
           <CookieSettingsButton className="cursor-pointer uppercase underline underline-offset-4 hover:text-white" />
         </p>

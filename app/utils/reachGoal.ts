@@ -17,9 +17,7 @@ export type DownloadLocation =
   | "article_picker" // platform picker opened from the block that closes an article
   | "picker" // platform picker opened from any other button
   | "download_page_button" // wide button on /download
-  | "download_page_list" // list of files on /download
-  | "old_landing_button" // main button of /old-landing
-  | "old_landing_list"; // list of files in the dialog of /old-landing
+  | "download_page_list"; // list of files on /download
 
 // One click that starts the download of one installer file. Call it only from a link to a file:
 // opening the platform picker is not a download. Both systems add the page address themselves.
