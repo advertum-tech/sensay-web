@@ -51,7 +51,7 @@ export default function WorksIn() {
 
       {/* Mobile swirl top — joins the "Same thought" circle above to the heading */}
       <MotionImage
-        src="/landing-assets/worksIn-swirl-mobile-top.svg"
+        src="/landing-assets/worksIn-swirl-mobile-top-v2.svg"
         alt=""
         width={22}
         height={92}
@@ -68,6 +68,8 @@ export default function WorksIn() {
           width={336}
           height={942}
           className="absolute md:left-[430px] md:top-[-50px] lg:left-[480px] lg:top-[-50px]"
+          // Ends at the top edge of the step cards: the tail would show in the gaps between them.
+          style={{ clipPath: "inset(0 0 26px)" }}
           aria-hidden="true"
         />
       </div>

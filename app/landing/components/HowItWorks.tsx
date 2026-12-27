@@ -1,11 +1,13 @@
 export default function HowItWorks() {
   return (
-    <section className="pt-10 pb-5 md:pt-12 md:pb-28 xl:pt-24 relative">
+    // The tall top padding from md up leaves room for the whole loop of the dashed line above the cards
+    <section className="pt-10 pb-5 md:pt-[148px] md:pb-28 xl:pt-[176px] relative">
 
       <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
         <p
-          className="absolute font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium origin-top-left md:right-[107px] md:top-[145px] lg:right-[47px] lg:top-[155px]"
-          style={{ width: 205, transform: 'rotate(5deg)' }}
+          className="absolute font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium md:left-[620px] lg:left-[670px]"
+          // left/top is the centre of the loop
+          style={{ top: 220, width: 205, transform: 'translate(-50%, -50%) rotate(5deg)' }}
         >
           <span className="font-bold">No account. No email.</span> You already know how to use it.
         </p>
@@ -24,8 +26,8 @@ export default function HowItWorks() {
           </p>
           {/* Desktop supplement: sits inside the lower loop of the dashed line */}
           <p
-            className="hidden xl:block absolute font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium origin-top-left"
-            style={{ top: 149, right: 215, width: 280, transform: 'rotate(-6deg)' }}
+            className="hidden xl:block absolute font-['Inter',sans-serif] text-[16px] leading-[28px] uppercase text-black font-medium w-max"
+            style={{ top: 129, left: 'calc(100% - 371px)', transform: 'translate(-50%, -50%) rotate(-6deg)' }}
           >
             <span className="font-bold">No account.<br />No email.</span><br />You already know<br />how to use it.
           </p>

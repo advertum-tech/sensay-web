@@ -30,12 +30,12 @@ export default function DesktopHero() {
 
         <div className={styles.sectionLine}>
           <DesktopHeroImage
-            src={`${assets}/section-line.svg`}
-            motionSrc={`${assets}/section-line-motion-compact.svg`}
-            wideMotionSrc={`${assets}/section-line-motion-wide.svg`}
+            src={`${assets}/section-line-v2.svg`}
+            motionSrc={`${assets}/section-line-v2-motion-compact.svg`}
+            wideMotionSrc={`${assets}/section-line-v2-motion-wide.svg`}
             width={727.404} height={2330} alt="" aria-hidden="true"
           />
-          {/* Trace back from the first half-dash in section-line.svg to the laptop.
+          {/* Trace back from the first half-dash in section-line-v2.svg to the laptop.
               Each path spans a half-dash plus whole 24px periods. */}
           <svg className={styles.laptopReturn} width="100%" height="240" aria-hidden="true"
             fill="none" stroke="white" strokeWidth="6" strokeLinecap="round" strokeDasharray="12 12" strokeDashoffset="6">

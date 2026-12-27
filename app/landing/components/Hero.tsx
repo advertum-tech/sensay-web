@@ -68,7 +68,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
             </p>
           </div>
           <MotionImage
-            src="/hero-loved-line-mobile.svg"
+            src="/hero-loved-line-mobile-v2.svg"
             alt=""
             width={91}
             height={645}
@@ -151,7 +151,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
           <div className="absolute top-0 left-1/2 -translate-x-1/2" style={{ width: "834px" }}>
             <HeroCta style={{ left: "80px", top: "50px" }} />
             <div className="absolute" style={{ right: "113px", top: "32px", width: "312px" }}>
-              <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
+              <MotionImage src="/hero-dashed-2-tablet-v2.svg" alt="" className="w-full" />
               <div className="absolute flex flex-col items-center" style={{ top: "22px", left: "63%", transform: "translateX(-50%)" }}>
                 <img src="/loved-avatars.svg" alt="" className="mb-1" style={{ width: "59px" }} />
                 <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: "14px", lineHeight: "28px" }}>
@@ -228,7 +228,7 @@ export default function Hero({ videoSrc = '/video/last.webm' }: { videoSrc?: str
           <div className="absolute top-0 left-1/2 -translate-x-1/2" style={{ width: "1050px" }}>
             <HeroCta style={{ left: "101px", top: "50px" }} />
             <div className="absolute" style={{ right: "142px", top: "32px", width: "312px" }}>
-              <MotionImage src="/hero-dashed-2-tablet.svg" alt="" className="w-full" />
+              <MotionImage src="/hero-dashed-2-tablet-v2.svg" alt="" className="w-full" />
               <div className="absolute flex flex-col items-center" style={{ top: "22px", left: "63%", transform: "translateX(-50%)" }}>
                 <img src="/loved-avatars.svg" alt="" className="mb-1" style={{ width: "74px" }} />
                 <p className="text-center uppercase whitespace-nowrap" style={{ fontSize: "14px", lineHeight: "28px" }}>

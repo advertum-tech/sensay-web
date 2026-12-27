@@ -38,7 +38,7 @@ export default function UseCases() {
 
       {/* Mobile connector swirl — bridges HowItWorks and UseCases */}
       <MotionImage
-        src="/landing-assets/connector-swirl-mobile.svg"
+        src="/landing-assets/connector-swirl-mobile-v2.svg"
         alt=""
         width={22}
         height={130}
@@ -164,11 +164,12 @@ export default function UseCases() {
           </p>
         </div>
 
-        {/* TABLET top transition swirl — pixel-perfect 834px wrapper. Figma node 261:204, native 17x168 */}
-        <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834 }}>
+        {/* TABLET top transition swirl — pixel-perfect 834px wrapper. Figma node 261:204.
+            The clip starts it at the bottom edge of the step cards, 70px above this section. */}
+        <div className="hidden md:block xl:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: 834, clipPath: 'inset(-70px -50px -300px)' }}>
           <MotionImage
             data-figma-node="261:204"
-            src="/landing-assets/usecases-swirl-top-tablet.svg"
+            src="/landing-assets/usecases-swirl-top-tablet-v2.svg"
             alt=""
             width={30}
             height={218}
