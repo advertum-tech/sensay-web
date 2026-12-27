@@ -12,7 +12,7 @@ export const ru = {
     ogLocale: "ru_RU",
     url: "https://sensayapp.ru",
     siteName: "Sensay",
-    ogImage: "https://sensayapp.ru/sensay/og.png",
+    ogImage: "https://sensayapp.ru/sensay/link-preview.png",
   },
 
   footer: {

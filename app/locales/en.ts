@@ -8,7 +8,7 @@ export const en = {
     ogLocale: "en_US",
     url: "https://www.sensay.app",
     siteName: "Sensay",
-    ogImage: "https://www.sensay.app/sensay/og.png",
+    ogImage: "https://www.sensay.app/sensay/link-preview.png",
   },
 
   footer: {

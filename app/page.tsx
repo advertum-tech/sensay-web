@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description: m.description,
     url: m.url + "/",
     siteName: m.siteName,
-    images: [{ url: m.ogImage, width: 2398, height: 1256, alt: m.title }],
+    images: [{ url: m.ogImage, width: 2400, height: 1260, alt: m.title }],
     locale: m.ogLocale,
     type: "website",
   },

@@ -49,11 +49,13 @@ function Quip({
 // One reel of digits, one line tall. It starts on 0, runs through `loops` full
 // turns and stops on 0 again; the extra 9 after the last 0 is only seen during
 // the overshoot of the stop. Out of view it jumps back to the start unseen.
+// Between 500px and 767px the price line is 40px tall, less than the digit itself, so the
+// reel keeps its own 50px line there and the negative margins hide the difference.
 function SlotDigit({ spin, loops, ms }: { spin: boolean; loops: number; ms: number }) {
   const stops = loops * 10 + 1;
   const digits = Array.from({ length: stops + 1 }, (_, i) => (stops - 1 - i + 100) % 10);
   return (
-    <span className="inline-block h-[1lh] overflow-hidden align-top">
+    <span className="inline-block h-[1lh] overflow-hidden align-top min-[500px]:max-md:leading-[50px] min-[500px]:max-md:-my-[5px]">
       <span
         className="block motion-reduce:transition-none"
         style={{
